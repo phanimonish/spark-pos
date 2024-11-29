@@ -35,7 +35,6 @@ const Languages = [
 
 export const Language = () => {
   const { i18n } = useTranslation();
-  const data = useTranslation();
 
   const {
     isLanguage, setIsLanguage
