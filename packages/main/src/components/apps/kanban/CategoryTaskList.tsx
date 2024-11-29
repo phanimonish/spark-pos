@@ -10,12 +10,13 @@ import { KanbanDataContext } from "@src/context/kanbancontext";
 
 
 function CategoryTaskList({ id }: { id: string }) {
-  const { todoCategories, deleteCategory, clearAllTasks, deleteTodo } =
+  const { todoCategories, deleteCategory, clearAllTasks, deleteTodo,setTodoCategories } =
     useContext(KanbanDataContext);
 
   const category = todoCategories.find((cat) => cat.id === id) as any;
 
-  const [allTasks, setAllTasks] = useState(category ? category.child : []);
+
+  const [allTasks, setAllTasks] = useState(category?category.child : []);
   const [showModal, setShowModal] = useState(false);
   const [newCategoryName, setNewCategoryName] = useState(category.name);
   const [showEditCategoryModal, setShowEditCategoryModal] = useState(false);
@@ -77,7 +78,7 @@ function CategoryTaskList({ id }: { id: string }) {
         categoryId: id,
         newTaskData: {
           ...newTaskData,
-          id: Math.random(),
+          id: `${Math.floor(100 + Math.random())}`,
           taskImage: newTaskData.imageURL,
         },
       });
@@ -90,7 +91,7 @@ function CategoryTaskList({ id }: { id: string }) {
         });
         handleCloseModal();
         setNewTaskData("Task added successfully");
-        console.log("Task added successfully:", response.data);
+        setTodoCategories(response.data)
       } else {
         throw new Error("Failed to add task");
       }
@@ -192,12 +193,14 @@ function CategoryTaskList({ id }: { id: string }) {
 
           <div className="flex flex-col gap-5 mt-5">
             {allTasks.map((task: { id: any }, index: number) => (
+              <div key={index} >
               <TaskData
                 key={task.id}
                 task={task}
                 onDeleteTask={() => handleDeleteTask(task.id)}
                 index={index}
               />
+              </div>
             ))}
           </div>
         </div>

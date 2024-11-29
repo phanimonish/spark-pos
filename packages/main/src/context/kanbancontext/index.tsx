@@ -1,8 +1,10 @@
 
-import  { createContext, useState, useEffect, ReactNode } from 'react';
+
+
+import React, { createContext, useState, useEffect, ReactNode } from 'react';
 import axios from "../../utils/axios";
 import { TodoCategory } from '../../types/apps/kanban';
-import React from "react";
+
 
 interface KanbanDataContextProps {
     children: ReactNode;
@@ -15,7 +17,9 @@ interface KanbanContextType {
     clearAllTasks: (categoryId: string) => Promise<void>;
     deleteTodo: (taskId: number) => Promise<void>;
     setError: (errorMessage: string | null) => void;
+    setTodoCategories: (id: []) => void;
     moveTask: (
+        taskId: number,
         sourceCategoryId: string,
         destinationCategoryId: string,
         sourceIndex: number,
@@ -45,7 +49,7 @@ export const KanbanDataContextProvider: React.FC<KanbanDataContextProps> = ({ ch
 
 
 
-    const moveTask = ( sourceCategoryId: any, destinationCategoryId: any, sourceIndex: number, destinationIndex: number) => {
+    const moveTask = (_taskId: any, sourceCategoryId: any, destinationCategoryId: any, sourceIndex: number, destinationIndex: number) => {
 
         setTodoCategories((prevCategories) => {
             // Find the source and destination categories
@@ -118,7 +122,7 @@ export const KanbanDataContextProvider: React.FC<KanbanDataContextProps> = ({ ch
     };
 
     return (
-        <KanbanDataContext.Provider value={{ todoCategories, addCategory, deleteCategory, clearAllTasks, deleteTodo, setError, moveTask }}>
+        <KanbanDataContext.Provider value={{ todoCategories, addCategory, deleteCategory, clearAllTasks, deleteTodo, setError, moveTask,setTodoCategories }}>
             {children}
         </KanbanDataContext.Provider>
     );

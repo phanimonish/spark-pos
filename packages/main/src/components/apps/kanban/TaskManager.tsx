@@ -1,4 +1,7 @@
 
+
+
+
 import { useContext } from "react";
 import KanbanHeader from "./KanbanHeader";
 import CategoryTaskList from "./CategoryTaskList";
@@ -20,10 +23,10 @@ function TaskManager() {
     const sourceCategoryId = source.droppableId;
     const destinationCategoryId = destination.droppableId;
     const sourceIndex = source.index;
-    // const destinationIndex = destination.index;
+    const destinationIndex = destination.index;
 
     // Call moveTask function from context
-    moveTask(draggableId, sourceCategoryId, destinationCategoryId, sourceIndex,);
+    moveTask(draggableId, sourceCategoryId, destinationCategoryId, sourceIndex, destinationIndex);
   };
 
   return (

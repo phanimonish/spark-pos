@@ -5,14 +5,18 @@ import { isValid, format } from 'date-fns';
 import { useNavigate } from 'react-router-dom';
 import { TicketType } from '@src/types/apps/ticket';
 import { TicketContext } from '@src/context/TicketContext';
+import user10 from '/src/assets/images/profile/user-10.jpg';
+import user2 from '/src/assets/images/profile/user-2.jpg';
+import user3 from '/src/assets/images/profile/user-3.jpg';
+import user8 from '/src/assets/images/profile/user-8.jpg';
 
 
 
 const agents = [
-    { id: 1, name: 'Liam', photo: '/src/assets/images/profile/user-10.jpg' },
-    { id: 2, name: 'Steve', photo: '/src/assets/images/profile/user-2.jpg' },
-    { id: 3, name: 'Jack', photo: '/src/assets/images/profile/user-3.jpg' },
-    { id: 4, name: 'John', photo: '/src/assets/images/profile/user-8.jpg' }
+    { id: 1, name: 'Liam', photo: user10 },
+    { id: 2, name: 'Steve', photo: user2 },
+    { id: 3, name: 'Jack', photo: user3 },
+    { id: 4, name: 'John', photo: user8 }
 ];
 
 const CreateTicketForm = () => {
