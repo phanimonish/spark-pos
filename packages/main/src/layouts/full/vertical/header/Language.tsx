@@ -4,9 +4,9 @@ import { useTranslation } from 'react-i18next'
 import { Dropdown } from "flowbite-react";
 import { CustomizerContext } from "@src/context/CustomizerContext";
 import engFlag from "/src/assets/images/flag/icon-flag-en.svg"
-import cnFlag from "/src/assets/images/flag/icon-flag-en.svg"
-import frFlag from "/src/assets/images/flag/icon-flag-en.svg"
-import saFlag from "/src/assets/images/flag/icon-flag-en.svg"
+import cnFlag from "/src/assets/images/flag/icon-flag-cn.svg"
+import frFlag from "/src/assets/images/flag/icon-flag-fr.svg"
+import saFlag from "/src/assets/images/flag/icon-flag-sa.svg"
 
 
 const Languages = [
