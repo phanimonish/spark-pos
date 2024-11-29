@@ -1,7 +1,16 @@
 import { PostType } from '../../types/apps/userProfile';
 import mock from '../mock';
 import { Chance } from 'chance';
+import user2 from '/src/assets/images/profile/user-2.jpg';
+import user3 from '/src/assets/images/profile/user-3.jpg';
+import user4 from '/src/assets/images/profile/user-4.jpg';
+import user5 from '/src/assets/images/profile/user-5.jpg';
+import user6 from '/src/assets/images/profile/user-6.jpg';
+import user10 from "/src/assets/images/profile/user-10.jpg";
 
+import s1 from '/src/assets/images/products/s1.jpg';
+import s2 from '/src/assets/images/products/s2.jpg';
+import s4 from '/src/assets/images/products/s4.jpg';
 
 const chance = new Chance();
 
@@ -11,7 +20,7 @@ const posts: PostType[] = [
     id: chance.integer({ min: 1, max: 2000 }),
     profile: {
       id: chance.integer({ min: 1, max: 2000 }),
-      avatar: "/src/assets/images/profile/user-10.jpg",
+      avatar: user10,
       name: 'Nirav Joshi',
       time: '15 min ago',
     },
@@ -19,7 +28,7 @@ const posts: PostType[] = [
       content: chance.paragraph({ sentences: 2 }),
       images: [
         {
-          img: "/src/assets/images/products/s1.jpg",
+          img: s1,
           featured: true,
         },
       ],
@@ -32,7 +41,7 @@ const posts: PostType[] = [
           id: chance.integer({ min: 1, max: 2000 }),
           profile: {
             id: chance.integer({ min: 1, max: 2000 }),
-            avatar: "/src/assets/images/profile/user-3.jpg",
+            avatar: user3,
             name: 'Deran Mac',
             time: '8 min ago ',
           },
@@ -49,7 +58,7 @@ const posts: PostType[] = [
           id: chance.integer({ min: 1, max: 2000 }),
           profile: {
             id: chance.integer({ min: 1, max: 2000 }),
-            avatar: "/src/assets/images/profile/user-4.jpg",
+            avatar: user4,
             name: 'Jonathan Bg',
             time: '5 min ago ',
           },
@@ -64,7 +73,7 @@ const posts: PostType[] = [
                 id: chance.integer({ min: 1, max: 2000 }),
                 profile: {
                   id: chance.integer({ min: 1, max: 2000 }),
-                  avatar: "/src/assets/images/profile/user-5.jpg",
+                  avatar: user5,
                   name: 'Carry minati',
                   time: 'just now ',
                 },
@@ -86,7 +95,7 @@ const posts: PostType[] = [
     id: chance.integer({ min: 1, max: 2000 }),
     profile: {
       id: chance.integer({ min: 1, max: 2000 }),
-      avatar: "/src/assets/images/profile/user-5.jpg",
+      avatar: user5,
       name: 'Carry Minati',
       time: 'now',
     },
@@ -104,7 +113,7 @@ const posts: PostType[] = [
     id: chance.integer({ min: 1, max: 2000 }),
     profile: {
       id: chance.integer({ min: 1, max: 2000 }),
-      avatar: "/src/assets/images/profile/user-2.jpg",
+      avatar: user2,
       name: 'Genelia Desouza',
       time: '15 min ago ',
     },
@@ -112,11 +121,11 @@ const posts: PostType[] = [
       content: chance.paragraph({ sentences: 2 }),
       images: [
         {
-          img: "/src/assets/images/products/s2.jpg",
+          img: s2,
           title: 'Image Title',
         },
         {
-          img: "/src/assets/images/products/s4.jpg",
+          img: s4,
           title: 'Painter',
         },
       ],
@@ -129,7 +138,7 @@ const posts: PostType[] = [
           id: chance.integer({ min: 1, max: 2000 }),
           profile: {
             id: chance.integer({ min: 1, max: 2000 }),
-            avatar: "/src/assets/images/profile/user-3.jpg",
+            avatar: user3,
             name: 'Ritesh Deshmukh',
             time: '15 min ago ',
           },
@@ -149,7 +158,7 @@ const posts: PostType[] = [
     id: chance.integer({ min: 1, max: 2000 }),
     profile: {
       id: chance.integer({ min: 1, max: 2000 }),
-      avatar: "/src/assets/images/profile/user-6.jpg",
+      avatar: user6,
       name: 'Himesh R',
       time: '15 min ago ',
     },

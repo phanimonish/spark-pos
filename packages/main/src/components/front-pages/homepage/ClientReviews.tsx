@@ -8,6 +8,7 @@ import React from "react";
 import review1 from "/src/assets/images/profile/user-2.jpg";
 import review2 from "/src/assets/images/profile/user-3.jpg";
 import review3 from "/src/assets/images/profile/user-4.jpg";
+import quotesSvg from "/src/assets/images/front-pages/background/quotes.svg"
 
 const userReview = [
   {
@@ -105,7 +106,7 @@ const ClientReviews = () => {
                       <div className="ms-auto">
                         <span className="h-12 w-12 rounded-full bg-primary flex justify-center items-center">
                           <img
-                            src="/src/assets/images/front-pages/background/quotes.svg"
+                            src={quotesSvg}
                             alt="icon"
                             height={20}
                             width={20}

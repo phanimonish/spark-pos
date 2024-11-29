@@ -13,7 +13,7 @@ import SimpleBar from "simplebar-react";
 import { Icon } from "@iconify/react";
 import { EmailContext } from "@src/context/EmailContext";
 import React from 'react';
-
+import emailSv from "/src/assets/images/backgrounds/emailSv.png"
 
 // Define the props interface
 interface MailListItemProps {
@@ -52,7 +52,7 @@ const EmailContent: React.FC<MailListItemProps> = ({
         </div>
         <h4></h4>
         <img
-          src="/src/assets/images/backgrounds/emailSv.png"
+          src={emailSv}
           alt="Email Icon"
           width="250"
           height="250"

@@ -2,6 +2,7 @@ import { Card } from "flowbite-react";
 
 import CardBox from "@src/components/shared/CardBox";
 import CodeModal from "../CodeModal";
+import user2 from "/src/assets/images/profile/user-2.jpg"
 
 
 const CustomImageREnder = () => {
@@ -19,7 +20,7 @@ const CustomImageREnder = () => {
             <Image
               width={500}
               height={500}
-              src="/src/assets/images/blog/blog-img2.jpg"
+              src={user2}
               alt="image 1"
             />
           )}
@@ -41,7 +42,7 @@ const CustomImageREnder = () => {
             <img
               width={500}
               height={500}
-              src="/src/assets/images/blog/blog-img2.jpg"
+              src={user2}
               alt="image 1"
             />
           )}

@@ -1,12 +1,27 @@
 import { EmailType } from '../../types/apps/email';
 import mock from '../mock';
 import { sub } from 'date-fns';
+import user2 from '/src/assets/images/profile/user-2.jpg';
+import user3 from '/src/assets/images/profile/user-3.jpg';
+import user4 from '/src/assets/images/profile/user-4.jpg';
+import user5 from '/src/assets/images/profile/user-5.jpg';
+import user6 from '/src/assets/images/profile/user-6.jpg';
+import user7 from '/src/assets/images/profile/user-7.jpg';
+import user8 from '/src/assets/images/profile/user-8.jpg';
+import user10 from "/src/assets/images/profile/user-10.jpg";
+import user9 from "/src/assets/images/profile/user-9.jpg";
+
+import adobe from '/src/assets/images/chat/icon-adobe.svg';
+import chrome from '/src/assets/images/chat/icon-chrome.svg';
+import figma from '/src/assets/images/chat/icon-figma.svg';
+import java from '/src/assets/images/chat/icon-javascript.svg';
+import zip from '/src/assets/images/chat/icon-zip-folder.svg';
 
 const EmailData: EmailType[] = [
   {
     id: 1,
     from: 'James Smith',
-    thumbnail: "/src/assets/images/profile/user-10.jpg",
+    thumbnail: user10,
     subject: 'Kindly check this latest updated',
     time: sub(new Date(), { days: 0, hours: 1, minutes: 45 }),
     To: 'abc@company.com',
@@ -30,19 +45,19 @@ const EmailData: EmailType[] = [
     attchments: [
       {
         id: '#1Attach',
-        image: "/src/assets/images/chat/icon-adobe.svg",
+        image: adobe,
         title: 'adobe.pdf',
         fileSize: '2MB',
       },
       {
         id: '#2Attach',
-        image: "/src/assets/images/chat/icon-chrome.svg",
+        image: chrome,
         title: 'abouts.html',
         fileSize: '2MB',
       },
       {
         id: '#3Attach',
-        image: "/src/assets/images/chat/icon-zip-folder.svg",
+        image: zip,
         title: 'cheese.zip',
         fileSize: '2MB',
       },
@@ -51,7 +66,7 @@ const EmailData: EmailType[] = [
   {
     id: 2,
     from: 'Michael Smith',
-    thumbnail: "/src/assets/images/profile/user-2.jpg",
+    thumbnail: user2,
     subject: 'Fact that a reader will be distracted.',
     time: sub(new Date(), { days: 0, hours: 3, minutes: 45 }),
     To: 'abc@company.com',
@@ -77,7 +92,7 @@ const EmailData: EmailType[] = [
   {
     id: 3,
     from: 'Robert Smith',
-    thumbnail: "/src/assets/images/profile/user-3.jpg",
+    thumbnail: user3,
     subject: 'The point of using Lorem Ipsum is that it has a more-or-less normal',
     time: sub(new Date(), { days: 0, hours: 11, minutes: 45 }),
     To: 'abc@company.com',
@@ -97,13 +112,13 @@ const EmailData: EmailType[] = [
     attchments: [
       {
         id: '#4Attach',
-        image: "/src/assets/images/chat/icon-figma.svg",
+        image: figma,
         title: 'service.fig',
         fileSize: '2MB',
       },
       {
         id: '#5Attach',
-        image: "/src/assets/images/chat/icon-javascript.svg",
+        image: java,
         title: 'abouts.js',
         fileSize: '2MB',
       },
@@ -112,7 +127,7 @@ const EmailData: EmailType[] = [
   {
     id: 4,
     from: 'Maria Garcia',
-    thumbnail: "/src/assets/images/profile/user-4.jpg",
+    thumbnail: user4,
     subject: 'Contrary to popular belief, Lorem Ipsum is.',
     time: sub(new Date(), { days: 1, hours: 2, minutes: 45 }),
     To: 'abc@company.com',
@@ -134,7 +149,7 @@ const EmailData: EmailType[] = [
   {
     id: 5,
     from: 'David Smith',
-    thumbnail: "/src/assets/images/profile/user-5.jpg",
+    thumbnail: user5,
     subject: 'Literature from 45 BC, making',
     time: sub(new Date(), { days: 1, hours: 8, minutes: 45 }),
     To: 'abc@company.com',
@@ -156,7 +171,7 @@ const EmailData: EmailType[] = [
   {
     id: 6,
     from: 'Maria Rodriguez',
-    thumbnail: "/src/assets/images/profile/user-6.jpg",
+    thumbnail: user6,
     subject: 'Latin professor at Hampden-Sydney College.',
     time: sub(new Date(), { days: 1, hours: 10, minutes: 45 }),
     To: 'abc@company.com',
@@ -178,7 +193,7 @@ const EmailData: EmailType[] = [
   {
     id: 7,
     from: 'Mary Smith',
-    thumbnail: "/src/assets/images/profile/user-7.jpg",
+    thumbnail: user7,
     subject: 'the cites of the word in classical.',
     time: sub(new Date(), { days: 1, hours: 11, minutes: 45 }),
     To: 'abc@company.com',
@@ -200,7 +215,7 @@ const EmailData: EmailType[] = [
   {
     id: 8,
     from: 'Maria Hernandez',
-    thumbnail: "/src/assets/images/profile/user-8.jpg",
+    thumbnail: user8,
     subject: ' This book is a treatise on the theory of ethics.',
     time: sub(new Date(), { days: 2, hours: 1, minutes: 45 }),
     To: 'abc@company.com',
@@ -222,7 +237,7 @@ const EmailData: EmailType[] = [
   {
     id: 9,
     from: 'Maria Martinez',
-    thumbnail: "/src/assets/images/profile/user-9.jpg",
+    thumbnail: user9,
     subject: 'Lorem Ipsum used since the 1500s is reproduced.',
     time: sub(new Date(), { days: 2, hours: 3, minutes: 45 }),
     To: 'abc@company.com',
@@ -244,7 +259,7 @@ const EmailData: EmailType[] = [
   {
     id: 10,
     from: 'James Johnson',
-    thumbnail: "/src/assets/images/profile/user-2.jpg",
+    thumbnail: user2,
     subject: 'accompanied by English versions from the 1914 translation.',
     time: sub(new Date(), { days: 2, hours: 8, minutes: 45 }),
     To: 'abc@company.com',
@@ -266,7 +281,7 @@ const EmailData: EmailType[] = [
   {
     id: 11,
     from: 'James Smith',
-    thumbnail: "/src/assets/images/profile/user-3.jpg",
+    thumbnail: user3,
     subject: 'All the Lorem Ipsum generators on the Internet.',
     time: sub(new Date(), { days: 2, hours: 9, minutes: 45 }),
     To: 'abc@company.com',
@@ -288,7 +303,7 @@ const EmailData: EmailType[] = [
   {
     id: 12,
     from: 'Michael Smith',
-    thumbnail: "/src/assets/images/profile/user-7.jpg",
+    thumbnail: user7,
     subject: 'Latin words, combined with a handful.',
     time: sub(new Date(), { days: 2, hours: 11, minutes: 45 }),
     To: 'abc@company.com',
@@ -310,7 +325,7 @@ const EmailData: EmailType[] = [
   {
     id: 13,
     from: 'Robert Smith',
-    thumbnail: "/src/assets/images/profile/user-2.jpg",
+    thumbnail: user2,
     subject: 'If you are going to use a passage.',
     time: sub(new Date(), { days: 3, hours: 2, minutes: 45 }),
     To: 'abc@company.com',
@@ -332,7 +347,7 @@ const EmailData: EmailType[] = [
   {
     id: 14,
     from: 'Maria Garcia',
-    thumbnail: "/src/assets/images/profile/user-3.jpg",
+    thumbnail: user3,
     subject: 'piece of classical Latin literature.',
     time: sub(new Date(), { days: 3, hours: 11, minutes: 45 }),
     To: 'abc@company.com',
@@ -354,7 +369,7 @@ const EmailData: EmailType[] = [
   {
     id: 15,
     from: 'David Smith',
-    thumbnail: "/src/assets/images/profile/user-4.jpg",
+    thumbnail: user4,
     subject: 'first true generator on the Internet.',
     time: sub(new Date(), { days: 3, hours: 4, minutes: 45 }),
     To: 'abc@company.com',
@@ -376,7 +391,7 @@ const EmailData: EmailType[] = [
   {
     id: 16,
     from: 'Maria Rodriguez',
-    thumbnail: "/src/assets/images/profile/user-5.jpg",
+    thumbnail: user5,
     subject: 'combined with a handful of model sentence structure.',
     time: sub(new Date(), { days: 4, hours: 1, minutes: 45 }),
     To: 'abc@company.com',
@@ -398,7 +413,7 @@ const EmailData: EmailType[] = [
   {
     id: 17,
     from: 'Mary Smith',
-    thumbnail: "/src/assets/images/profile/user-6.jpg",
+    thumbnail: user6,
     subject: "randomised words which don't look even.",
     time: sub(new Date(), { days: 4, hours: 1, minutes: 45 }),
     To: 'abc@company.com',
@@ -420,7 +435,7 @@ const EmailData: EmailType[] = [
   {
     id: 18,
     from: 'Maria Hernandez',
-    thumbnail: "/src/assets/images/profile/user-7.jpg",
+    thumbnail: user7,
     subject: 'Lorem Ipsum generators on the Internet tend.',
     time: sub(new Date(), { days: 4, hours: 1, minutes: 45 }),
     To: 'abc@company.com',
@@ -442,7 +457,7 @@ const EmailData: EmailType[] = [
   {
     id: 19,
     from: 'Maria Martinez',
-    thumbnail: "/src/assets/images/profile/user-8.jpg",
+    thumbnail: user8,
     subject: 'combined with a handful of model.',
     time: sub(new Date(), { days: 4, hours: 1, minutes: 45 }),
     To: 'abc@company.com',
@@ -464,7 +479,7 @@ const EmailData: EmailType[] = [
   {
     id: 20,
     from: 'James Johnson',
-    thumbnail: "/src/assets/images/profile/user-10.jpg",
+    thumbnail: user10,
     subject: 'The Extremes of Good and Evil.',
     time: sub(new Date(), { days: 4, hours: 1, minutes: 45 }),
     To: 'abc@company.com',

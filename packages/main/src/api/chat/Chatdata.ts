@@ -4,6 +4,21 @@ import { sub } from 'date-fns';
 import { uniqueId } from 'lodash';
 import { ChatsType } from '../../context/ChatContext';
 
+import user2 from '/src/assets/images/profile/user-2.jpg';
+import user3 from '/src/assets/images/profile/user-3.jpg';
+import user4 from '/src/assets/images/profile/user-4.jpg';
+import user5 from '/src/assets/images/profile/user-5.jpg';
+import user8 from '/src/assets/images/profile/user-8.jpg';
+import user10 from "/src/assets/images/profile/user-10.jpg";
+import user9 from "/src/assets/images/profile/user-9.jpg";
+import s1 from '/src/assets/images/blog/blog-img1.jpg';
+
+import adobe from '/src/assets/images/chat/icon-adobe.svg';
+import chrome from '/src/assets/images/chat/icon-chrome.svg';
+import figma from '/src/assets/images/chat/icon-figma.svg';
+import java from '/src/assets/images/chat/icon-javascript.svg';
+import zip from '/src/assets/images/chat/icon-zip-folder.svg';
+
 const chance = new Chance();
 
 const ChatData: ChatsType[] = [
@@ -11,7 +26,7 @@ const ChatData: ChatsType[] = [
     id: 1,
     name: 'James Johnson',
     status: 'online',
-    thumb: "/src/assets/images/profile/user-10.jpg",
+    thumb: user10,
     recent: false,
     excerpt: 'Theme Developer',
     messages: [
@@ -21,11 +36,11 @@ const ChatData: ChatsType[] = [
         senderId: 1,
         type: 'text',
         attachment: [
-          { icon: "/src/assets/images/chat/icon-adobe.svg", file: 'service-task.pdf', fileSize: '2MB' },
-          { icon: "/src/assets/images/chat/icon-chrome.svg", file: 'homepage-design.fig', fileSize: '3MB' },
-          { icon: "/src/assets/images/chat/icon-figma.svg", file: 'about-us.html', fileSize: '1KB' },
-          { icon: "/src/assets/images/chat/icon-javascript.svg", file: 'work-project.zip', fileSize: '20MB' },
-          { icon: "/src/assets/images/chat/icon-zip-folder.svg", file: 'custom.js', fileSize: '2MB' },
+          { icon: adobe, file: 'service-task.pdf', fileSize: '2MB' },
+          { icon: chrome, file: 'homepage-design.fig', fileSize: '3MB' },
+          { icon: figma, file: 'about-us.html', fileSize: '1KB' },
+          { icon: java, file: 'work-project.zip', fileSize: '20MB' },
+          { icon: zip, file: 'custom.js', fileSize: '2MB' },
         ],
         id: uniqueId(),
       },
@@ -46,7 +61,7 @@ const ChatData: ChatsType[] = [
         id: uniqueId(),
       },
       {
-        msg: '/src/assets/images/blog/blog-img1.jpg',
+        msg: s1,
         senderId: uniqueId(),
         type: 'image',
         attachment: [],
@@ -66,7 +81,7 @@ const ChatData: ChatsType[] = [
     id: 2,
     name: 'Maria Hernandez',
     status: 'away',
-    thumb: '/src/assets/images/profile/user-9.jpg',
+    thumb: user9,
     recent: true,
     excerpt: 'Doctor',
     messages: [
@@ -76,10 +91,10 @@ const ChatData: ChatsType[] = [
         senderId: uniqueId(),
         type: 'text',
         attachment: [
-          { icon: "/src/assets/images/chat/icon-adobe.svg", file: 'service-task.pdf', fileSize: '2MB' },
-          { icon: "/src/assets/images/chat/icon-chrome.svg", file: 'homepage-design.fig', fileSize: '3MB' },
-          { icon: "/src/assets/images/chat/icon-javascript.svg", file: 'work-project.zip', fileSize: '20MB' },
-          { icon: "/src/assets/images/chat/icon-zip-folder.svg", file: 'custom.js', fileSize: '2MB' },
+          { icon: adobe, file: 'service-task.pdf', fileSize: '2MB' },
+          { icon: chrome, file: 'homepage-design.fig', fileSize: '3MB' },
+          { icon: java, file: 'work-project.zip', fileSize: '20MB' },
+          { icon: zip, file: 'custom.js', fileSize: '2MB' },
         ],
         id: uniqueId(),
       },
@@ -100,7 +115,7 @@ const ChatData: ChatsType[] = [
         id: uniqueId(),
       },
       {
-        msg: '/src/assets/images/blog/blog-img1.jpg',
+        msg: s1,
         senderId: 2,
         type: 'image',
         attachment: [],
@@ -120,7 +135,7 @@ const ChatData: ChatsType[] = [
     id: 3,
     name: 'David Smith',
     status: 'busy',
-    thumb: '/src/assets/images/profile/user-3.jpg',
+    thumb: user3,
     recent: false,
     excerpt: 'Hacker',
     messages: [
@@ -130,8 +145,8 @@ const ChatData: ChatsType[] = [
         senderId: 1,
         type: 'text',
         attachment: [
-          { icon: "/src/assets/images/chat/icon-adobe.svg", file: 'service-task.pdf', fileSize: '2MB' },
-          { icon: "/src/assets/images/chat/icon-zip-folder.svg", file: 'custom.js', fileSize: '2MB' },
+          { icon: adobe, file: 'service-task.pdf', fileSize: '2MB' },
+          { icon: zip, file: 'custom.js', fileSize: '2MB' },
         ],
         id: uniqueId(),
       },
@@ -166,7 +181,7 @@ const ChatData: ChatsType[] = [
     id: 4,
     name: 'Maria Rodriguez',
     status: 'offline',
-    thumb: '/src/assets/images/profile/user-2.jpg',
+    thumb: user2,
     recent: true,
     excerpt: 'Please wait outside of the house',
     messages: [
@@ -184,14 +199,14 @@ const ChatData: ChatsType[] = [
         senderId: 4,
         type: 'text',
         attachment: [
-          { icon: "/src/assets/images/chat/icon-javascript.svg", file: 'work-project.zip', fileSize: '20MB' },
-          { icon: "/src/assets/images/chat/icon-zip-folder.svg", file: 'custom.js', fileSize: '2MB' },
+          { icon: java, file: 'work-project.zip', fileSize: '20MB' },
+          { icon: zip, file: 'custom.js', fileSize: '2MB' },
         ],
         id: uniqueId(),
       },
       {
         createdAt: sub(new Date(), { hours: 11 }),
-        msg: '/src/assets/images/blog/blog-img1.jpg',
+        msg: s1,
         senderId: uniqueId(),
         type: 'image',
         attachment: [],
@@ -219,7 +234,7 @@ const ChatData: ChatsType[] = [
     id: 5,
     name: 'Robert Smith',
     status: 'online',
-    thumb: '/src/assets/images/profile/user-5.jpg',
+    thumb: user5,
     recent: true,
     excerpt: 'Front End Developer',
     messages: [
@@ -229,11 +244,11 @@ const ChatData: ChatsType[] = [
         senderId: 1,
         type: 'text',
         attachment: [
-          { icon: "/src/assets/images/chat/icon-adobe.svg", file: 'service-task.pdf', fileSize: '2MB' },
-          { icon: "/src/assets/images/chat/icon-chrome.svg", file: 'homepage-design.fig', fileSize: '3MB' },
-          { icon: "/src/assets/images/chat/icon-figma.svg", file: 'about-us.html', fileSize: '1KB' },
-          { icon: "/src/assets/images/chat/icon-javascript.svg", file: 'work-project.zip', fileSize: '20MB' },
-          { icon: "/src/assets/images/chat/icon-zip-folder.svg", file: 'custom.js', fileSize: '2MB' },
+          { icon: adobe, file: 'service-task.pdf', fileSize: '2MB' },
+          { icon: chrome, file: 'homepage-design.fig', fileSize: '3MB' },
+          { icon: figma, file: 'about-us.html', fileSize: '1KB' },
+          { icon: java, file: 'work-project.zip', fileSize: '20MB' },
+          { icon: zip, file: 'custom.js', fileSize: '2MB' },
         ],
         id: uniqueId(),
       },
@@ -254,7 +269,7 @@ const ChatData: ChatsType[] = [
         id: uniqueId(),
       },
       {
-        msg: '/src/assets/images/blog/blog-img1.jpg',
+        msg: s1,
         senderId: 5,
         type: 'image',
         attachment: [],
@@ -274,7 +289,7 @@ const ChatData: ChatsType[] = [
     id: 6,
     name: 'Joseph Sarah',
     status: 'busy',
-    thumb: '/src/assets/images/profile/user-10.jpg',
+    thumb: user10,
     recent: false,
     excerpt: 'Graphics Designer',
     messages: [
@@ -284,14 +299,14 @@ const ChatData: ChatsType[] = [
         senderId: 1,
         type: 'text',
         attachment: [
-          { icon: "/src/assets/images/chat/icon-chrome.svg", file: 'homepage-design.fig', fileSize: '3MB' },
-          { icon: "/src/assets/images/chat/icon-javascript.svg", file: 'work-project.zip', fileSize: '20MB' },
-          { icon: "/src/assets/images/chat/icon-zip-folder.svg", file: 'custom.js', fileSize: '2MB' },
+          { icon: chrome, file: 'homepage-design.fig', fileSize: '3MB' },
+          { icon: java, file: 'work-project.zip', fileSize: '20MB' },
+          { icon: zip, file: 'custom.js', fileSize: '2MB' },
         ],
         id: uniqueId(),
       },
       {
-        msg: '/src/assets/images/blog/blog-img1.jpg',
+        msg: s1,
         senderId: uniqueId(),
         type: 'image',
         attachment: [],
@@ -319,7 +334,7 @@ const ChatData: ChatsType[] = [
     id: 7,
     name: 'Thomas Smith',
     status: 'away',
-    thumb: '/src/assets/images/profile/user-8.jpg',
+    thumb: user8,
     recent: true,
     excerpt: 'Back End Developer',
     messages: [
@@ -329,8 +344,8 @@ const ChatData: ChatsType[] = [
         senderId: 1,
         type: 'text',
         attachment: [
-          { icon: "/src/assets/images/chat/icon-adobe.svg", file: 'service-task.pdf', fileSize: '2MB' },
-          { icon: "/src/assets/images/chat/icon-chrome.svg", file: 'homepage-design.fig', fileSize: '3MB' },
+          { icon: adobe, file: 'service-task.pdf', fileSize: '2MB' },
+          { icon: chrome, file: 'homepage-design.fig', fileSize: '3MB' },
         ],
         id: uniqueId(),
       },
@@ -364,7 +379,7 @@ const ChatData: ChatsType[] = [
     id: 8,
     name: 'David Elizabeth',
     status: 'offline',
-    thumb: '/src/assets/images/profile/user-3.jpg',
+    thumb: user3,
     recent: false,
     excerpt: 'Theme Developer',
     messages: [
@@ -374,9 +389,9 @@ const ChatData: ChatsType[] = [
         senderId: 1,
         type: 'text',
         attachment: [
-          { icon: "/src/assets/images/chat/icon-adobe.svg", file: 'service-task.pdf', fileSize: '2MB' },
-          { icon: "/src/assets/images/chat/icon-javascript.svg", file: 'work-project.zip', fileSize: '20MB' },
-          { icon: "/src/assets/images/chat/icon-zip-folder.svg", file: 'custom.js', fileSize: '2MB' },
+          { icon: adobe, file: 'service-task.pdf', fileSize: '2MB' },
+          { icon: java, file: 'work-project.zip', fileSize: '20MB' },
+          { icon: zip, file: 'custom.js', fileSize: '2MB' },
         ],
         id: uniqueId(),
       },
@@ -410,7 +425,7 @@ const ChatData: ChatsType[] = [
     id: 9,
     name: 'Charles Martha',
     status: 'online',
-    thumb: '/src/assets/images/profile/user-4.jpg',
+    thumb: user4,
     recent: false,
     excerpt: 'Administrator',
     messages: [
@@ -420,8 +435,8 @@ const ChatData: ChatsType[] = [
         senderId: 1,
         type: 'text',
         attachment: [
-          { icon: "/src/assets/images/chat/icon-javascript.svg", file: 'work-project.zip', fileSize: '20MB' },
-          { icon: "/src/assets/images/chat/icon-zip-folder.svg", file: 'custom.js', fileSize: '2MB' },
+          { icon: java, file: 'work-project.zip', fileSize: '20MB' },
+          { icon: zip, file: 'custom.js', fileSize: '2MB' },
         ],
         id: uniqueId(),
       },
@@ -463,7 +478,7 @@ const ChatData: ChatsType[] = [
     id: 10,
     name: 'Samuel Eliza',
     status: 'online',
-    thumb: '/src/assets/images/profile/user-5.jpg',
+    thumb: user5,
     recent: false,
     excerpt: 'Doctor',
     messages: [
@@ -473,8 +488,8 @@ const ChatData: ChatsType[] = [
         senderId: 1,
         type: 'text',
         attachment: [
-          { icon: "/src/assets/images/chat/icon-adobe.svg", file: 'service-task.pdf', fileSize: '2MB' },
-          { icon: "/src/assets/images/chat/icon-zip-folder.svg", file: 'custom.js', fileSize: '2MB' },
+          { icon: adobe, file: 'service-task.pdf', fileSize: '2MB' },
+          { icon: zip, file: 'custom.js', fileSize: '2MB' },
         ],
         id: uniqueId(),
       },

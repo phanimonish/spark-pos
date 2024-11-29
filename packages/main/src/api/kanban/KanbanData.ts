@@ -1,6 +1,10 @@
 
 import { TodoCategory } from '../../types/apps/kanban';
 import mock from '../mock';
+import kanbanImg1 from "/src/assets/images/backgrounds/kanban-img-1.jpg"
+import kanbanImg2 from "/src/assets/images/backgrounds/kanban-img-2.jpg"
+import kanbanImg3 from "/src/assets/images/backgrounds/kanban-img-3.jpg"
+import kanbanImg4 from "/src/assets/images/backgrounds/kanban-img-4.jpg"
 
 const KanbanData : TodoCategory[] =  [
   {
@@ -10,7 +14,7 @@ const KanbanData : TodoCategory[] =  [
       {
         id: '101',
         task: 'This is first task',
-        taskImage: '/src/assets/images/backgrounds/kanban-img-1.jpg',
+        taskImage: kanbanImg1,
         taskText: '',
         date: '24 july',
         taskProperty: 'Design',
@@ -52,7 +56,7 @@ const KanbanData : TodoCategory[] =  [
       {
         id: '105',
         task: 'Battle with fire',
-        taskImage: '/src/assets/images/backgrounds/kanban-img-2.jpg',
+        taskImage: kanbanImg2,
         taskText: '',
         date: '24 july',
         taskProperty: 'Design',
@@ -86,7 +90,7 @@ const KanbanData : TodoCategory[] =  [
       {
         id: '108',
         task: 'Redesign overview',
-        taskImage: '/src/assets/images/backgrounds/kanban-img-3.jpg',
+        taskImage: kanbanImg3,
         taskText: '',
         date: '14 july',
         taskProperty: 'Design',
@@ -101,7 +105,7 @@ const KanbanData : TodoCategory[] =  [
       {
         id: '109',
         task: 'Usability testing',
-        taskImage: '/src/assets/images/backgrounds/kanban-img-4.jpg',
+        taskImage: kanbanImg4,
         taskText: '',
         date: '24 july',
         taskProperty: 'Research',

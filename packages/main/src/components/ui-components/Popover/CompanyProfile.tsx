@@ -2,6 +2,7 @@
 import CardBox from "@src/components/shared/CardBox";
 import { Popover, Button } from "flowbite-react";
 import CodeModal from "../CodeModal";
+import user3 from "/src/assets/images/profile/user-3.jpg"
 
 const CompanyProfile = () => {
   return (
@@ -12,6 +13,7 @@ const CompanyProfile = () => {
           <CodeModal>
             {`
     import { Popover, Button } from "flowbite-react";
+    import user3 from "/src/assets/images/profile/user-3.jpg"
 
     <Popover
           aria-labelledby="profile-popover"
@@ -21,7 +23,7 @@ const CompanyProfile = () => {
                 <a href="#">
                   <img
                     className="h-10 w-10 rounded-full"
-                    src="/src/assets/images/profile/user-3.jpg"
+                    src={user3}
                     alt="Jese Leos"
                   />
                 </a>
@@ -91,7 +93,7 @@ const CompanyProfile = () => {
                 <a href="#">
                   <img
                     className="h-10 w-10 rounded-full"
-                    src="/src/assets/images/profile/user-3.jpg"
+                    src={user3}
                     alt="Jese Leos"
                   />
                 </a>

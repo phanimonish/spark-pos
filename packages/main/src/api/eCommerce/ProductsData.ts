@@ -1,7 +1,18 @@
 import mock from '../mock';
 import { sub } from 'date-fns';
 import { Chance } from 'chance';
-
+import s1 from '/src/assets/images/products/s1.jpg';
+import s2 from '/src/assets/images/products/s2.jpg';
+import s3 from '/src/assets/images/products/s3.jpg';
+import s4 from '/src/assets/images/products/s4.jpg';
+import s5 from '/src/assets/images/products/s5.jpg';
+import s6 from '/src/assets/images/products/s6.jpg';
+import s7 from '/src/assets/images/products/s7.jpg';
+import s8 from '/src/assets/images/products/s8.jpg';
+import s9 from '/src/assets/images/products/s9.jpg';
+import s10 from '/src/assets/images/products/s10.jpg';
+import s11 from '/src/assets/images/products/s11.jpg';
+import s12 from '/src/assets/images/products/s12.jpg';
 const chance = new Chance();
 
 const ProductsData = [
@@ -17,7 +28,7 @@ const ProductsData = [
     stock: true,
     qty: 1,
     colors: ['#1890FF'],
-    photo: "/src/assets/images/products/s1.jpg",
+    photo: s1,
     id: 1,
     created: sub(new Date(), { days: 8, hours: 6, minutes: 20 }),
     description: chance.paragraph({ sentences: 2 }),
@@ -34,7 +45,7 @@ const ProductsData = [
     stock: false,
     qty: 1,
     colors: ['#1890FF', '#94D82D', '#FF4842'],
-    photo: "/src/assets/images/products/s2.jpg",
+    photo: s2,
     id: 2,
     created: sub(new Date(), { days: 10, hours: 8, minutes: 69 }),
     description: chance.paragraph({ sentences: 2 }),
@@ -51,7 +62,7 @@ const ProductsData = [
     stock: true,
     qty: 1,
     colors: ['#FF4842', '#1890FF', '#94D82D'],
-    photo: "/src/assets/images/products/s3.jpg",
+    photo: s3,
     id: 3,
     created: sub(new Date(), { days: 8, hours: 6, minutes: 20 }),
     description: chance.paragraph({ sentences: 2 }),
@@ -68,7 +79,7 @@ const ProductsData = [
     stock: true,
     qty: 1,
     colors: ['#1890FF', '#94D82D', '#FFC107'],
-    photo: "/src/assets/images/products/s4.jpg",
+    photo: s4,
     id: 4,
     created: sub(new Date(), { days: 4, hours: 9, minutes: 40 }),
     description: chance.paragraph({ sentences: 2 }),
@@ -85,7 +96,7 @@ const ProductsData = [
     stock: false,
     qty: 1,
     colors: ['#00AB55', '#000000'],
-    photo: "/src/assets/images/products/s5.jpg",
+    photo: s5,
     id: 5,
     created: sub(new Date(), { days: 2, hours: 5, minutes: 50 }),
     description: chance.paragraph({ sentences: 2 }),
@@ -102,7 +113,7 @@ const ProductsData = [
     stock: true,
     qty: 1,
     colors: ['#FFC0CB', '#FF4842'],
-    photo: "/src/assets/images/products/s6.jpg",
+    photo: s6,
     id: 6,
     created: sub(new Date(), { days: 2, hours: 9, minutes: 45 }),
     description: chance.paragraph({ sentences: 2 }),
@@ -119,7 +130,7 @@ const ProductsData = [
     stock: true,
     qty: 1,
     colors: ['#FF4842', '#1890FF', '#94D82D'],
-    photo: "/src/assets/images/products/s7.jpg",
+    photo: s7,
     id: 7,
     created: sub(new Date(), { days: 6, hours: 10, minutes: 0 }),
     description: chance.paragraph({ sentences: 2 }),
@@ -136,7 +147,7 @@ const ProductsData = [
     stock: true,
     qty: 1,
     colors: ['#1890FF', '#94D82D', '#FFC107'],
-    photo: "/src/assets/images/products/s8.jpg",
+    photo: s8,
     id: 8,
     created: sub(new Date(), { days: 7, hours: 5, minutes: 20 }),
     description: chance.paragraph({ sentences: 2 }),
@@ -153,7 +164,7 @@ const ProductsData = [
     stock: true,
     qty: 1,
     colors: ['#00AB55', '#000000'],
-    photo: '/src/assets/images/products/s9.jpg',
+    photo: s9,
     id: 9,
     created: sub(new Date(), { days: 8, hours: 6, minutes: 20 }),
     description: chance.paragraph({ sentences: 2 }),
@@ -170,7 +181,7 @@ const ProductsData = [
     stock: true,
     qty: 1,
     colors: ['#FFC0CB', '#FF4842'],
-    photo: "/src/assets/images/products/s10.jpg",
+    photo: s10,
     id: 10,
     created: sub(new Date(), { days: 6, hours: 6, minutes: 20 }),
     description: chance.paragraph({ sentences: 2 }),
@@ -187,7 +198,7 @@ const ProductsData = [
     stock: true,
     qty: 1,
     colors: ['#FF4842', '#1890FF', '#94D82D'],
-    photo: "/src/assets/images/products/s11.jpg",
+    photo: s11,
     id: 11,
     created: sub(new Date(), { days: 1, hours: 6, minutes: 20 }),
     description: chance.paragraph({ sentences: 2 }),
@@ -204,7 +215,7 @@ const ProductsData = [
     stock: true,
     qty: 1,
     colors: ['#1890FF', '#94D82D', '#FFC107'],
-    photo: "/src/assets/images/products/s12.jpg",
+    photo: s12,
     id: 12,
     created: sub(new Date(), { days: 9, hours: 6, minutes: 20 }),
     description: chance.paragraph({ sentences: 2 }),

@@ -1,3 +1,4 @@
+
 import RevenueByProduct from "@src/components/dashboards/Dashboard1/RevenueByProduct";
 import AnnualProfit from "@src/components/dashboards/Dashboard2/AnnualProfit";
 import DailyActivities from "@src/components/dashboards/Dashboard2/DailyActivivities";

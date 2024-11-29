@@ -2,6 +2,15 @@ import { TicketType } from '../../types/apps/ticket';
 import mock from '../mock';
 import { Chance } from 'chance';
 
+import user2 from '/src/assets/images/profile/user-2.jpg';
+import user3 from '/src/assets/images/profile/user-3.jpg';
+import user4 from '/src/assets/images/profile/user-4.jpg';
+import user5 from '/src/assets/images/profile/user-5.jpg';
+import user6 from '/src/assets/images/profile/user-6.jpg';
+import user7 from '/src/assets/images/profile/user-7.jpg';
+import user8 from '/src/assets/images/profile/user-8.jpg';
+import user10 from "/src/assets/images/profile/user-10.jpg";
+
 
 const chance = new Chance();
 
@@ -13,7 +22,7 @@ const TicketData: TicketType[] = [
       'ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos',
     Status: 'Closed',
     Label: 'error',
-    thumb: "/src/assets/images/profile/user-10.jpg",
+    thumb: user10,
     AgentName: 'Liam',
     Date: chance.date(),
     deleted: false,
@@ -25,7 +34,7 @@ const TicketData: TicketType[] = [
       'ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos',
     Status: 'Pending',
     Label: 'warning',
-    thumb: "/src/assets/images/profile/user-2.jpg",
+    thumb: user2,
     AgentName: 'Steve',
     Date: chance.date(),
     deleted: false,
@@ -37,7 +46,7 @@ const TicketData: TicketType[] = [
       'ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos',
     Status: 'Open',
     Label: 'success',
-    thumb: "/src/assets/images/profile/user-3.jpg",
+    thumb: user3,
     AgentName: 'Jack',
     Date: chance.date(),
     deleted: false,
@@ -49,7 +58,7 @@ const TicketData: TicketType[] = [
       'ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos',
     Status: 'Closed',
     Label: 'error',
-    thumb: "/src/assets/images/profile/user-4.jpg",
+    thumb: user4,
     AgentName: 'Steve',
     Date: chance.date(),
     deleted: false,
@@ -61,7 +70,7 @@ const TicketData: TicketType[] = [
       'ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos',
     Status: 'Closed',
     Label: 'error',
-    thumb: "/src/assets/images/profile/user-5.jpg",
+    thumb: user5,
     AgentName: 'Liam',
     Date: chance.date(),
     deleted: false,
@@ -73,7 +82,7 @@ const TicketData: TicketType[] = [
       'ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos',
     Status: 'Pending',
     Label: 'warning',
-    thumb: "/src/assets/images/profile/user-6.jpg",
+    thumb: user6,
     AgentName: 'Jack',
     Date: chance.date(),
     deleted: false,
@@ -85,7 +94,7 @@ const TicketData: TicketType[] = [
       'ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos',
     Status: 'Open',
     Label: 'success',
-    thumb: "/src/assets/images/profile/user-7.jpg",
+    thumb: user7,
     AgentName: 'Steve',
     Date: chance.date(),
     deleted: false,
@@ -97,7 +106,7 @@ const TicketData: TicketType[] = [
       'ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos',
     Status: 'Closed',
     Label: 'error',
-    thumb: "/src/assets/images/profile/user-8.jpg",
+    thumb: user8,
     AgentName: 'John',
     Date: chance.date(),
     deleted: false,

@@ -3,14 +3,35 @@ import { sub } from 'date-fns';
 import { Chance } from 'chance';
 import { uniqueId } from 'lodash';
 import { userType } from '../../types/apps/users';
+import user2 from '/src/assets/images/profile/user-2.jpg';
+import user3 from '/src/assets/images/profile/user-3.jpg';
+import user4 from '/src/assets/images/profile/user-4.jpg';
+import user5 from '/src/assets/images/profile/user-5.jpg';
+import user6 from '/src/assets/images/profile/user-6.jpg';
+import user7 from '/src/assets/images/profile/user-7.jpg';
+import user8 from '/src/assets/images/profile/user-8.jpg';
+import user10 from "/src/assets/images/profile/user-10.jpg";
+import user9 from "/src/assets/images/profile/user-9.jpg";
 
+import s1 from '/src/assets/images/products/s1.jpg';
+import s2 from '/src/assets/images/products/s2.jpg';
+import s3 from '/src/assets/images/products/s3.jpg';
+import s4 from '/src/assets/images/products/s4.jpg';
+import s5 from '/src/assets/images/products/s5.jpg';
+import s6 from '/src/assets/images/products/s6.jpg';
+import s7 from '/src/assets/images/products/s7.jpg';
+import s8 from '/src/assets/images/products/s8.jpg';
+import s9 from '/src/assets/images/products/s9.jpg';
+import s10 from '/src/assets/images/products/s10.jpg';
+import s11 from '/src/assets/images/products/s11.jpg';
+import s12 from '/src/assets/images/products/s12.jpg';
 
 const chance = new Chance();
 
 const users: userType[] = [
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-10.jpg",
+    avatar: user10,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -18,7 +39,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-2.jpg",
+    avatar: user2,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -26,7 +47,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-3.jpg",
+    avatar: user3,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -34,7 +55,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-4.jpg",
+    avatar: user4,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -42,7 +63,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-5.jpg",
+    avatar: user5,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -50,7 +71,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-6.jpg",
+    avatar: user6,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -58,7 +79,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-7.jpg",
+    avatar: user7,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -66,7 +87,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-8.jpg",
+    avatar: user8,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -74,7 +95,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-9.jpg",
+    avatar: user9,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -82,7 +103,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-10.jpg",
+    avatar: user10,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -90,7 +111,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-5.jpg",
+    avatar: user5,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -98,7 +119,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-2.jpg",
+    avatar: user2,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -106,7 +127,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-3.jpg",
+    avatar: user3,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -114,7 +135,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-4.jpg",
+    avatar: user4,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -122,7 +143,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-5.jpg",
+    avatar: user5,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -130,7 +151,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-6.jpg",
+    avatar: user6,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -138,7 +159,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-7.jpg",
+    avatar: user7,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -146,7 +167,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-8.jpg",
+    avatar: user8,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -154,7 +175,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-9.jpg",
+    avatar: user9,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -162,7 +183,7 @@ const users: userType[] = [
   },
   {
     id: uniqueId('#follow_'),
-    avatar: "/src/assets/images/profile/user-10.jpg",
+    avatar: user10,
     name: chance.name(),
     role: chance.profession(),
     country: chance.country({ full: true }),
@@ -173,73 +194,73 @@ const users: userType[] = [
 const gallery = [
   {
     id: uniqueId('#gallery_'),
-    cover: "/src/assets/images/products/s1.jpg",
+    cover: s1,
     name: chance.sentence({ words: 3 }),
     time: sub(new Date(), { days: 8, hours: 6, minutes: 20 }),
   },
   {
     id: uniqueId('#gallery_'),
-    cover: "/src/assets/images/products/s2.jpg",
+    cover: s2,
     name: chance.sentence({ words: 3 }),
     time: sub(new Date(), { days: 8, hours: 4, minutes: 20 }),
   },
   {
     id: uniqueId('#gallery_'),
-    cover: "/src/assets/images/products/s3.jpg",
+    cover: s3,
     name: chance.sentence({ words: 3 }),
     time: sub(new Date(), { days: 8, hours: 3, minutes: 20 }),
   },
   {
     id: uniqueId('#gallery_'),
-    cover: "/src/assets/images/products/s4.jpg",
+    cover: s4,
     name: chance.sentence({ words: 3 }),
     time: sub(new Date(), { days: 8, hours: 2, minutes: 20 }),
   },
   {
     id: uniqueId('#gallery_'),
-    cover: "/src/assets/images/products/s5.jpg",
+    cover: s5,
     name: chance.sentence({ words: 3 }),
     time: sub(new Date(), { days: 8, hours: 1, minutes: 20 }),
   },
   {
     id: uniqueId('#gallery_'),
-    cover: "/src/assets/images/products/s6.jpg",
+    cover: s6,
     name: chance.sentence({ words: 3 }),
     time: sub(new Date(), { days: 7, hours: 6, minutes: 20 }),
   },
   {
     id: uniqueId('#gallery_'),
-    cover: "/src/assets/images/products/s7.jpg",
+    cover: s7,
     name: chance.sentence({ words: 3 }),
     time: sub(new Date(), { days: 6, hours: 6, minutes: 20 }),
   },
   {
     id: uniqueId('#gallery_'),
-    cover: "/src/assets/images/products/s8.jpg",
+    cover: s8,
     name: chance.sentence({ words: 3 }),
     time: sub(new Date(), { days: 5, hours: 6, minutes: 20 }),
   },
   {
     id: uniqueId('#gallery_'),
-    cover: "/src/assets/images/products/s9.jpg",
+    cover: s9,
     name: chance.sentence({ words: 3 }),
     time: sub(new Date(), { days: 4, hours: 6, minutes: 20 }),
   },
   {
     id: uniqueId('#gallery_'),
-    cover: "/src/assets/images/products/s10.jpg",
+    cover: s10,
     name: chance.sentence({ words: 3 }),
     time: sub(new Date(), { days: 3, hours: 6, minutes: 20 }),
   },
   {
     id: uniqueId('#gallery_'),
-    cover: "/src/assets/images/products/s11.jpg",
+    cover: s11,
     name: chance.sentence({ words: 3 }),
     time: sub(new Date(), { days: 2, hours: 6, minutes: 20 }),
   },
   {
     id: uniqueId('#gallery_'),
-    cover: "/src/assets/images/products/s12.jpg",
+    cover: s12,
     name: chance.sentence({ words: 3 }),
     time: sub(new Date(), { days: 1, hours: 6, minutes: 20 }),
   },

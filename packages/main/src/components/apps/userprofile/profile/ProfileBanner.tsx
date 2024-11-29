@@ -13,6 +13,7 @@ import { Button } from "flowbite-react";
 import ProfileTab from "./ProfileTab";
 import { Link } from "react-router-dom";
 import CardBox from "@src/components/shared/CardBox";
+import profileImg from "/src/assets/images/profile/user-1.jpg"
 
 const ProfileBanner = () => {
   return (
@@ -57,7 +58,7 @@ const ProfileBanner = () => {
             <div className="lg:col-span-4 col-span-12 lg:order-2 order-1">
               <div className="text-center -mt-20">
                 <img
-                  src="/src/assets/images/profile/user-1.jpg"
+                  src={profileImg}
                   alt="profile"
                   height="100"
                   width="100"

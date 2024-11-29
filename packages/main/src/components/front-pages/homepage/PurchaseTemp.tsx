@@ -2,15 +2,16 @@
 import Logo from "@src/layouts/full/shared/logo/Logo";
 import { Button } from "flowbite-react";
 import { Link } from "react-router-dom";
-
-
+import leftWidget from "/src/assets/images/front-pages/background/left-widget.png"
+import rightWidget from "/src/assets/images/front-pages/background/right-widget.png"
+ 
 const PurchaseTemp = () => {
   return (
     <>
       <div className="bg-primary lg:py-24 py-12 relative">
         <div className="absolute -start-10 top-24 xl:block hidden">
           <img
-            src="/src/assets/images/front-pages/background/left-widget.png"
+            src={leftWidget}
             height={420}
             width={420}
             alt="widget"
@@ -35,7 +36,7 @@ const PurchaseTemp = () => {
         </div>
         <div className="absolute -end-10 top-24 xl:block hidden">
           <img
-            src="/src/assets/images/front-pages/background/right-widget.png"
+            src={rightWidget}
             height={420}
             width={420}
             alt="widget"

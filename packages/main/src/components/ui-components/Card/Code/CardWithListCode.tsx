@@ -1,6 +1,7 @@
 
 import CodeModal from '../../CodeModal'
 
+
 const CardWithListCode = () => {
   return (
     <div>
@@ -29,7 +30,7 @@ const CardWithListCode = () => {
                     <Image
                       alt="Neil image"
                       height="32"
-                      src="/src/assets/images/profile/user-2.jpg"
+                      src={user2}
                       width="32"
                       className="rounded-full"
                     />
@@ -53,7 +54,7 @@ const CardWithListCode = () => {
                     <Image
                       alt="Bonnie image"
                       height="32"
-                      src="/src/assets/images/profile/user-3.jpg"
+                      src={user3}
                       width="32"
                       className="rounded-full"
                     />
@@ -77,7 +78,7 @@ const CardWithListCode = () => {
                     <Image
                       alt="Michael image"
                       height="32"
-                      src="/src/assets/images/profile/user-4.jpg"
+                      src={user4}
                       width="32"
                       className="rounded-full"
                     />
@@ -101,7 +102,7 @@ const CardWithListCode = () => {
                     <Image
                       alt="Lana image"
                       height="32"
-                      src="/src/assets/images/profile/user-5.jpg"
+                      src={user5}
                       width="32"
                       className="rounded-full"
                     />
@@ -125,7 +126,7 @@ const CardWithListCode = () => {
                     <Image
                       alt="Thomas image"
                       height="32"
-                      src="/src/assets/images/profile/user-6.jpg"
+                      src={user6}
                       width="32"
                       className="rounded-full"
                     />
@@ -149,7 +150,7 @@ const CardWithListCode = () => {
                     <Image
                       alt="Thomas image"
                       height="32"
-                      src="/src/assets/images/profile/user-7.jpg"
+                      src={user7}
                       width="32"
                       className="rounded-full"
                     />

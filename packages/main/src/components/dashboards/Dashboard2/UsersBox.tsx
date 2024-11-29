@@ -3,10 +3,17 @@ import CardBox from "../../shared/CardBox";
 import { Icon } from "@iconify/react";
 import Chart from 'react-apexcharts';
 const ChartData: any = {
+  series: [
+    {
+      name: "customers",
+      data: [28, 53, 25, 60, 40, 50],
+      color: "var(--color-secondary)",
+    },
+  ],
+
   chart: {
-    id: "customers",
     type: "area",
-    height: 95,
+    height: 70,
     sparkline: {
       enabled: true,
     },
@@ -14,13 +21,7 @@ const ChartData: any = {
     fontFamily: "inherit",
     foreColor: "#adb0bb",
   },
-  series: [
-    {
-      name: "Users",
-      color: "var(--color-secondary)",
-      data: [36, 45, 31, 47, 38, 43],
-    },
-  ],
+  color: "var(--color-secondary)",
   stroke: {
     curve: "smooth",
     width: 2,
@@ -28,7 +29,6 @@ const ChartData: any = {
   fill: {
     type: "gradient",
     color: "var(--color-secondary)",
-
     gradient: {
       shadeIntensity: 0,
       inverseColors: false,
@@ -37,7 +37,6 @@ const ChartData: any = {
       stops: [100],
     },
   },
-
   markers: {
     size: 0,
   },

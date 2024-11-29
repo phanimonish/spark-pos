@@ -1,6 +1,6 @@
 export type Profile = {
   id?: string | number;
-  avatar?: string;
+  avatar?: any;
   name?: string;
   time?: string;
 };

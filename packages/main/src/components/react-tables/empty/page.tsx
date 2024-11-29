@@ -9,6 +9,7 @@ import {
 import { Label } from "flowbite-react";
 import TitleIconCard from "@src/components/shared/TitleIconCard";
 import React from "react";
+import noData from "/src/assets/images/svgs/no-data.webp"
 
 const columnHelper = createColumnHelper();
 
@@ -87,7 +88,7 @@ const EmptyTable = () => {
                                     <td colSpan={columns.length} className="text-center py-8 px-4">
                                         <div className="flex flex-col items-center">
                                             <img
-                                                src="/src/assets/images/svgs/no-data.webp"
+                                                src={noData}
                                                 alt="No data"
                                                 height={100}
                                                 width={100}

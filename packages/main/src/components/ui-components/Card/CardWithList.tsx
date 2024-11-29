@@ -2,7 +2,12 @@ import { Card } from "flowbite-react";
 
 import CardBox from "@src/components/shared/CardBox";
 import CardWithListCode from "./Code/CardWithListCode";
-
+import user2 from "/src/assets/images/profile/user-2.jpg"
+import user3 from "/src/assets/images/profile/user-3.jpg"
+import user4 from "/src/assets/images/profile/user-4.jpg"
+import user5 from "/src/assets/images/profile/user-5.jpg"
+import user6 from "/src/assets/images/profile/user-6.jpg"
+import user7 from "/src/assets/images/profile/user-7.jpg"
 
 const CardWithList = () => {
   return (
@@ -32,7 +37,7 @@ const CardWithList = () => {
                     <img
                       alt="Neil image"
                       height="32"
-                      src="/src/assets/images/profile/user-2.jpg"
+                      src={user2}
                       width="32"
                       className="rounded-full"
                     />
@@ -56,7 +61,7 @@ const CardWithList = () => {
                     <img
                       alt="Bonnie image"
                       height="32"
-                      src="/src/assets/images/profile/user-3.jpg"
+                      src={user3}
                       width="32"
                       className="rounded-full"
                     />
@@ -80,7 +85,7 @@ const CardWithList = () => {
                     <img
                       alt="Michael image"
                       height="32"
-                      src="/src/assets/images/profile/user-4.jpg"
+                      src={user4}
                       width="32"
                       className="rounded-full"
                     />
@@ -104,7 +109,7 @@ const CardWithList = () => {
                     <img
                       alt="Lana image"
                       height="32"
-                      src="/src/assets/images/profile/user-5.jpg"
+                      src={user5}
                       width="32"
                       className="rounded-full"
                     />
@@ -128,7 +133,7 @@ const CardWithList = () => {
                     <img
                       alt="Thomas image"
                       height="32"
-                      src="/src/assets/images/profile/user-6.jpg"
+                      src={user6}
                       width="32"
                       className="rounded-full"
                     />
@@ -152,7 +157,7 @@ const CardWithList = () => {
                     <img
                       alt="Thomas image"
                       height="32"
-                      src="/src/assets/images/profile/user-7.jpg"
+                      src={user7}
                       width="32"
                       className="rounded-full"
                     />

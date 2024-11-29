@@ -3,6 +3,7 @@ import { Card, Dropdown } from "flowbite-react";
 
 import CardBox from "@src/components/shared/CardBox";
 import UserProfileCardCode from "./Code/UserProfileCardCode";
+import user3 from "/src/assets/images/profile/user-3.jpg"
 
 const UserProfileCard = () => {
   return (
@@ -44,9 +45,9 @@ const UserProfileCard = () => {
           <div className="flex flex-col items-center">
             <img
               alt="Bonnie image"
-              height="96"
-              src="/src/assets/images/profile/user-3.jpg"
-              width="96"
+              height={96}
+              src={user3}
+              width={96}
               className="mb-3 rounded-full shadow-lg"
             />
             <h5 className="mb-1 text-xl font-medium text-gray-900 dark:text-white">

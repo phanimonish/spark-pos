@@ -1,6 +1,8 @@
 
 import CardBox from "@src/components/shared/CardBox";
 import { Avatar } from "flowbite-react";
+import user2 from "/src/assets/images/profile/user-2.jpg"
+import user1 from "/src/assets/images/profile/user-1.jpg"
 
 import CodeModal from "../CodeModal";
 
@@ -21,7 +23,7 @@ const ImageOverride = () => {
                 alt=""
                 height="48"
                 referrerPolicy="no-referrer"
-                src="/src/assets/images/profile/user-2.jpg"
+                src={user1}
                 width="48"
                 {...props}
               />
@@ -41,7 +43,7 @@ const ImageOverride = () => {
                 <Image
                   alt=""
                   height="48"
-                  src="/src/assets/images/profile/user-1.jpg"
+                  src={user2}
                   width="48"
                   {...props}
                 />
@@ -60,7 +62,7 @@ const ImageOverride = () => {
                 alt=""
                 height="48"
                 referrerPolicy="no-referrer"
-                src="/src/assets/images/profile/user-2.jpg"
+                src={user2}
                 width="48"
                 {...props}
               />
@@ -71,16 +73,16 @@ const ImageOverride = () => {
               <picture>
                 <source
                   media="(min-width: 900px)"
-                  srcSet="/src/assets/images/profile/user-2.jpg"
+                  srcSet={user2}
                 />
                 <source
                   media="(min-width: 480px)"
-                  srcSet="/src/assets/images/profile/user-1.jpg"
+                  srcSet={user1}
                 />
                 <img
                   alt=""
                   height="48"
-                  src="/src/assets/images/profile/user-1.jpg"
+                  src={user1}
                   width="48"
                   {...props}
                 />

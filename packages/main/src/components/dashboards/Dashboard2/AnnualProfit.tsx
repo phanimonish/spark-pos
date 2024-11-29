@@ -1,11 +1,70 @@
 
 import CardBox from "../../shared/CardBox";
 import Chart from 'react-apexcharts';
+// const ChartData: any = {
+//   chart: {
+//     id: "annual-profit",
+//     type: "area",
+//     height: 80,
+//     sparkline: {
+//       enabled: true,
+//     },
+//     group: "sparklines",
+//     fontFamily: "inherit",
+//     foreColor: "#adb0bb",
+//   },
+//   series: [
+//     {
+//       name: "Users",
+//       color: "var(--color-primary)",
+//       data: [25, 66, 20, 40, 12, 58, 20],
+//     },
+//   ],
+//   stroke: {
+//     curve: "smooth",
+//     width: 2,
+//   },
+//   fill: {
+//     type: "gradient",
+//     color: "var(--color-primary)",
+
+//     gradient: {
+//       shadeIntensity: 0,
+//       inverseColors: false,
+//       opacityFrom: 0.1,
+//       opacityTo: 0.8,
+//       stops: [100],
+//     },
+//   },
+
+//   markers: {
+//     size: 0,
+//   },
+//   tooltip: {
+//     theme: "dark",
+//     fixed: {
+//       enabled: true,
+//       position: "right",
+//     },
+//     x: {
+//       show: false,
+//     },
+//   },
+// };
+
+
 const ChartData: any = {
+  series: [
+    {
+      name: "Users",
+      color: "var(--color-primary)",
+      data: [25, 78, 15, 50, 8, 78, 20],
+    },
+  ],
+
   chart: {
-    id: "annual-profit",
     type: "area",
-    height: 80,
+    height: 70,
     sparkline: {
       enabled: true,
     },
@@ -13,30 +72,22 @@ const ChartData: any = {
     fontFamily: "inherit",
     foreColor: "#adb0bb",
   },
-  series: [
-    {
-      name: "Users",
-      color: "var(--color-primary)",
-      data: [25, 66, 20, 40, 12, 58, 20],
-    },
-  ],
+  color: "var(--color-secondary)",
   stroke: {
     curve: "smooth",
     width: 2,
   },
   fill: {
     type: "gradient",
-    color: "var(--color-primary)",
-
+    color: "var(--color-secondary)",
     gradient: {
       shadeIntensity: 0,
       inverseColors: false,
-      opacityFrom: 0.1,
+      opacityFrom: 0.2,
       opacityTo: 0.8,
       stops: [100],
     },
   },
-
   markers: {
     size: 0,
   },
@@ -51,6 +102,7 @@ const ChartData: any = {
     },
   },
 };
+
 
 const AnnualProfit = () => {
   return (

@@ -1,6 +1,7 @@
 
 import OutlineCard from "../../shared/OutlineCard";
 import { Button, Label, Select, TextInput } from "flowbite-react";
+import userImg from "/src/assets/images/profile/user-1.jpg"
 
 const AccountTab = () => {
   return (
@@ -14,7 +15,7 @@ const AccountTab = () => {
             </p>
             <div className="mx-auto text-center mt-5">
               <img
-                src="/src/assets/images/profile/user-1.jpg"
+                src={userImg}
                 alt="logo"
                 height="120"
                 width="120"

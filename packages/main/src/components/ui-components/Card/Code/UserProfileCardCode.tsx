@@ -2,6 +2,7 @@
 
 import CodeModal from "../../CodeModal";
 
+
 const UserProfileCardCode = () => {
   return (
     <div>
@@ -43,7 +44,7 @@ const UserProfileCardCode = () => {
           <Image
             alt="Bonnie image"
             height="96"
-            src="/src/assets/images/profile/user-3.jpg"
+            src={user3}
             width="96"
             className="mb-3 rounded-full shadow-lg"
           />

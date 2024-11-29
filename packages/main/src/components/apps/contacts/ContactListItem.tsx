@@ -18,6 +18,7 @@ import { ContactContext } from "@src/context/Conatactcontext";
 import { ContactType } from "@src/types/apps/contact";
 import { CustomizerContext } from "@src/context/CustomizerContext";
 import React from 'react';
+import emailSv from "/src/assets/images/backgrounds/emailSv.png"
 
 // Define the props interface
 interface ContactListItemProps {
@@ -104,7 +105,7 @@ const ContactListItem: React.FC<ContactListItemProps> = ({
         </div>
         <h4></h4>
         <img
-          src="/src/assets/images/backgrounds/emailSv.png"
+          src={emailSv}
           alt="Email Icon"
           width="250"
           height="250"

@@ -7,7 +7,7 @@ import { formatDistanceToNowStrict } from "date-fns";
 import SimpleBar from "simplebar-react";
 import { ChatContext, ChatsType } from "@src/context/ChatContext";
 import React from "react";
-
+import profileImg from "/src/assets/images/profile/user-1.jpg"
 
 
 const ChatListing = () => {
@@ -84,7 +84,7 @@ const ChatListing = () => {
           <div className="flex items-center gap-3">
             <div className="relative">
               <img
-                src="/src/assets/images/profile/user-1.jpg"
+                src={profileImg}
                 height={56}
                 width={56}
                 alt="user"
