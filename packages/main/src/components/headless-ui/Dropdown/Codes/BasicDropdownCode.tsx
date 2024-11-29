@@ -6,7 +6,7 @@ const BasicDropdownCode = () => {
     <div>
       <CodeModal>
         {`
-"use client";
+
 
 import CardBox from "../shared/CardBox";
 import { Menu, MenuButton, MenuItem, MenuItems } from "@headlessui/react";

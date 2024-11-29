@@ -6,7 +6,7 @@ const DisableListboxCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import {
     Listbox,
     ListboxButton,

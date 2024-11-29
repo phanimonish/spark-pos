@@ -6,7 +6,7 @@ const LabelWithListcode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import {
     Field,
     Label,

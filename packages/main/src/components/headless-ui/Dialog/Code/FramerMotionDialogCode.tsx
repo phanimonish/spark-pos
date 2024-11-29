@@ -6,7 +6,7 @@ const FramerMotionDialogCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     
     import {
     Description,

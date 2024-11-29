@@ -5,7 +5,7 @@ const TransitionDialogCode = () => {
   return (
     <div>
       <CodeModal>{`
-    "use client";
+    
     import { Dialog, DialogPanel, DialogTitle } from "@headlessui/react";
     import  { useState } from "react";
     import CardBox from "@src/components/shared/CardBox";

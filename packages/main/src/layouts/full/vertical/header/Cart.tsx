@@ -1,4 +1,4 @@
-"use client";
+
 import  { useContext } from "react";
 import { Icon } from "@iconify/react";
 import { Drawer } from "flowbite-react";

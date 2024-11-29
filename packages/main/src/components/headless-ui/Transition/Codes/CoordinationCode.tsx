@@ -6,7 +6,7 @@ const CoordinationCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import  { useState } from "react";
     import { Transition, TransitionChild } from "@headlessui/react";
 

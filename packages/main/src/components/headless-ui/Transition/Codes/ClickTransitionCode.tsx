@@ -6,7 +6,7 @@ const ClickTransitionCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import  { useState } from "react";
     import { Button, Transition } from "@headlessui/react";
     import { Icon } from "@iconify/react";

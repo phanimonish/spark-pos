@@ -1,30 +1,34 @@
-"use client";
+
 import { useContext, useEffect } from "react";
 import { useTranslation } from 'react-i18next'
 import { Dropdown } from "flowbite-react";
-import { CustomizerContext } from "../../../../context/CustomizerContext";
+import { CustomizerContext } from "@src/context/CustomizerContext";
+import engFlag from "/src/assets/images/flag/icon-flag-en.svg"
+import cnFlag from "/src/assets/images/flag/icon-flag-en.svg"
+import frFlag from "/src/assets/images/flag/icon-flag-en.svg"
+import saFlag from "/src/assets/images/flag/icon-flag-en.svg"
 
 
 const Languages = [
   {
     flagname: "English (UK)",
-    icon: "/src/assets/images/flag/icon-flag-en.svg",
+    icon: engFlag,
     value: "en",
   },
   {
     flagname: "中国人 (Chinese)",
-    icon: "/src/assets/images/flag/icon-flag-cn.svg",
+    icon: cnFlag,
     value: "ch",
   },
   {
     flagname: "français (French)",
-    icon: "/src/assets/images/flag/icon-flag-fr.svg",
+    icon: frFlag,
     value: "fr",
   },
 
   {
     flagname: "عربي (Arabic)",
-    icon: "/src/assets/images/flag/icon-flag-sa.svg",
+    icon: saFlag,
     value: "ar",
   },
 ];
@@ -40,7 +44,6 @@ export const Language = () => {
     Languages.find((_lang) => _lang.value === isLanguage) || Languages[1];
 
   useEffect(() => {
-    console.log(data)
     i18n.changeLanguage(isLanguage);
   }, [isLanguage]);
 

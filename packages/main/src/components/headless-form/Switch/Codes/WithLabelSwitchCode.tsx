@@ -6,7 +6,7 @@ const WithLabelSwitchCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import  { useState } from "react";
     import { Switch, Field, Label } from "@headlessui/react";
 

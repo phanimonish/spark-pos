@@ -6,7 +6,7 @@ const TransitionCheckCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import { Checkbox, Field, Label } from "@headlessui/react";
     import { useState } from "react";
     

@@ -6,7 +6,7 @@ const ComboWithLableCode = () => {
     <div>
      <CodeModal>
     {`
-    "use client";
+    
     import  { useState } from "react";
     import CardBox from "@src/components/shared/CardBox";
     import {

@@ -6,7 +6,7 @@ const BasicComboCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     
     import {
     Combobox,

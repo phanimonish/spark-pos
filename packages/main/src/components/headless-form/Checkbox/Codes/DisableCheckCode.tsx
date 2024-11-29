@@ -6,7 +6,7 @@ const DisableCheckCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import  { useState } from "react";
     import { Checkbox, Field, Label } from "@headlessui/react"; 
     

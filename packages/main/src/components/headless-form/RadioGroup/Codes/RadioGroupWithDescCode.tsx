@@ -6,7 +6,7 @@ const RadioGroupWithDescCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import {
     Description,
     Field,

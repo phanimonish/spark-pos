@@ -6,7 +6,7 @@ const WithDescriptionCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     
     import { Checkbox, Description, Field, Label } from "@headlessui/react";
     import { useState } from "react";

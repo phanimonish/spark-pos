@@ -6,7 +6,7 @@ const GroupItemCode = () => {
     <div>
       <CodeModal>
         {`
-"use client";
+
 
 import CardBox from "../shared/CardBox";
 import {  

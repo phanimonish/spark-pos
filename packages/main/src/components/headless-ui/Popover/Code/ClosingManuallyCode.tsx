@@ -6,7 +6,7 @@ const ClosingManuallyCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     
     import {
     CloseButton,

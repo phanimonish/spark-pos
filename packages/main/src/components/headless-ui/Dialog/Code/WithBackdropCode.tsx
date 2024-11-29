@@ -6,7 +6,7 @@ const WithBackdropCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import { useState } from "react";
     
     import {

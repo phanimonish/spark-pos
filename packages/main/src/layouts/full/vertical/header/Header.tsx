@@ -1,4 +1,4 @@
-"use client";
+
 import  { useState, useEffect, useContext } from "react";
 import { Navbar } from "flowbite-react";
 import Search from "./Search";

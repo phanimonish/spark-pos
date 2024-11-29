@@ -6,7 +6,7 @@ const ListDescCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import {
     Description,
     Field,

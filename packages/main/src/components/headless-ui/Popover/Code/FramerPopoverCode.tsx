@@ -6,7 +6,7 @@ const FramerPopoverCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     
     import { Popover, PopoverButton, PopoverPanel } from "@headlessui/react";
     import { AnimatePresence, motion } from "framer-motion";

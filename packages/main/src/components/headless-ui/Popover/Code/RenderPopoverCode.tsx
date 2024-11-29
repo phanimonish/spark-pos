@@ -6,7 +6,7 @@ const RenderPopoverCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import {
     Popover,
     PopoverButton,

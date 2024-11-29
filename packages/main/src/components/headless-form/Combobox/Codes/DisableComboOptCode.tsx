@@ -6,7 +6,7 @@ const DisableComboOptCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import  { useState } from "react";
     import {
     Field,

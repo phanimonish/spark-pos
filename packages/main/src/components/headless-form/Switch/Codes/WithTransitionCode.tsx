@@ -6,7 +6,7 @@ const WithTransitionCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import { Switch } from "@headlessui/react";
     import { useState } from "react";
 

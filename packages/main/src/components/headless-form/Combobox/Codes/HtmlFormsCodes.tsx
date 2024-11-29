@@ -6,7 +6,7 @@ const HtmlFormsCodes = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import {
     Combobox,
     ComboboxInput,

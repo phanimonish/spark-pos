@@ -6,7 +6,7 @@ const ClosingDisclosureCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import {
     Disclosure,
     DisclosureButton,

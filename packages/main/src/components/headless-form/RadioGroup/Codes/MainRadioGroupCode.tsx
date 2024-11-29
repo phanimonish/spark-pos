@@ -6,7 +6,7 @@ const MainRadioGroupCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import {
     Field,
     Label,

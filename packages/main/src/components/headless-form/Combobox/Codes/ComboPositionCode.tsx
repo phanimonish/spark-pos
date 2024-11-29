@@ -6,7 +6,7 @@ const ComboPositionCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import  { useState } from "react";
     import {
     Field,

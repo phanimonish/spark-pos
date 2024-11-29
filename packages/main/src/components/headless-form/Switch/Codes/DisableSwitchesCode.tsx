@@ -6,7 +6,7 @@ const DisableSwitchesCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import { Switch, Field } from "@headlessui/react";
     import { useState } from "react";
     

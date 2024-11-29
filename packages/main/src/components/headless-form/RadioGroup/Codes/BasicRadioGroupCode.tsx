@@ -6,7 +6,7 @@ const BasicRadioGroupCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     
     import { Radio, RadioGroup } from '@headlessui/react'
     import { useState } from 'react'

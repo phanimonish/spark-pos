@@ -6,7 +6,7 @@ const RenderDiclosureCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import { forwardRef } from "react";
     import CardBox from "@src/components/shared/CardBox";
     import {

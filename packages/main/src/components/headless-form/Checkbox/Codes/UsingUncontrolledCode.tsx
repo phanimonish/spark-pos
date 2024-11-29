@@ -6,7 +6,7 @@ const UsingUncontrolledCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     
     import { Checkbox, Field, Label } from "@headlessui/react"; 
 

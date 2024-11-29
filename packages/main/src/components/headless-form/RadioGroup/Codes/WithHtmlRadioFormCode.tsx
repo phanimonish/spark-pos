@@ -6,7 +6,7 @@ const WithHtmlRadioFormCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import {
     Field,
     Fieldset,

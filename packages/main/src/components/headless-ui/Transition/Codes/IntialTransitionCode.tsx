@@ -6,7 +6,7 @@ const IntialTransitionCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     import  { useState } from "react";
     import { Transition, Button } from "@headlessui/react"; 
     

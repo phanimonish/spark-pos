@@ -6,7 +6,7 @@ const TransitionCode = () => {
     <div>
       <CodeModal>
         {`
-    "use client";
+    
     
     import CardBox from "@src/components/shared/CardBox";
     import {

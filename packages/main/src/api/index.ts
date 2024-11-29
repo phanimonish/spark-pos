@@ -1,4 +1,4 @@
-"use client";
+
 import mock from './mock';
 import './chat/Chatdata';
 import './blog/blogData';
