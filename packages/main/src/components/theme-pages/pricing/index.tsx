@@ -12,13 +12,17 @@ import { IconCheck, IconX } from "@tabler/icons-react";
 import CardBox from "@src/components/shared/CardBox";
 import React from "react";
 
+import silver from "/src/assets/images/backgrounds/silver.png";
+import bronze from "/src/assets/images/backgrounds/bronze.png";
+import gold from "/src/assets/images/backgrounds/gold.png";
+
 const pricing = [
   {
     id: 1,
     package: "Silver",
     plan: "Free",
     monthlyplan: "Free",
-    avatar: "/src/assets/images/backgrounds/silver.png",
+    avatar: silver,
     badge: false,
     btntext: "Choose Silver",
     rules: [
@@ -48,7 +52,7 @@ const pricing = [
     id: 2,
     package: "Bronze",
     monthlyplan: 10.99,
-    avatar: "/src/assets/images/backgrounds/bronze.png",
+    avatar: bronze,
     badge: true,
     btntext: "Choose Bronze",
     rules: [
@@ -78,7 +82,7 @@ const pricing = [
     id: 3,
     package: "Gold",
     monthlyplan: 22.99,
-    avatar: "/src/assets/images/backgrounds/gold.png",
+    avatar: gold,
     badge: false,
     btntext: "Choose Gold",
     rules: [

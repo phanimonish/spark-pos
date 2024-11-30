@@ -1,5 +1,7 @@
-import TicketsApp from "../../../components/apps/tickets";
-import BreadcrumbComp from "../../../layouts/full/shared/breadcrumb/BreadcrumbComp";
+
+
+import TicketsApp from "@src/components/apps/tickets";
+import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
   {

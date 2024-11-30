@@ -5,7 +5,8 @@ import { Sidebar } from "flowbite-react";
 import { Icon } from "@iconify/react";
 import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { CustomizerContext } from "@src/context/CustomizerContext";
+import { DashboardContext } from "@src/context/DashboardContext/DashboardContext";
+
 
 
 interface NavItemsProps {
@@ -16,7 +17,7 @@ const NavItems: React.FC<NavItemsProps> = ({ item }) => {
   const pathname = location.pathname;
   const { t } = useTranslation();
 
-  const {setIsMobileSidebarOpen}  = useContext(CustomizerContext);
+  const {setIsMobileSidebarOpen}  = useContext(DashboardContext);
   return (
     <>
       <Sidebar.Item

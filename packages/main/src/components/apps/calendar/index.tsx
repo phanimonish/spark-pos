@@ -28,7 +28,6 @@ type EvType = {
 };
 
 
-
 const CalendarApp = () => {
   const [calevents, setCalEvents] = React.useState<any>(Events);
   const [open, setOpen] = React.useState<boolean>(false);

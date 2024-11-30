@@ -9,7 +9,7 @@ import ContactListItem from "./ContactListItem";
 import { ContactContextProvider } from "@src/context/Conatactcontext";
 import CardBox from "@src/components/shared/CardBox";
 
-const index = () => {
+const ContactApp = () => {
   const [isOpen, setIsOpen] = useState(false);
   const handleClose = () => setIsOpen(false);
 
@@ -50,4 +50,4 @@ const index = () => {
   )
 }
 
-export default index
+export default ContactApp

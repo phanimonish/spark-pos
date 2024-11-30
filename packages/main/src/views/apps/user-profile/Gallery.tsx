@@ -1,5 +1,6 @@
-import GalleryApp from "../../../components/apps/userprofile/Gallery";
-import BreadcrumbComp from "../../../layouts/full/shared/breadcrumb/BreadcrumbComp";
+import GalleryApp from "@src/components/apps/userprofile/Gallery";
+import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+
 
 
 const BCrumb = [

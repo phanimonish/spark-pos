@@ -7,13 +7,17 @@ import { BrowserRouter } from 'react-router-dom'
 import { CustomizerContextProvider } from './context/CustomizerContext.tsx'
 import './utils/i18n';
 import "../src/api/index";
+import { DashboardContextProvider } from './context/DashboardContext/DashboardContext.tsx'
 
 createRoot(document.getElementById('root')!).render(
+  <DashboardContextProvider>
   <CustomizerContextProvider>
 <Suspense fallback={<Spinner />}>
       <BrowserRouter>
         <App />
       </BrowserRouter>
     </Suspense>
-    </CustomizerContextProvider>,
+    </CustomizerContextProvider>
+    </DashboardContextProvider>
+    ,
 )

@@ -12,31 +12,10 @@ import { CustomizerContext } from "../../../../context/CustomizerContext";
 export const Customizer = () => {
   const [isOpen, setIsOpen] = useState(false);
   const handleClose = () => setIsOpen(false);
-  // interface SliderProps {
-  //   value: number;
-  //   min: number;
-  //   max: number;
-  //   valueLabelDisplay: string;
-  //   onChange: (event: React.ChangeEvent<HTMLInputElement>) => void;
-  // }
   const addAttributeToBody = (cvalue: any) => {
     document.body.setAttribute("data-color-theme", cvalue);
   };
 
-  // const Slider: React.FC<SliderProps> = ({
-  //   value,
-  //   max,
-  //   onChange,
-  // }) => (
-  //   <input
-  //     type="range"
-  //     value={value}
-  //     min={10}
-  //     max={max}
-  //     onChange={onChange}
-  //     className="slider w-full "
-  //   />
-  // );
 
   const {
     activeDir,
@@ -211,7 +190,10 @@ export const Customizer = () => {
               {themeColors.map((theme, index) => (
                 <span
                   key={index}
-                  onClick={() => addAttributeToBody(theme.disp)}
+                  onClick={() => {
+                    addAttributeToBody(theme.disp);
+                    setActiveTheme(theme.disp)
+                  }}
                   className="border bg-transparent text-link dark:text-white border-ld py-5 px-6 rounded-md cursor-pointer "
                 >
                   <Tooltip
@@ -220,9 +202,9 @@ export const Customizer = () => {
                     animation="duration-500"
                   >
                     <label
-                      className=" h-6 w-6 rounded-full block cursor-pointer flex items-center justify-center"
+                      className=" h-6 w-6 rounded-full  cursor-pointer flex items-center justify-center"
                       style={{ backgroundColor: theme.bgColor }}
-                      onClick={() => setActiveTheme(theme.disp)}
+                     
                     >
                       {activeTheme === theme.disp && (
                         <IconCheck className="text-white" size={18} />
@@ -257,7 +239,7 @@ export const Customizer = () => {
               <Button
                 color={"primary"}
                 onClick={() => setActiveLayout("horizontal")}
-                className={`border bg-transparent text-link dark:text-white border-ld text-darklink hover:bg-primary hover:text-white rounded-md py-3 px-2 ${
+                className={`border bg-transparent dark:text-white border-ld text-darklink hover:bg-primary hover:text-white rounded-md py-3 px-2 ${
                   activeLayout === "horizontal"
                     ? "text-primary bg-lightprimary  dark:text-white dark:bg-darkminisidebar hover:bg-lightprimary hover:text-primary"
                     : "dark:hover:bg-darkminisidebar hover:bg-lightprimary hover:text-primary"
@@ -297,7 +279,7 @@ export const Customizer = () => {
               </Button>
               <Button
                 color={"primary"}
-                className={`border bg-transparent text-link dark:text-white border-ld text-darklink hover:bg-primary hover:text-white rounded-md py-3 px-2 ${
+                className={`border bg-transparent dark:text-white border-ld text-darklink hover:bg-primary hover:text-white rounded-md py-3 px-2 ${
                   isLayout === "full"
                     ? "text-primary bg-lightprimary  dark:text-white dark:bg-darkminisidebar hover:bg-lightprimary hover:text-primary"
                     : "dark:hover:bg-darkminisidebar hover:bg-lightprimary hover:text-primary"
@@ -338,7 +320,7 @@ export const Customizer = () => {
               </Button>
               <Button
                 color={"primary"}
-                className={`border bg-transparent text-link dark:text-white border-ld text-darklink hover:bg-primary hover:text-white rounded-md py-3 px-2 ${
+                className={`border bg-transparent dark:text-white border-ld text-darklink hover:bg-primary hover:text-white rounded-md py-3 px-2 ${
                   isCollapse == "mini-sidebar"
                     ? "text-primary bg-lightprimary  dark:text-white dark:bg-darkminisidebar hover:bg-lightprimary hover:text-primary"
                     : "dark:hover:bg-darkminisidebar hover:bg-lightprimary hover:text-primary"
@@ -379,7 +361,7 @@ export const Customizer = () => {
               </Button>
               <Button
                 color={"primary"}
-                className={`border bg-transparent text-link dark:text-white border-ld text-darklink hover:bg-primary hover:text-white rounded-md py-3 px-2 dark:hover:text-white ${
+                className={`border bg-transparent dark:text-white border-ld text-darklink hover:bg-primary hover:text-white rounded-md py-3 px-2 dark:hover:text-white ${
                   isCardShadow
                     ? "text-primary bg-lightprimary  dark:text-white dark:bg-darkminisidebar hover:bg-lightprimary hover:text-primary"
                     : "dark:hover:bg-darkminisidebar hover:bg-lightprimary hover:text-primary"

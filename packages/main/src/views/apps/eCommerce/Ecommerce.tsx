@@ -1,8 +1,9 @@
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
 // @ts-ignore
-import React from 'react';
-import BreadcrumbComp from '../../../layouts/full/shared/breadcrumb/BreadcrumbComp';
-import EcommerceShop from '../../../components/apps/ecommerce/productGrid';
+import EcommerceShop from '@src/components/apps/ecommerce/productGrid';
+import BreadcrumbComp from '@src/layouts/full/shared/breadcrumb/BreadcrumbComp';
+
+
 
 
 

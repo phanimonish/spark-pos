@@ -1,6 +1,8 @@
-import CreateTicketForm from "../../../components/apps/tickets/CreateTicketForm";
-import { TicketProvider } from "../../../context/TicketContext";
-import BreadcrumbComp from "../../../layouts/full/shared/breadcrumb/BreadcrumbComp";
+
+
+import CreateTicketForm from "@src/components/apps/tickets/CreateTicketForm";
+import { TicketProvider } from "@src/context/TicketContext";
+import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

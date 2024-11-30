@@ -1,5 +1,7 @@
-import NotesApp from "../../../components/apps/notes";
-import BreadcrumbComp from "../../../layouts/full/shared/breadcrumb/BreadcrumbComp";
+
+
+import NotesApp from "@src/components/apps/notes";
+import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

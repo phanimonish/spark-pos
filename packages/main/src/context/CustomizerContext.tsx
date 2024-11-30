@@ -23,8 +23,7 @@ interface CustomizerContextState {
   setIsBorderRadius: (radius: number) => void;
   isCollapse: string;
   setIsCollapse: (collapse: string) => void;
-  isMobileSidebarOpen: boolean;
-  setIsMobileSidebarOpen: (isOpen: boolean) => void;
+
 }
 
 // Create the context with an initial value
@@ -46,7 +45,7 @@ export const CustomizerContextProvider: React.FC<CustomizerContextProps> = ({ ch
   const [isBorderRadius, setIsBorderRadius] = useState<number>(config.isBorderRadius);
   const [isCollapse, setIsCollapse] = useState<string>(config.isCollapse);
   const [isLanguage, setIsLanguage] = useState<string>(config.isLanguage);
-  const [isMobileSidebarOpen, setIsMobileSidebarOpen] = useState<boolean>(false);
+
 
   // Set attributes immediately
   useEffect(() => {
@@ -82,8 +81,7 @@ export const CustomizerContextProvider: React.FC<CustomizerContextProps> = ({ ch
         setIsCollapse,
         isLanguage,
         setIsLanguage,
-        isMobileSidebarOpen,
-        setIsMobileSidebarOpen
+
       }}
     >
       {children}

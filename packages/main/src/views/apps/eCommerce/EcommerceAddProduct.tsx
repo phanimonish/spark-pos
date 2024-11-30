@@ -1,13 +1,14 @@
+import GeneralDetail from "@src/components/apps/ecommerce/addProduct/GeneralDetail";
+import Media from "@src/components/apps/ecommerce/addProduct/Media";
+import Pricing from "@src/components/apps/ecommerce/addProduct/Pricing";
+import ProductData from "@src/components/apps/ecommerce/addProduct/ProductData";
+import Producttemplate from "@src/components/apps/ecommerce/addProduct/ProductTemplate";
+import Status from "@src/components/apps/ecommerce/addProduct/Status";
+import Variation from "@src/components/apps/ecommerce/addProduct/Variation";
+import Thumbnail from "@src/components/apps/ecommerce/editProduct/Thumbnail";
+import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 import { Button } from "flowbite-react";
-import GeneralDetail from "../../../components/apps/ecommerce/addProduct/GeneralDetail";
-import Media from "../../../components/apps/ecommerce/addProduct/Media";
-import Pricing from "../../../components/apps/ecommerce/addProduct/Pricing";
-import ProductData from "../../../components/apps/ecommerce/addProduct/ProductData";
-import Producttemplate from "../../../components/apps/ecommerce/addProduct/ProductTemplate";
-import Status from "../../../components/apps/ecommerce/addProduct/Status";
-import Variation from "../../../components/apps/ecommerce/addProduct/Variation";
-import Thumbnail from "../../../components/apps/ecommerce/editProduct/Thumbnail";
-import BreadcrumbComp from "../../../layouts/full/shared/breadcrumb/BreadcrumbComp";
+
 
 const BCrumb = [
   {

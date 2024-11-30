@@ -40,7 +40,19 @@
 }
 
 .rbc-event.event-primary {
-  background-color: var(--color-lightprimary);
+  background-color: var(--color-lightprimary) !important;
+  color:var(--color-primary);
+  position:relative
+  
+}
+.rbc-event.event-primary ::before{
+  position: absolute;
+  width: 4px;
+  height: 100%;
+  content: '';
+  left: 0;
+  background-color:var(--color-primary);
+  top: 0;
 }
 
 .rbc-toolbar-label {
@@ -50,7 +62,7 @@
 }
 
 .rbc-event.event-default {
-  background-color: var(--color-lightsecondary);
+  background-color: var(--color-lightsecondary) !important;
   color:var(--color-secondary);
   position:relative
 }
@@ -60,11 +72,11 @@
   height: 100%;
   content: '';
   left: 0;
-  background-color:var(--color-secondary);
+  background-color:var(--color-secondary) !important;
   top: 0;
 }
 .rbc-event.event-azure {
-  background-color: var(--color-lightprimary);
+  background-color: var(--color-lightprimary) !important;
   color:var(--color-primary);
   position:relative
 }
@@ -75,12 +87,12 @@
   height: 100%;
   content: '';
   left: 0;
-  background-color:var(--color-primary);
+  background-color:var(--color-primary) !important;
   top: 0;
 }
 
 .rbc-event.event-red {
-  background-color: var(--color-lighterror);
+  background-color: var(--color-lighterror) !important;
   color:var(--color-error);
   position:relative
   
@@ -96,7 +108,7 @@
 }
 
 .rbc-event.event-green {
-  background-color: var(--color-lightsuccess);
+  background-color: var(--color-lightsuccess) !important;
   color:var(--color-success);
   position:relative
 }
@@ -106,12 +118,12 @@
   height: 100%;
   content: '';
   left: 0;
-  background-color:var(--color-success);
+  background-color:var(--color-success) !important;
   top: 0;
 }
 
 .rbc-event.event-warning {
-  background-color: var(--color-lightwarning);
+  background-color: var(--color-lightwarning) !important;
   color:var(--color-warning);
   position:relative
 }
@@ -121,7 +133,7 @@
   height: 100%;
   content: '';
   left: 0;
-  background-color:var(--color-warning);
+  background-color:var(--color-warning) !important;
   top: 0;
 }
 

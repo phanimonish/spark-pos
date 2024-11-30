@@ -1,7 +1,9 @@
-import EditInvoicePage from "../../../components/apps/invoice/Edit-invoice";
-import CardBox from "../../../components/shared/CardBox";
-import { InvoiceProvider } from "../../../context/InvoiceContext";
-import BreadcrumbComp from "../../../layouts/full/shared/breadcrumb/BreadcrumbComp";
+
+
+import EditInvoicePage from "@src/components/apps/invoice/Edit-invoice";
+import CardBox from "@src/components/shared/CardBox";
+import { InvoiceProvider } from "@src/context/InvoiceContext";
+import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

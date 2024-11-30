@@ -4,6 +4,7 @@ import { Customizer } from './shared/customizer/Customizer';
 import { CustomizerContext } from '../../context/CustomizerContext';
 import Sidebar from './vertical/sidebar/Sidebar';
 import Header from './vertical/header/Header';
+import PartialTransitioning from '@src/components/headless-ui/Transition/PartialTransitioning';
 
 
 const FullLayout: FC = () => {
@@ -41,6 +42,7 @@ const FullLayout: FC = () => {
               <Outlet/>
             </div>
             <Customizer />
+            <PartialTransitioning/>
           </div>
         </div>
       </div>

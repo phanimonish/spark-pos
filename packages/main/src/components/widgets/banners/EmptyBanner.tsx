@@ -6,7 +6,7 @@ const EmptyBanner = () => {
   return (
     <>
       <CardBox>
-        <img src={Banner} alt="banner" className="mx-auto  w-48" />
+        <img src={Banner} alt="banner" className="mx-auto  w-[156px]" />
         <div className="text-center mx-auto">
           <h5 className="text-lg">Oop, Your cart is empty!</h5>
           <p className="text-bodytext mt-2">

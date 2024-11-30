@@ -34,12 +34,12 @@ const FollowerCard = () => {
           >
             <CardBox>
               <div className="flex gap-3">
-                <Avatar img={profile.avatar} rounded />
+                <Avatar img={profile.avatar} className="shrink-0" rounded />
                 <div>
-                  <h6 className="text-base">{profile.name}</h6>
+                  <h6 className="text-base text-nowrap">{profile.name}</h6>
                   <p className="flex gap-1 items-center mt-0.5">
                     <Icon icon="solar:map-point-outline" height="14" />{" "}
-                    <span className="truncate line-clamp-1 text-wrap text-darklink dark:text-bodytext">
+                    <span className="truncate line-clamp-1 max-w-[112px] text-wrap text-darklink dark:text-bodytext">
                       {profile.country}
                     </span>
                   </p>

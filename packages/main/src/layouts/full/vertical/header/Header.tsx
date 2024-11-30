@@ -13,6 +13,7 @@ import MobileSidebar from "../sidebar/MobileSidebar";
 import HorizontalMenu from "../../horizontal/header/HorizontalMenu";
 import { CustomizerContext } from "../../../../context/CustomizerContext";
 import { Language } from "./Language";
+import { DashboardContext } from "@src/context/DashboardContext/DashboardContext";
 
 interface HeaderPropsType {
   layoutType: string;
@@ -37,8 +38,10 @@ const Header = ({ layoutType }: HeaderPropsType) => {
     };
   }, []);
 
-  const {  isLayout, activeMode, setActiveMode,isMobileSidebarOpen,setIsMobileSidebarOpen } =
+  const {  isLayout, activeMode, setActiveMode } =
     useContext(CustomizerContext);
+
+    const {isMobileSidebarOpen,setIsMobileSidebarOpen} = useContext(DashboardContext);
 
   const [mobileMenu, setMobileMenu] = useState("");
 

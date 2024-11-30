@@ -1,5 +1,6 @@
-import ChatsApp from "../../../components/apps/chat";
-import BreadcrumbComp from "../../../layouts/full/shared/breadcrumb/BreadcrumbComp";
+import ChatsApp from "@src/components/apps/chat";
+import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+
 
 
 
