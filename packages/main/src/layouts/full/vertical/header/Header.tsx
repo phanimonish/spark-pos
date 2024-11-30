@@ -37,7 +37,7 @@ const Header = ({ layoutType }: HeaderPropsType) => {
     };
   }, []);
 
-  const {  isLayout, activeMode, setActiveMode } =
+  const {  isLayout, activeMode, setActiveMode,isMobileSidebarOpen,setIsMobileSidebarOpen } =
     useContext(CustomizerContext);
 
   const [mobileMenu, setMobileMenu] = useState("");
@@ -57,8 +57,7 @@ const Header = ({ layoutType }: HeaderPropsType) => {
   };
 
   // mobile-sidebar
-  const [isOpen, setIsOpen] = useState(false);
-  const handleClose = () => setIsOpen(false);
+  const handleClose = () => setIsMobileSidebarOpen(false);
   return (
     <>
       <header
@@ -76,7 +75,7 @@ const Header = ({ layoutType }: HeaderPropsType) => {
         >
           {/* Mobile Toggle Icon */}
           <span
-            onClick={() => setIsOpen(true)}
+            onClick={() => setIsMobileSidebarOpen(true)}
             className="h-10 w-10 flex text-black dark:text-white text-opacity-65 xl:hidden hover:text-primary hover:bg-lightprimary rounded-full justify-center items-center cursor-pointer"
           >
             <Icon icon="solar:hamburger-menu-line-duotone" height={21} />
@@ -167,7 +166,7 @@ const Header = ({ layoutType }: HeaderPropsType) => {
       </header>
 
       {/* Mobile Sidebar */}
-      <Drawer open={isOpen} onClose={handleClose} className="w-130">
+      <Drawer open={isMobileSidebarOpen} onClose={handleClose} className="w-130">
         <Drawer.Items>
           <MobileSidebar />
         </Drawer.Items>
