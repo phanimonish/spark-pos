@@ -73,25 +73,35 @@ function CategoryTaskList({ id }: { id: string }) {
   };
   //Adds a new task to the category.
   const handleAddTask = async () => {
+    let counter = 0;
+    function generateUniqueNumber() {
+        const timestamp = Date.now(); // Current timestamp in milliseconds
+        counter = (counter + 1) % 1000; // Ensures counter resets after 1000
+        return `${timestamp}${counter.toString().padStart(3, '0')}`; // Example: 1694081234567001
+    }
     try {
       const response = await axios.post("/api/TodoData/addTask", {
         categoryId: id,
         newTaskData: {
           ...newTaskData,
-          id: `${Math.floor(100 + Math.random())}`,
-          taskImage: newTaskData.imageURL,
+          id: generateUniqueNumber(),
         },
       });
       if (response.status === 200) {
-        setNewTaskData({
-          taskText: "",
-          taskProperty: "",
-          date: newTaskData.date,
-          imageURL: "",
-        });
         handleCloseModal();
-        setNewTaskData("Task added successfully");
-        setTodoCategories(response.data)
+        let newUpdatedValue = todoCategories.map((item) => {
+          if(item.id === id){
+            return {...item, child:[...item.child,{
+              ...newTaskData,
+              id: generateUniqueNumber(),
+  
+            }]}
+          }else{
+            return item
+          }
+        });
+        setTodoCategories(newUpdatedValue);
+        
       } else {
         throw new Error("Failed to add task");
       }

@@ -17,7 +17,7 @@ interface KanbanContextType {
     clearAllTasks: (categoryId: string) => Promise<void>;
     deleteTodo: (taskId: number) => Promise<void>;
     setError: (errorMessage: string | null) => void;
-    setTodoCategories: (id: []) => void;
+    setTodoCategories: (id: TodoCategory[]) => void;
     moveTask: (
         taskId: number,
         sourceCategoryId: string,
