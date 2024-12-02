@@ -20,12 +20,6 @@ function EditTaskModal({ show, onHide, editedTask, onSave }: any) {
 
 
 
-  // Function to format a date string into 'YYYY-MM-DD' format
-  const formatDate = (dateString: string | number | Date) => {
-    const date = new Date(dateString);
-    const formattedDate = date.toISOString().split("T")[0];
-    return formattedDate;
-  };
   // Function to handle changes in the task input fields
   const handleChange = (e: { target: { name: any; value: any } }) => {
     const { name, value } = e.target;
@@ -135,7 +129,7 @@ function EditTaskModal({ show, onHide, editedTask, onSave }: any) {
               type="date"
               id="duedt"
               className="form-control date-picker-icon "
-              value={formatDate(tempEditedTask.date)}
+              value={tempEditedTask.date}
               onChange={(e) =>
                 setTempEditedTask({ ...tempEditedTask, date: e.target.value })
               }

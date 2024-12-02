@@ -13,7 +13,7 @@ const KanbanData : TodoCategory[] =  [
         task: 'This is first task',
         taskImage: "https://i.postimg.cc/G3BJXtjr/kanban-img-1.jpg",
         taskText: '',
-        date: '24 july',
+        date: '2024-07-24',
         taskProperty: 'Design',
        
       },
@@ -22,7 +22,7 @@ const KanbanData : TodoCategory[] =  [
         task: 'lets do some task on pd',
         taskImage: '',
         taskText: 'Lorem ipsum dolor sit amet, consectetur adipisicing elit, o eiusmod tempor incid.',
-        date: '24 july',
+        date: '2024-07-24',
         taskProperty: 'Mobile',
         
       },
@@ -31,7 +31,7 @@ const KanbanData : TodoCategory[] =  [
         task: 'Do some projects on React Native with Flutter',
         taskImage: '',
         taskText: '',
-        date: '24 july',
+        date: '2024-07-24',
         taskProperty: 'Mobile',
        
       },
@@ -46,7 +46,7 @@ const KanbanData : TodoCategory[] =  [
         task: 'Design navigation changes',
         taskImage: '',
         taskText: '',
-        date: '24 july',
+        date: '2024-07-24',
         taskProperty: 'Mobile',
         category: ''
       },
@@ -55,7 +55,7 @@ const KanbanData : TodoCategory[] =  [
         task: 'Battle with fire',
         taskImage: 'https://i.postimg.cc/SsG05V42/kanban-img-2.jpg',
         taskText: '',
-        date: '24 july',
+        date: '2024-07-24',
         taskProperty: 'Design',
         category: ''
       },
@@ -64,7 +64,7 @@ const KanbanData : TodoCategory[] =  [
         task: 'First design concept',
         taskImage: '',
         taskText: '',
-        date: '24 july',
+        date: '2024-07-24',
         taskProperty: 'Mobile',
         category: ''
       },
@@ -80,7 +80,7 @@ const KanbanData : TodoCategory[] =  [
         taskImage: '',
         taskText:
           'Create user personas based on the research data to represent different user groups and their characteristics, gols, and behaviors..',
-        date: '24 july',
+        date: '2024-07-24',
         taskProperty: 'UX Stage',
         category: 'Pending',
       },
@@ -104,7 +104,7 @@ const KanbanData : TodoCategory[] =  [
         task: 'Usability testing',
         taskImage: "https://i.postimg.cc/sgtvDfhP/kanban-img-4.jpg",
         taskText: '',
-        date: '24 july',
+        date: '2024-07-24',
         taskProperty: 'Research',
         category: 'Done',
       },
@@ -113,7 +113,7 @@ const KanbanData : TodoCategory[] =  [
         task: 'Introduce new navigation',
         taskImage: '',
         taskText: '',
-        date: '24 july',
+        date: '2024-07-24',
         taskProperty: 'Data Science',
         category: 'Done',
       },

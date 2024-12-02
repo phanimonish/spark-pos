@@ -94,7 +94,10 @@ function AddNewList({
               placeholder="Due Date"
               value={date}
               onChange={(e) =>
+              {
+                console.log(e.target.value);
                 setNewTaskData({ ...newTaskData, date: e.target.value })
+              }
               }
             />
           </div>

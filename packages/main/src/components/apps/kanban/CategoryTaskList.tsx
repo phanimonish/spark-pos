@@ -36,7 +36,7 @@ function CategoryTaskList({ id }: { id: string }) {
     task: "",
     taskText: "",
     taskProperty: "",
-    date: new Date().toISOString().split("T")[0],
+    date: "",
     imageURL: null,
   });
 
