@@ -11,7 +11,13 @@ import { IconDotsVertical } from "@tabler/icons-react";
 import { Icon } from "@iconify/react";
 import TitleIconCard from '@src/components/shared/TitleIconCard';
 
-
+import user2 from '/src/assets/images/profile/user-2.jpg';
+import user1 from '/src/assets/images/profile/user-1.jpg';
+import user3 from '/src/assets/images/profile/user-3.jpg'
+import user5 from '/src/assets/images/profile/user-5.jpg';
+import user6 from '/src/assets/images/profile/user-6.jpg';
+import user8 from '/src/assets/images/profile/user-8.jpg';
+import user4 from '/src/assets/images/profile/user-4.jpg';
 
 
 export interface TableType3 {
@@ -31,31 +37,31 @@ export interface TableType3 {
 
 const basicTableData2: TableType3[] = [
   {
-    avatar: '/src/assets/images/profile/user-1.jpg',
+    avatar:user1,
     name: 'Olivia Rhye',
     post: 'Xtreme admin',
     status: 'active',
     statuscolor: 'error',
 
     users: [
-      { id: '1', icon: '/src/assets/images/profile/user-2.jpg' },
-      { id: '2', icon: '/src/assets/images/profile/user-3.jpg' }
+      { id: '1', icon: user2 },
+      { id: '2', icon: user3 }
     ]
   },
   {
-    avatar: '/src/assets/images/profile/user-8.jpg',
+    avatar: user8,
     name: 'Barbara Steele',
     post: 'Adminpro admin',
     status: 'cancel',
     statuscolor: 'error',
     users: [
-      { id: '1', icon: '/src/assets/images/profile/user-3.jpg' },
-      { id: '2', icon: '/src/assets/images/profile/user-2.jpg' },
-      { id: '3', icon: '/src/assets/images/profile/user-1.jpg' }
+      { id: '1', icon: user3 },
+      { id: '2', icon: user2 },
+      { id: '3', icon:user1 }
     ]
   },
   {
-    avatar: '/src/assets/images/profile/user-3.jpg',
+    avatar: user3,
     name: 'Leonard Gordon',
     post: 'Monster admin',
     status: 'active',
@@ -63,16 +69,16 @@ const basicTableData2: TableType3[] = [
     users: [
       {
         id: '1',
-        icon: '/src/assets/images/profile/user-2.jpg'
+        icon: user2
       },
       {
         id: '2',
-        icon: '/src/assets/images/profile/user-3.jpg'
+        icon: user3
       }
     ]
   },
   {
-    avatar: '/src/assets/images/profile/user-3.jpg',
+    avatar: user3,
     name: 'Evelyn Pope',
     post: 'matdashpro admin',
     status: 'pending',
@@ -80,20 +86,20 @@ const basicTableData2: TableType3[] = [
     users: [
       {
         id: '1',
-        icon: '/src/assets/images/profile/user-3.jpg'
+        icon: user3
       },
       {
         id: '2',
-        icon: '/src/assets/images/profile/user-2.jpg'
+        icon: user2
       },
       {
         id: '3',
-        icon: '/src/assets/images/profile/user-1.jpg'
+        icon:user1
       }
     ]
   },
   {
-    avatar: '/src/assets/images/profile/user-5.jpg',
+    avatar: user5,
     name: 'Tommy Garza',
     post: 'Elegant admin',
     status: 'cancel',
@@ -101,11 +107,11 @@ const basicTableData2: TableType3[] = [
     users: [
       {
         id: '1',
-        icon: '/src/assets/images/profile/user-6.jpg'
+        icon: user6
       },
       {
         id: '2',
-        icon: '/src/assets/images/profile/user-5.jpg'
+        icon: user5
       }
     ]
   },
@@ -118,11 +124,11 @@ const basicTableData2: TableType3[] = [
     users: [
       {
         id: '1',
-        icon: '/src/assets/images/profile/user-4.jpg'
+        icon: user4
       },
       {
         id: '2',
-        icon: '/src/assets/images/profile/user-2.jpg'
+        icon: user2
       }
     ]
   }

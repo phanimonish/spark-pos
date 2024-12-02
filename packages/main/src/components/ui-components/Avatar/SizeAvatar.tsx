@@ -2,6 +2,7 @@
 import CardBox from "@src/components/shared/CardBox";
 import { Avatar } from "flowbite-react";
 import SizeAvatarCode from "./Code/SizeAvatarCode";
+import user5 from '/src/assets/images/profile/user-5.jpg';
 
 const SizeAvatar = () => {
   return (
@@ -12,10 +13,10 @@ const SizeAvatar = () => {
           <SizeAvatarCode />
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <Avatar img="/src/assets/images/profile/user-5.jpg" size="xs" />
-          <Avatar img="/src/assets/images/profile/user-5.jpg" size="sm" />
-          <Avatar img="/src/assets/images/profile/user-5.jpg" size="md" />
-          <Avatar img="/src/assets/images/profile/user-5.jpg" size="lg" />
+          <Avatar img={user5} size="xs" />
+          <Avatar img={user5} size="sm" />
+          <Avatar img={user5} size="md" />
+          <Avatar img={user5} size="lg" />
         </div>
       </CardBox>
     </div>

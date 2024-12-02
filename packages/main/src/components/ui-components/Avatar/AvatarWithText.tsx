@@ -2,6 +2,8 @@ import { Avatar } from "flowbite-react";
 
 import CardBox from "@src/components/shared/CardBox";
 import CodeModal from "../CodeModal";
+import user2 from '/src/assets/images/profile/user-2.jpg';
+
 
 const AvatarWithText = () => {
   return (
@@ -15,7 +17,7 @@ const AvatarWithText = () => {
             {`
         import { Avatar } from "flowbite-react";
       
-        <Avatar img="/src/assets/images/profile/user-2.jpg" rounded>
+        <Avatar img={user2} rounded>
             <div className="space-y-1 font-medium dark:text-white">
               <div className="text-ld">Jese Leos</div>
               <div className="text-sm text-darklink">Joined in August 2014</div>
@@ -25,7 +27,7 @@ const AvatarWithText = () => {
           </CodeModal>
         </div>
 
-        <Avatar img="/src/assets/images/profile/user-2.jpg" rounded>
+        <Avatar img={user2} rounded>
           <div className="space-y-1 font-medium dark:text-white">
             <div className="text-ld">Jese Leos</div>
             <div className="text-sm text-darklink">Joined in August 2014</div>

@@ -6,6 +6,12 @@ import { IconArrowBackUp, IconCheck, IconX } from '@tabler/icons-react';
 import TitleIconCard from '@src/components/shared/TitleIconCard';
 
 
+import user3 from '/src/assets/images/profile/user-3.jpg'
+import user5 from '/src/assets/images/profile/user-5.jpg';
+import user9 from '/src/assets/images/profile/user-9.jpg';
+import user8 from '/src/assets/images/profile/user-8.jpg';
+import user4 from '/src/assets/images/profile/user-4.jpg';
+
 export interface TableType4 {
     invoice: string;
     status: string;
@@ -23,7 +29,7 @@ const basicTableData: TableType4[] = [
         status: 'paid',
         statuscolor: 'primary',
         statusicon: IconCheck,
-        avatar: '/src/assets/images/profile/user-8.jpg',
+        avatar: user8,
         name: 'Olivia Rhye',
         handle: 'olivia@ui.com',
         progress: 60
@@ -33,7 +39,7 @@ const basicTableData: TableType4[] = [
         status: 'cancelled',
         statuscolor: 'error',
         statusicon: IconX,
-        avatar: '/src/assets/images/profile/user-4.jpg',
+        avatar: user4,
         name: 'Barbara Steele',
         handle: 'steele@ui.com',
         progress: 30
@@ -43,7 +49,7 @@ const basicTableData: TableType4[] = [
         status: 'paid',
         statuscolor: 'primary',
         statusicon: IconCheck,
-        avatar: '/src/assets/images/profile/user-3.jpg',
+        avatar: user3,
         name: 'Leonard Gordon',
         handle: 'olivia@ui.com',
         progress: 45
@@ -53,7 +59,7 @@ const basicTableData: TableType4[] = [
         status: 'refunded',
         statuscolor: 'secondary',
         statusicon: IconArrowBackUp,
-        avatar: '/src/assets/images/profile/user-4.jpg',
+        avatar: user4,
         name: 'Evelyn Pope',
         handle: 'steele@ui.com',
         progress: 37
@@ -63,7 +69,7 @@ const basicTableData: TableType4[] = [
         status: 'cancelled',
         statuscolor: 'error',
         statusicon: IconX,
-        avatar: '/src/assets/images/profile/user-5.jpg',
+        avatar: user5,
         name: 'Tommy Garza',
         handle: 'olivia@ui.com',
         progress: 87
@@ -73,7 +79,7 @@ const basicTableData: TableType4[] = [
         status: 'refunded',
         statuscolor: 'secondary',
         statusicon: IconArrowBackUp,
-        avatar: '/src/assets/images/profile/user-9.jpg',
+        avatar: user9,
         name: 'Isabel Vasquez',
         handle: 'steele@ui.com',
         progress: 32

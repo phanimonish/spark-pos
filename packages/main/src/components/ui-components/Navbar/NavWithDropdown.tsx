@@ -3,6 +3,7 @@ import { Navbar, Dropdown, Avatar } from "flowbite-react";
 import CardBox from "@src/components/shared/CardBox";
 import CodeModal from "../CodeModal";
 import FullLogo from "@src/layouts/full/shared/logo/FullLogo";
+import user from "/src/assets/images/profile/user-2.jpg"
 
 const NavWithDropdown = () => {
   return (
@@ -23,7 +24,7 @@ const NavWithDropdown = () => {
               label={
                 <Avatar
                   alt="User settings"
-                  img="/src/assets/images/profile/user-2.jpg"
+                  img={user}
                   rounded
                 />
               }
@@ -65,7 +66,7 @@ const NavWithDropdown = () => {
               label={
                 <Avatar
                   alt="User settings"
-                  img="/src/assets/images/profile/user-2.jpg"
+                  img={user}
                   rounded
                 />
               }

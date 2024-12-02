@@ -1,6 +1,7 @@
 import { Card } from "flowbite-react";
 
 import CardBox from "@src/components/shared/CardBox";
+import ecomCard from "/src/assets/images/products/s1.jpg";
 
 const EcommerceCard = () => {
   return (
@@ -9,7 +10,7 @@ const EcommerceCard = () => {
         <h4 className="text-lg font-semibold mb-2">E-commerce card</h4>
         <Card
           imgAlt="Apple Watch Series 7 in colors pink, silver, and black"
-          imgSrc="/src/assets/images/products/s1.jpg"
+          imgSrc={ecomCard}
         >
           <a href="#">
             <h5 className="text-xl font-semibold tracking-tight text-gray-900 dark:text-white pt-2">

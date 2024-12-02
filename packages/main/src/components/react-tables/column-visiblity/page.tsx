@@ -23,11 +23,18 @@ export interface TableTypeDense {
   status?: string;
   statuscolor?: string;
   budget?: string;
-}
+} 
+
+
+import user1 from '/src/assets/images/profile/user-1.jpg';
+import user2 from '/src/assets/images/profile/user-2.jpg';
+import user3 from '/src/assets/images/profile/user-3.jpg';
+import user5 from '/src/assets/images/profile/user-5.jpg';
+import user7 from '/src/assets/images/profile/user-7.jpg';
 
 const basicTableData: TableTypeDense[] = [
   {
-    avatar: "/src/assets/images/profile/user-1.jpg",
+    avatar: user1,
     name: "Sunil Joshi",
     post: "Web Designer",
     pname: "Elite Admin",
@@ -48,7 +55,7 @@ const basicTableData: TableTypeDense[] = [
     budget: "$3.9",
   },
   {
-    avatar: "/src/assets/images/profile/user-2.jpg",
+    avatar: user2,
     name: "Andrew McDownland",
     post: "Project Manager",
     pname: "Real Homes WP Theme",
@@ -74,7 +81,7 @@ const basicTableData: TableTypeDense[] = [
     budget: "$24.5k",
   },
   {
-    avatar: "/src/assets/images/profile/user-3.jpg",
+    avatar: user3,
     name: "Christopher Jamil",
     post: "Project Manager",
     pname: "MedicalPro WP Theme",
@@ -90,7 +97,7 @@ const basicTableData: TableTypeDense[] = [
     budget: "$12.8k",
   },
   {
-    avatar: "/src/assets/images/profile/user-7.jpg",
+    avatar: user7,
     name: "Nirav Joshi",
     post: "Frontend Engineer",
     pname: "Hosting Press HTML",
@@ -111,7 +118,7 @@ const basicTableData: TableTypeDense[] = [
     budget: "$2.4k",
   },
   {
-    avatar: "/src/assets/images/profile/user-5.jpg",
+    avatar: user5,
     name: "Micheal Doe",
     post: "Content Writer",
     pname: "Helping Hands WP Theme",

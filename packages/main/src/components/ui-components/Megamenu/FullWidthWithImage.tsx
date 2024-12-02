@@ -96,7 +96,7 @@ const FullWidthWithImage = () => {
                     </a>
                   </li>
                 </ul>
-                <a href="#" className="rounded-lg bg-gray-500 p-8 text-left">
+                <a href="#" className="rounded-lg  p-8 text-left bg-cover bg-center bg-[url('/src/assets/images/backgrounds/login-bg.jpg')]">
                   <p className="mb-5 max-w-xl font-extrabold leading-tight tracking-tight text-white">
                     Preview the new Flowbite dashboard navigation.
                   </p>

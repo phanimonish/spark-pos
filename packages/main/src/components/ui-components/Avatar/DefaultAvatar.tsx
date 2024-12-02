@@ -2,6 +2,9 @@ import { Avatar } from "flowbite-react";
 
 import CardBox from "@src/components/shared/CardBox";
 import CodeModal from "../CodeModal";
+import user2 from '/src/assets/images/profile/user-2.jpg';
+import user3 from '/src/assets/images/profile/user-3.jpg';
+
 
 const DefaultAvatar = () => {
   return (
@@ -14,15 +17,15 @@ const DefaultAvatar = () => {
     import { Avatar } from "flowbite-react";
     
     <div className="flex flex-wrap gap-2">
-      <Avatar img="/src/assets/images/profile/user-2.jpg" rounded />
-      <Avatar img="/src/assets/images/profile/user-3.jpg" />
+      <Avatar img={user2} rounded />
+      <Avatar img={user3} />
     </div>
               `}
           </CodeModal>
         </div>
         <div className="flex flex-wrap gap-2">
-          <Avatar img="/src/assets/images/profile/user-2.jpg" rounded />
-          <Avatar img="/src/assets/images/profile/user-3.jpg" />
+          <Avatar img={user2} rounded />
+          <Avatar img={user3} />
         </div>
       </CardBox>
     </div>

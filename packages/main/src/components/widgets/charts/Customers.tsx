@@ -70,7 +70,7 @@ const Customers = () => {
           options={ChartData}
           series={ChartData.series}
           type="area"
-          height='80px'
+          height='87px'
           width='100%'
         />
       </CardBox>

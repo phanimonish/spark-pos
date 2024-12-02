@@ -12,6 +12,13 @@ import { Icon } from "@iconify/react";
 import TitleIconCard from "@src/components/shared/TitleIconCard";
 import React from "react";
 
+import s1 from '/src/assets/images/blog/blog-img1.jpg';
+import s2 from '/src/assets/images/blog/blog-img2.jpg';
+import s3 from '/src/assets/images/blog/blog-img3.jpg';
+import s4 from '/src/assets/images/blog/blog-img4.jpg';
+import s5 from '/src/assets/images/blog/blog-img5.jpg';
+
+
 export interface TableType1 {
   id?: string;
   avatar?: string | any;
@@ -27,7 +34,7 @@ export interface TableType1 {
 
 const basicTableData5: TableType1[] = [
   {
-    avatar: "/src/assets/images/blog/blog-img1.jpg",
+    avatar: s1,
     name: "Top Authors",
     handle: "Successful Fellas",
     users: "4300 Users",
@@ -43,7 +50,7 @@ const basicTableData5: TableType1[] = [
     ],
   },
   {
-    avatar: "/src/assets/images/blog/blog-img2.jpg",
+    avatar: s2,
     name: "Popular Authors",
     handle: "Most Successful",
     users: "1200 Users",
@@ -55,7 +62,7 @@ const basicTableData5: TableType1[] = [
     ],
   },
   {
-    avatar: "/src/assets/images/blog/blog-img3.jpg",
+    avatar: s3,
     name: "New Users",
     handle: "Awesome Users",
     users: "2000 Users",
@@ -71,7 +78,7 @@ const basicTableData5: TableType1[] = [
     ],
   },
   {
-    avatar: "/src/assets/images/blog/blog-img4.jpg",
+    avatar: s4,
     name: "Active Customers",
     handle: "Best Customers",
     users: "1500 Users",
@@ -83,7 +90,7 @@ const basicTableData5: TableType1[] = [
     ],
   },
   {
-    avatar: "/src/assets/images/blog/blog-img5.jpg",
+    avatar: s5,
     name: "Bestseller Theme",
     handle: "Amazing Templates",
     users: "9500 Users",
@@ -99,7 +106,7 @@ const basicTableData5: TableType1[] = [
     ],
   },
   {
-    avatar: "/src/assets/images/blog/blog-img1.jpg",
+    avatar:s1,
     name: "Top Authors",
     handle: "Successful Fellas",
     users: "4300 Users",
@@ -115,7 +122,7 @@ const basicTableData5: TableType1[] = [
     ],
   },
   {
-    avatar: "/src/assets/images/blog/blog-img2.jpg",
+    avatar: s2,
     name: "Popular Authors",
     handle: "Most Successful",
     users: "1200 Users",
@@ -127,7 +134,7 @@ const basicTableData5: TableType1[] = [
     ],
   },
   {
-    avatar: "/src/assets/images/blog/blog-img3.jpg",
+    avatar:s3,
     name: "New Users",
     handle: "Awesome Users",
     users: "2000 Users",
@@ -143,7 +150,7 @@ const basicTableData5: TableType1[] = [
     ],
   },
   {
-    avatar: "/src/assets/images/blog/blog-img4.jpg",
+    avatar: s4,
     name: "Active Customers",
     handle: "Best Customers",
     users: "1500 Users",
@@ -155,7 +162,7 @@ const basicTableData5: TableType1[] = [
     ],
   },
   {
-    avatar: "/src/assets/images/blog/blog-img5.jpg",
+    avatar: s5,
     name: "Bestseller Theme",
     handle: "Amazing Templates",
     users: "9500 Users",
@@ -171,7 +178,7 @@ const basicTableData5: TableType1[] = [
     ],
   },
   {
-    avatar: "/src/assets/images/blog/blog-img1.jpg",
+    avatar: s1,
     name: "Top Authors",
     handle: "Successful Fellas",
     users: "4300 Users",
@@ -187,7 +194,7 @@ const basicTableData5: TableType1[] = [
     ],
   },
   {
-    avatar: "/src/assets/images/blog/blog-img2.jpg",
+    avatar: s2,
     name: "Popular Authors",
     handle: "Most Successful",
     users: "1200 Users",
@@ -199,7 +206,7 @@ const basicTableData5: TableType1[] = [
     ],
   },
   {
-    avatar: "/src/assets/images/blog/blog-img3.jpg",
+    avatar:s3,
     name: "New Users",
     handle: "Awesome Users",
     users: "2000 Users",
@@ -215,7 +222,7 @@ const basicTableData5: TableType1[] = [
     ],
   },
   {
-    avatar: "/src/assets/images/blog/blog-img4.jpg",
+    avatar: s4,
     name: "Active Customers",
     handle: "Best Customers",
     users: "1500 Users",
@@ -227,7 +234,7 @@ const basicTableData5: TableType1[] = [
     ],
   },
   {
-    avatar: "/src/assets/images/blog/blog-img5.jpg",
+    avatar: s5,
     name: "Bestseller Theme",
     handle: "Amazing Templates",
     users: "9500 Users",

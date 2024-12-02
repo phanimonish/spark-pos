@@ -1,7 +1,8 @@
 import { Card } from "flowbite-react";
-
+ 
 import CardBox from "@src/components/shared/CardBox";
 import CodeModal from "../CodeModal";
+import s2 from '/src/assets/images/blog/blog-img2.jpg';
 
 const CardWithImage = () => {
   return (
@@ -15,7 +16,7 @@ const CardWithImage = () => {
       
       <Card
         imgAlt="Meaningful alt text for an image that is not purely decorative"
-        imgsrc="/src/assets/images/blog/blog-img2.jpg"
+        imgsrc={s2}
       >
         <h5 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white pt-3">
           Noteworthy technology acquisitions
@@ -30,7 +31,7 @@ const CardWithImage = () => {
         </div>
         <Card
           imgAlt="Meaningful alt text for an image that is not purely decorative"
-          imgSrc="/src/assets/images/blog/blog-img2.jpg"
+          imgSrc={s2}
         >
           <h5 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white pt-3">
             Noteworthy technology acquisitions

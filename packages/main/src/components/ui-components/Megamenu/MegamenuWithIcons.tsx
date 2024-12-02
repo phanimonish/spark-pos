@@ -5,6 +5,7 @@ import { MegaMenu, Button, Navbar } from "flowbite-react";
 import CardBox from "@src/components/shared/CardBox";
 import MegamenuIconCode from "./Code/MegamenuIconCode";
 import FullLogo from "@src/layouts/full/shared/logo/FullLogo";
+import { Icon } from "@iconify/react/dist/iconify.js";
 
 const MegamenuWithIcons = () => {
   return (
@@ -34,7 +35,8 @@ const MegamenuWithIcons = () => {
               <MegaMenu.Dropdown toggle={<>Company</>}>
                 <ul className="grid grid-cols-3">
                   <div className="space-y-4 p-4">
-                    <li>
+                    <li className="flex items-center gap-2" >
+                      <Icon icon="cuida:alert-outline" height={16} />
                       <a
                         href="#"
                         className="hover:text-primary-600 dark:hover:text-primary-500"
@@ -42,7 +44,8 @@ const MegamenuWithIcons = () => {
                         About Us
                       </a>
                     </li>
-                    <li>
+                    <li className="flex items-center gap-2" >
+                    <Icon icon="mdi:blog" height={16} />
                       <a
                         href="#"
                         className="hover:text-primary-600 dark:hover:text-primary-500"
@@ -50,7 +53,8 @@ const MegamenuWithIcons = () => {
                         Library
                       </a>
                     </li>
-                    <li>
+                    <li className="flex items-center gap-2" >
+                    <Icon icon="lucide:contact-round" height={16} />
                       <a
                         href="#"
                         className="hover:text-primary-600 dark:hover:text-primary-500"
@@ -58,7 +62,8 @@ const MegamenuWithIcons = () => {
                         Resources
                       </a>
                     </li>
-                    <li>
+                    <li className="flex items-center gap-2"  >
+                    <Icon icon="ri:stack-fill" height={16} />
                       <a
                         href="#"
                         className="hover:text-primary-600 dark:hover:text-primary-500"
@@ -68,7 +73,8 @@ const MegamenuWithIcons = () => {
                     </li>
                   </div>
                   <div className="space-y-4 p-4">
-                    <li>
+                    <li className="flex items-center gap-2">
+                    <Icon icon="map:post-box" height={16} />
                       <a
                         href="#"
                         className="hover:text-primary-600 dark:hover:text-primary-500"
@@ -76,7 +82,8 @@ const MegamenuWithIcons = () => {
                         Contact Us
                       </a>
                     </li>
-                    <li>
+                    <li className="flex items-center gap-2" >
+                    <Icon icon="lets-icons:setting-line" height={16} />
                       <a
                         href="#"
                         className="hover:text-primary-600 dark:hover:text-primary-500"
@@ -84,7 +91,8 @@ const MegamenuWithIcons = () => {
                         Support Center
                       </a>
                     </li>
-                    <li>
+                    <li className="flex items-center gap-2" >
+                    <Icon icon="solar:box-linear" height={16} />
                       <a
                         href="#"
                         className="hover:text-primary-600 dark:hover:text-primary-500"
@@ -92,7 +100,8 @@ const MegamenuWithIcons = () => {
                         Terms
                       </a>
                     </li>
-                    <li>
+                    <li className="flex items-center gap-2" >
+                    <Icon icon="solar:widget-2-broken" height={16} />
                       <a
                         href="#"
                         className="hover:text-primary-600 dark:hover:text-primary-500"
@@ -102,7 +111,8 @@ const MegamenuWithIcons = () => {
                     </li>
                   </div>
                   <div className="space-y-4 p-4">
-                    <li>
+                    <li className="flex items-center gap-2" >
+                    <Icon icon="lucide:file-spreadsheet" height={16} />
                       <a
                         href="#"
                         className="hover:text-primary-600 dark:hover:text-primary-500"
@@ -110,7 +120,8 @@ const MegamenuWithIcons = () => {
                         Newsletter
                       </a>
                     </li>
-                    <li>
+                    <li className="flex items-center gap-2"  >
+                    <Icon icon="tdesign:rocket-filled" height={16} />
                       <a
                         href="#"
                         className="hover:text-primary-600 dark:hover:text-primary-500"
@@ -118,7 +129,8 @@ const MegamenuWithIcons = () => {
                         Playground
                       </a>
                     </li>
-                    <li>
+                    <li className="flex items-center gap-2" >
+                    <Icon icon="carbon:license" height={16} />
                       <a
                         href="#"
                         className="hover:text-primary-600 dark:hover:text-primary-500"

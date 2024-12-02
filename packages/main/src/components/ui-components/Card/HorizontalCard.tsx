@@ -2,7 +2,8 @@ import { Card } from "flowbite-react";
 
 import CardBox from "@src/components/shared/CardBox";
 import CodeModal from "../CodeModal";
-
+import s3 from '/src/assets/images/blog/blog-img3.jpg';
+import s4 from '/src/assets/images/blog/blog-img4.jpg';
 const HorizontalCard = () => {
   return (
     <div>
@@ -12,8 +13,9 @@ const HorizontalCard = () => {
           <CodeModal>
             {`
       import { Card } from "flowbite-react";
+      import s2 from '/src/assets/images/blog/blog-img2.jpg';
 
-      <Card className="max-w-sm" imgsrc="/src/assets/images/blog/blog-img2.jpg" horizontal>
+      <Card className="max-w-sm" imgsrc={s2} horizontal>
         <h5 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white pl-4">
           Noteworthy technology acquisitions
         </h5>
@@ -29,7 +31,7 @@ const HorizontalCard = () => {
           <div className="lg:col-span-6 col-span-12">
             <Card
               className="max-w-sm"
-              imgSrc="/src/assets/images/blog/blog-img3.jpg"
+              imgSrc={s3}
               horizontal
             >
               <h5 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white pl-4">
@@ -44,7 +46,7 @@ const HorizontalCard = () => {
           <div className="lg:col-span-6 col-span-12">
             <Card
               className="max-w-sm"
-              imgSrc="/src/assets/images/blog/blog-img4.jpg"
+              imgSrc={s4}
               horizontal
             >
               <h5 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white pl-4">

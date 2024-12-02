@@ -88,7 +88,7 @@ const RevenueUpdates = () => {
             options={ChartData}
             series={ChartData.series}
             type="bar"
-            height='290px'
+            height='298px'
             width='100%'
           />
         </div>

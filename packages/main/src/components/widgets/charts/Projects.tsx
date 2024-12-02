@@ -95,7 +95,7 @@ const Projects = () => {
             options={ChartData}
             series={ChartData.series}
             type="bar"
-            height='75px'
+            height='68px'
             width='100%'
           />
         </div>

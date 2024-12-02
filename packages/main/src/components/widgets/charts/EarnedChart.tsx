@@ -7,7 +7,7 @@ const EarnedChart = () => {
     series: [
       {
         name: "",
-        data: [0, 3, 1, 2, 8, 1, 5, 1],
+        data: [0, 13, 5, 8, 20, 6, 15, 11],
       },
     ],
     chart: {
@@ -60,7 +60,7 @@ const EarnedChart = () => {
           options={ChartData}
           series={ChartData.series}
           type="area"
-          height='90px'
+          height='100px'
           width='100%'
         />
       </CardBox>

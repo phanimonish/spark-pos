@@ -7,7 +7,7 @@ const TotalEarningChart = () => {
     series: [
       {
         name: "projects",
-        data: [4, 10, 9, 7, 9, 10, 11, 8, 10, 12, 9],
+        data: [9, 19, 18, 15, 12, 18, 19, 14, 11, 20, 17],
       },
     ],
     chart: {

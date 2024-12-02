@@ -67,7 +67,7 @@ const SalesOverview = () => {
           options={ChartData}
           series={ChartData.series}
           type="donut"
-          height='280px'
+          height='265px'
           width='100%'
         />
 

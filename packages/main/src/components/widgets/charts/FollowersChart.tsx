@@ -7,7 +7,7 @@ const FollowersChart = () => {
     series: [
       {
         name: "",
-        data: [0, 150, 110, 240, 200, 200, 300, 200],
+        data: [0, 210, 180, 310, 270, 270, 370, 270],
       },
     ],
     chart: {
@@ -60,7 +60,7 @@ const FollowersChart = () => {
           options={ChartData}
           series={ChartData.series}
           type="area"
-          height='88px'
+          height='100px'
           width='100%'
         />
       </CardBox>

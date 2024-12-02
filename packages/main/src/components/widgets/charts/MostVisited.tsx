@@ -2,8 +2,12 @@
 import CardBox from '@src/components/shared/CardBox';
 import Chart from 'react-apexcharts';
 import { Select } from "flowbite-react";
+import { useContext } from 'react';
+import { CustomizerContext } from '@src/context/CustomizerContext';
 
 const MostVisited = () => {
+  const {activeMode} = useContext(CustomizerContext);
+
     const ChartData: any = {
         series:[
             {
@@ -61,7 +65,11 @@ const MostVisited = () => {
             categories: ['01', '02', '03', '04', '05', '06'],
             axisTicks: {
                 show: false
-            }
+            },
+            axisBorder: {
+              show: true, 
+              color: `${activeMode === "light"?"var(--color-bodytext)":'var(--color-darklink)'}`,
+            },
         },
         tooltip: {
             theme: 'dark',
@@ -87,7 +95,7 @@ const MostVisited = () => {
               options={ChartData}
               series={ChartData.series}
               type="bar"
-              height='265px'
+              height='285px'
               width='100%'
 
             />

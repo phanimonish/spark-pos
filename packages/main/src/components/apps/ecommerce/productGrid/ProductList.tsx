@@ -133,7 +133,7 @@ const ProductList = ({ openShopFilter }: ShopProps) => {
         )}
       </div>
       {cartAlert && (
-        <Alert color="primary" rounded className="fixed top-3 ">
+        <Alert color="primary" rounded className="fixed top-3 z-[9999]">
           Item Added to the Cart!!!
         </Alert>
       )}
