@@ -46,7 +46,7 @@ const ProductList = ({ openShopFilter }: ShopProps) => {
                         alt="MatDash"
                         height={265}
                         width={500}
-                        className="w-full"
+                        className="w-full h-full object-cover"
 
                       />
                     </div>

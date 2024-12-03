@@ -6,6 +6,10 @@
   background: var(--color-border) !important;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 .translate {
   transform: translate(-88%, 40px) !important;
   transition: 0.5s;

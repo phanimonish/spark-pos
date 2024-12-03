@@ -54,15 +54,7 @@ const banner = () => {
                 >
                   Login
                 </Button>
-                <Button
-                  as={Link}
-                  to="#demos"
-                  color={"outlineprimary"}
-                  size={"lg"}
-                  
-                >
-                  Live Preview
-                </Button>
+                <a href="#demos" type="button" className="group relative flex items-stretch justify-center p-0.5 text-center font-medium border border-primary bg-transparent text-primary hover:bg-primary dark:hover:bg-primary hover:text-white rounded-md" data-discover="true"><span className="flex items-center gap-2 transition-all duration-150 justify-center rounded-md px-9 py-2.5 text-sm">Live Preview</span></a>
               </div>
             </div>
             <div className="lg:col-span-6 col-span-12 xl:block hidden">
