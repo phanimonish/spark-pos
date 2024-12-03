@@ -1,4 +1,5 @@
 
+import { Link } from "react-router-dom";
 import payment from "/src/assets/images/backgrounds/payment.svg";
 import { Button } from "flowbite-react";
 const Thankyou = () => {
@@ -22,7 +23,7 @@ const Thankyou = () => {
         </p>
       </div>
       <div className="sm:flex justify-between mt-6">
-        <Button color={'success'} className="sm:mb-0 mb-4 sm:w-fit w-full rounded-xl" href="/apps/ecommerce/shop">Continue Shopping</Button>
+        <Button color={'success'} as={Link} className="sm:mb-0 mb-4 sm:w-fit w-full rounded-xl" to="/apps/ecommerce/shop">Continue Shopping</Button>
         <Button color={'primary'} className="sm:mb-0  sm:w-fit  w-full rounded-xl">Download Receipt</Button>
       </div>
     </>

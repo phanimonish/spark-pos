@@ -187,30 +187,6 @@
     @apply hover:text-primary
   }
 
-  /* Button Hover Color Set */
-  button.bg-primary {
-    @apply hover:bg-primaryemphasis
-  }
-
-  button.bg-secondary {
-    @apply hover:bg-secondaryemphasis
-  }
-
-  button.bg-info {
-    @apply hover:bg-infoemphasis
-  }
-
-  button.bg-error {
-    @apply hover:bg-erroremphasis
-  }
-
-  button.bg-success {
-    @apply hover:bg-successemphasis
-  }
-
-  button.bg-warning {
-    @apply hover:bg-warningemphasis
-  }
 
   /* Headlessui */
   .ui-button {

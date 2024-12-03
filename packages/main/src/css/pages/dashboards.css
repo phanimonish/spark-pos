@@ -56,6 +56,27 @@ body .apexcharts-tooltip-title {
     font-family: inherit !important;
 }
 
+/* Ui-button */
+
+button.bg-secondary:hover {
+    background-color: var(--color-secondary-emphasis) !important;
+}
+button.bg-primary:hover {
+    background-color: var(--color-primary-emphasis) !important;
+}
+button.bg-info:hover {
+    background-color: var(--color-info-emphasis) !important;
+}
+button.bg-success:hover {
+    background-color: var(--color-success-emphasis) !important;
+}
+button.bg-warning:hover {
+    background-color: var(--color-warning-emphasis) !important;
+}
+button.bg-error:hover {
+    background-color: var(--color-error-emphasis) !important;
+}
+
 /* For gradient Color Boxex dashboard 3 */
 .primary-gradient {
     background: linear-gradient(180deg, rgba(var(--color-primary-rgb), .12) 0, rgba(var(--color-primary-rgb), .03) 100%)
