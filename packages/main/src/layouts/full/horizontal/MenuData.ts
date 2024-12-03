@@ -162,7 +162,7 @@ const Menuitems = [
           {
             id: uniqueId(),
             title: "Details",
-            href: "/apps/ecommerce/detail/1",
+            href: "/apps/ecommerce/detail/3",
           },
           {
             id: uniqueId(),

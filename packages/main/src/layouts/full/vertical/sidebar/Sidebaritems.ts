@@ -117,7 +117,7 @@ const SidebarContent: MenuItem[] = [
               {
                 id: uniqueId(),
                 name: "Details",
-                url: "/apps/ecommerce/detail/1",
+                url: "/apps/ecommerce/detail/3",
               },
               {
                 id: uniqueId(),
