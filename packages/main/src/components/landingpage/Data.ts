@@ -39,35 +39,35 @@ const Demos: DemoTypes[] = [
     type: true,
     img: img1,
     name: "Main",
-    link: "https://matdash-nextjs-main.vercel.app",
+    link: "https://matdash-react-tailwind-vite.netlify.app/",
     include: "Demo",
   },
   {
     type: true,
     img: defaultdemo,
     name: "Default Sidebar",
-    link: "https://matdash-nextjs-default.vercel.app",
+    link: "https://matdash-react-tailwind-vite-default.netlify.app/",
     include: "Demo",
   },
   {
     type: true,
     img: img3,
     name: "Horizontal",
-    link: "https://matdash-nextjs-horizontal.vercel.app",
+    link: "https://matdash-react-tailwind-vite-horizontal.netlify.app/",
     include: "Demo",
   },
   {
     type: true,
     img: img4,
     name: "Minisidebar",
-    link: "",
+    link: "https://matdash-react-tailwind-vite-minisidebar.netlify.app/",
     include: "Included With The package",
   },
   {
     type: true,
     img: img5,
     name: "RTL",
-    link: "",
+    link: "https://matdash-react-tailwind-vite-rtl.netlify.app/",
     include: "Included With The package",
   },
 
@@ -75,7 +75,7 @@ const Demos: DemoTypes[] = [
     type: true,
     img: img2,
     name: "Dark",
-    link: "",
+    link: "https://matdash-react-tailwind-vite-dark.netlify.app/",
     include: "Included With The package",
   },
   {
@@ -239,13 +239,6 @@ const listFeature: ListFeatureTypes[] = [
   },
 
   {
-    featureicon: "solar:lock-keyhole-minimalistic-unlocked-bold",
-    title: "Next-Auth",
-    subtitle:
-      "We have integrated Google, GitHub, and Credential providers with NextAuth.",
-  },
-
-  {
     featureicon: "solar:layers-bold-duotone",
     title: "Lots of Table Examples",
     subtitle: "Tables are a fundamental requirement, and we've included them",
@@ -354,31 +347,31 @@ const demosMegamenu: DemosMegaMenuTypes[] = [
   {
     img: img1,
     name: "Main",
-    link: "https://matdash-nextjs-main.vercel.app/dashboards/dashboard1",
+    link: "https://matdash-react-tailwind-vite.netlify.app/",
     include: "",
   },
   {
     img: defaultdemo,
     name: "Default",
-    link: "https://matdash-nextjs-default.vercel.app/dashboards/dashboard1",
+    link: "https://matdash-react-tailwind-vite-default.netlify.app/",
     include: "",
   },
   {
     img: img3,
     name: "Horizontal",
-    link: "https://matdash-nextjs-horizontal.vercel.app/dashboards/dashboard1",
+    link: "https://matdash-react-tailwind-vite-horizontal.netlify.app/",
     include: "",
   },
   {
     img: img4,
     name: "Minisidebar",
-    link: "",
+    link: "https://matdash-react-tailwind-vite-minisidebar.netlify.app/",
     include: "Included With The package",
   },
   {
     img: img5,
     name: "RTL",
-    link: "",
+    link: "https://matdash-react-tailwind-vite-rtl.netlify.app/",
     include: "Included With The package",
   },
 ];

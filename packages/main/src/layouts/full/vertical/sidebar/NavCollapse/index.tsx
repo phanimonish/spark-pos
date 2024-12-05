@@ -11,8 +11,6 @@ interface NavCollapseProps {
   item: ChildItem;
 }
 
-
-
 const NavCollapse: React.FC<NavCollapseProps> = ({ item }: any) => {
   const location = useLocation();
   const pathname = location.pathname;
@@ -20,7 +18,6 @@ const NavCollapse: React.FC<NavCollapseProps> = ({ item }: any) => {
   // Determine if any child matches the current path
   const activeDD = item.children.find((t: { url: string }) => t.url === pathname);
   
-
   const { t, i18n } = useTranslation();
   const [translatedLabel, setTranslatedLabel] = useState<string | null>(null);
 

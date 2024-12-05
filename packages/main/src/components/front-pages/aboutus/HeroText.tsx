@@ -35,7 +35,7 @@ const HeroText = () => {
               </div>
             </div>
             <div className="lg:col-span-6 col-span-12 lg:text-left text-center">
-                <p className="text-base text-ld opacity-90 leading-8 xl:ps-20 pt-4">Do you need a highly customizable and developer friendly premium Nextjs admin template packed with numerous features? <b className="opacity-100">MatDash Nextjs Admin</b> template has everything you need. This Nextjs based admin template is designed in accordance with industry standards and best practices to provide you.</p>
+                <p className="text-base text-ld opacity-90 leading-8 xl:ps-20 pt-4">Do you need a highly customizable and developer friendly premium ReactJs admin template packed with numerous features? <b className="opacity-100">MatDash ReactJs Admin</b> template has everything you need. This ReactJs based admin template is designed in accordance with industry standards and best practices to provide you.</p>
             </div>
           </div>
         </div>

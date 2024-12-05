@@ -168,7 +168,7 @@ const ProductFilter = () => {
               <li
                 key={`category-item-${filter.id}`}
                 className={`py-3 flex gap-2 px-4 rounded-md text-ld cursor-pointer mx-6 ${selectedCategory === filter.sort
-                  ? "text-primary bg-lightprimary hover:bg-lightprimary dark:hover:bg-lightprimary"
+                  ? "text-primary bg-lightprimary hover:!bg-lightprimary dark:hover:!bg-lightprimary"
                   : "hover:bg-muted dark:hover:bg-darkmuted"
                   }`}
                 onClick={() => selectCategory(filter.sort as string)}
