@@ -56,6 +56,27 @@ body .apexcharts-tooltip-title {
     font-family: inherit !important;
 }
 
+@media (min-width: 1400px){
+    .tables-position{
+        left: 100%;
+    }
+    html[dir="rtl"] .tables-position{
+        right: 100%;
+        left: unset;
+    }
+}
+@media (min-width: 1024px){
+    .tables-position{
+        left: unset;
+        right: 100%;
+    }
+    html[dir="rtl"] .tables-position{
+        right: unset;
+        left: 100%;
+    }
+}
+
+
 /* Ui-button */
 
 button.bg-secondary:hover {

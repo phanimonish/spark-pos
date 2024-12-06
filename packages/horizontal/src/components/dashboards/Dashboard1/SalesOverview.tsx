@@ -56,9 +56,9 @@ const SalesOverview = () => {
             width="100%"
           />
           <span className="absolute text-nowrap top-0 mx-auto left-0 right-0 w-5 text-ld opacity-90 text-13">0%</span>      
-          <span className="absolute text-nowrap top-1/2 right-0 me-2 w-5 text-ld opacity-90 text-13">25%</span> 
+          <span className="absolute text-nowrap top-1/2 right-0 w-5 text-ld opacity-90 text-13">25%</span> 
           <span className="absolute text-nowrap bottom-0 mx-auto left-1 right-0 w-5 text-ld opacity-90 text-13">50%</span>   
-          <span className="absolute text-nowrap top-1/2 left-0 ms-2 w-5 text-ld opacity-90 text-13">75%</span>   
+          <span className="absolute text-nowrap top-1/2 2xl:left-0 -left-2  w-5 text-ld opacity-90 text-13">75%</span>   
         </div>
       </CardBox>
     </>

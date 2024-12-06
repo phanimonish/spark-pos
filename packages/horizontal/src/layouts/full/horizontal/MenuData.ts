@@ -67,6 +67,12 @@ const Menuitems = [
             id: uniqueId(),
             href: "/frontend-pages/pricing",
           },
+          {
+            title: "Landingpage",
+            icon: "solar:bill-list-line-duotone",
+            id: uniqueId(),
+            href: "/landingpage",
+          },
         ],
       },
     ],
@@ -218,7 +224,7 @@ const Menuitems = [
         id: uniqueId(),
         title: "Blogs",
         icon: "solar:widget-add-line-duotone",
-        href: "/apps/blog/",
+        href: "",
         children: [
           {
             id: uniqueId(),
@@ -244,7 +250,7 @@ const Menuitems = [
     children: [
       {
         id: uniqueId(),
-        title: "Accordian",
+        title: "Accordion",
         icon: "solar:waterdrops-line-duotone",
         href: "/ui-components/accordion",
       },
@@ -563,12 +569,6 @@ const Menuitems = [
         href: "/theme-pages/pricing",
       },
       {
-        title: "Landingpage",
-        icon: "solar:bill-list-line-duotone",
-        id: uniqueId(),
-        href: "/landingpage",
-      },
-      {
         title: "Roll Base Access",
         icon: "solar:accessibility-broken",
         id: uniqueId(),
@@ -601,13 +601,13 @@ const Menuitems = [
         id: uniqueId(),
         title: "Auth",
         icon: "solar:lock-password-linear",
-        href: "/400",
+        href: "",
         children: [
           {
             id: uniqueId(),
             title: "Login",
             icon: "solar:key-square-line-duotone",
-            href: "/auth/auth1/login",
+            href: "",
             children: [
               {
                 id: uniqueId(),
@@ -627,7 +627,7 @@ const Menuitems = [
             id: uniqueId(),
             title: "Register",
             icon: "solar:user-check-rounded-broken",
-            href: "/auth/auth1/register",
+            href: "",
             children: [
               {
                 id: uniqueId(),
@@ -647,7 +647,7 @@ const Menuitems = [
             id: uniqueId(),
             title: "Forgot Password",
             icon: "solar:shield-cross-broken",
-            href: "/auth/auth1/forgot-password",
+            href: "",
             children: [
               {
                 id: uniqueId(),
@@ -667,7 +667,7 @@ const Menuitems = [
             id: uniqueId(),
             title: "Two Steps",
             icon: "solar:password-minimalistic-input-outline",
-            href: "/auth/auth1/two-steps",
+            href: "",
             children: [
               {
                 id: uniqueId(),
@@ -707,7 +707,7 @@ const Menuitems = [
         id: uniqueId(),
         title: "Icons",
         icon: "solar:adhesive-plaster-outline",
-        href: "/icons",
+        href: "",
         children: [
           {
             id: uniqueId(),
@@ -772,7 +772,7 @@ const Menuitems = [
     id: uniqueId(),
     title: "Charts",
     icon: "solar:chart-2-outline",
-    href: "/charts/",
+    href: "",
     children: [
       {
         title: "Line Chart",
