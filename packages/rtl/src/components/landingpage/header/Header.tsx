@@ -43,10 +43,10 @@ const Header = () => {
             <DemosMenu />
             <FrontPageMenu/>
             <PagesMenu />
-            <Navbar.Link as={Link} to="https://demos.adminmart.com/premium/nextjs/matdash-nextjs/docs/index.html" className="rounded-md">
+            <Navbar.Link as={Link} target="_blank" to="https://demos.adminmart.com/premium/react/matdash-react/docs/index.html" className="rounded-md">
               Documentation
             </Navbar.Link>
-            <Navbar.Link as={Link} to="" className="rounded-md">
+            <Navbar.Link as={Link} target="_blank" to="https://adminmart.com/support" className="rounded-md">
               Support
             </Navbar.Link>
             <Navbar.Link
