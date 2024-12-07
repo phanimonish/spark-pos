@@ -1,6 +1,6 @@
-import Logo from "@src/layouts/full/shared/logo/Logo"
+import Logo from "src/layouts/full/shared/logo/Logo"
 import { Button } from "flowbite-react"
-import { Link } from "react-router-dom"
+import { Link } from "react-router"
 import AuthForgotPassword from "../authforms/AuthForgotPassword"
 import LeftSidebarPart from "../LeftSidebarPart"
 

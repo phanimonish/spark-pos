@@ -1,5 +1,5 @@
-import FilteringTable from "@src/components/react-tables/filtering/page";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import FilteringTable from "src/components/react-tables/filtering/page";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

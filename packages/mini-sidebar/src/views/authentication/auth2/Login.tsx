@@ -1,9 +1,9 @@
-import CardBox from '@src/components/shared/CardBox'
-import { Link } from 'react-router-dom'
+import CardBox from 'src/components/shared/CardBox'
+import { Link } from "react-router"
 import BoxedAuthLogin from '../authforms/BoxedAuthForms'
 import BoxedAuthSlider from '../authforms/BoxedAuthSlider'
 import BoxedSocialButtons from '../authforms/BoxedSocialButtons'
-import FullLogo from '@src/layouts/full/shared/logo/FullLogo'
+import FullLogo from 'src/layouts/full/shared/logo/FullLogo'
 
 const Login = () => {
   return (

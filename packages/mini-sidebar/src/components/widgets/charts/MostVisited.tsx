@@ -1,9 +1,9 @@
 
-import CardBox from '@src/components/shared/CardBox';
+import CardBox from 'src/components/shared/CardBox';
 import Chart from 'react-apexcharts';
 import { Select } from "flowbite-react";
 import { useContext } from 'react';
-import { CustomizerContext } from '@src/context/CustomizerContext';
+import { CustomizerContext } from 'src/context/CustomizerContext';
 
 const MostVisited = () => {
   const {activeMode} = useContext(CustomizerContext);

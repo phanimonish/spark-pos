@@ -1,7 +1,7 @@
 
 import { Button, Drawer, Label, Textarea, TextInput } from "flowbite-react";
 import  { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { HiEnvelope } from "react-icons/hi2";
 import ContactDrawerCode from "./Code/ContactDrawerCode";
 const ContactDrawer = () => {

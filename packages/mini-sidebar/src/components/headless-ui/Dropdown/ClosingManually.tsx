@@ -1,6 +1,6 @@
 
 import { Menu, MenuButton, MenuItems, MenuItem } from "@headlessui/react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import MyCustomLink from "./MyCustomLink";
 import { Icon } from "@iconify/react";
 

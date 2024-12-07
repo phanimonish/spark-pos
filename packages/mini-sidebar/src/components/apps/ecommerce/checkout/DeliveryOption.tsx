@@ -1,5 +1,5 @@
 
-import OutlineCard from "@src/components/shared/OutlineCard";
+import OutlineCard from "src/components/shared/OutlineCard";
 import { Label, Radio } from "flowbite-react";
 import  { useState } from "react";
 import React from 'react';

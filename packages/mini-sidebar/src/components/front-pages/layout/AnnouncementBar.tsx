@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import { Icon } from "@iconify/react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 const AnnouncementBar = () => {
   // State to control the visibility of the div

@@ -52,7 +52,7 @@ const SalesOverview = () => {
             options={ChartData}
             series={ChartData.series}
             type="radialBar"
-            height="225px"
+            height="248px"
             width="100%"
           />
           <span className="absolute text-nowrap top-0 mx-auto left-0 right-0 w-5 text-ld opacity-90 text-13">0%</span>      

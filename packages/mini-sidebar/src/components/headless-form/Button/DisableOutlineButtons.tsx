@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import DisableOutlineBtn from "./Codes/DisableOutlineBtnCode";
 import { Button } from "@headlessui/react";
 

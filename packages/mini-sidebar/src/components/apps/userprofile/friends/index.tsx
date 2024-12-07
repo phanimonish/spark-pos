@@ -1,5 +1,5 @@
 
-import { UserDataProvider } from "@src/context/UserDataContext"
+import { UserDataProvider } from "src/context/UserDataContext"
 import ProfileBanner from "../profile/ProfileBanner"
 import FriendsCard from "./FriendsCard"
 

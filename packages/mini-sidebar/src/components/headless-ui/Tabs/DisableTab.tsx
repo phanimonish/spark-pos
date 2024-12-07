@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Tab, TabGroup, TabList, TabPanel, TabPanels } from "@headlessui/react";
 import DisableTabCode from "./Code/DisableTabCode";
 const DisableTab = () => {

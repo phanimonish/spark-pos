@@ -1,9 +1,9 @@
 
 import { Navbar, Button } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import CodeModal from "../CodeModal";
-import FullLogo from "@src/layouts/full/shared/logo/FullLogo";
+import FullLogo from "src/layouts/full/shared/logo/FullLogo";
 
 const CTANav = () => {
   return (

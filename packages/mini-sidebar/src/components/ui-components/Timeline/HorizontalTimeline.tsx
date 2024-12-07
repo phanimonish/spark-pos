@@ -1,6 +1,6 @@
 
 import { Timeline, Button } from 'flowbite-react'
-import CardBox from '@src/components/shared/CardBox'
+import CardBox from 'src/components/shared/CardBox'
 import { HiArrowNarrowRight, HiCalendar } from "react-icons/hi";
 const HorizontalTimeline = () => {
   return (

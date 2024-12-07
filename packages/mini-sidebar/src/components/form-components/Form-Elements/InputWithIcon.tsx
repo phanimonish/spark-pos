@@ -1,6 +1,6 @@
 import { Label, TextInput } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { HiMail } from "react-icons/hi";
 const InputWithIcon = () => {
   return (

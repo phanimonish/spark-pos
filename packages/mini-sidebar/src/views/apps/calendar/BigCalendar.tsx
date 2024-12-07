@@ -1,5 +1,5 @@
-import CalendarApp from "@src/components/apps/calendar";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import CalendarApp from "src/components/apps/calendar";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 

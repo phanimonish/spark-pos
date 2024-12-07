@@ -4,7 +4,7 @@ import * as AppsData from "../../../layouts/full/vertical/header/Data.ts";
 import { IconChevronDown } from "@tabler/icons-react";
 import { Dropdown } from "flowbite-react";
 import MegamenuImg from "/src/assets/images/backgrounds/mega-dd-bg.jpg";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 const PagesMenu = () => {
   return (
     <div className="relative group/menu">

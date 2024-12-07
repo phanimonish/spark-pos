@@ -5,7 +5,7 @@ import { Icon } from "@iconify/react";
 import { last } from "lodash";
 import { formatDistanceToNowStrict } from "date-fns";
 import SimpleBar from "simplebar-react";
-import { ChatContext, ChatsType } from "@src/context/ChatContext";
+import { ChatContext, ChatsType } from "src/context/ChatContext";
 import React from "react";
 import profileImg from "/src/assets/images/profile/user-1.jpg"
 

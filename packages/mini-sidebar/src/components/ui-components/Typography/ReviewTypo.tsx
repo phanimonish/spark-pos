@@ -1,6 +1,6 @@
 import { Blockquote, Avatar } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 
 const ReviewTypo = () => {
   return (

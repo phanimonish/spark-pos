@@ -1,7 +1,7 @@
 
 import { Button, Tabs, TabsRef } from "flowbite-react";
 import  { useRef, useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Icon } from "@iconify/react";
 import StateTabsCode from "./Code/StateTabsCode";
 const StateTabs = () => {

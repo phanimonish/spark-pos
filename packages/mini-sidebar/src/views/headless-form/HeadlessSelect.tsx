@@ -1,8 +1,8 @@
-import BasicSelect from "@src/components/headless-form/Select/BasicSelect";
-import DisabledSelect from "@src/components/headless-form/Select/DisableSelect";
-import WithDescriptionSelect from "@src/components/headless-form/Select/WithDescriptionSelect";
-import WithLabelSelect from "@src/components/headless-form/Select/WithLabelSelect";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import BasicSelect from "src/components/headless-form/Select/BasicSelect";
+import DisabledSelect from "src/components/headless-form/Select/DisableSelect";
+import WithDescriptionSelect from "src/components/headless-form/Select/WithDescriptionSelect";
+import WithLabelSelect from "src/components/headless-form/Select/WithLabelSelect";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const HeadlessSelect = () => {

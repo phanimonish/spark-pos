@@ -1,8 +1,8 @@
-import DefaultList from "@src/components/ui-components/ListGroup/DefaultList";
-import LinkList from "@src/components/ui-components/ListGroup/LinkList";
-import ListButton from "@src/components/ui-components/ListGroup/ListButton";
-import ListIcon from "@src/components/ui-components/ListGroup/ListIcon";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import DefaultList from "src/components/ui-components/ListGroup/DefaultList";
+import LinkList from "src/components/ui-components/ListGroup/LinkList";
+import ListButton from "src/components/ui-components/ListGroup/ListButton";
+import ListIcon from "src/components/ui-components/ListGroup/ListIcon";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

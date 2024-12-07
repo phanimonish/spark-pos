@@ -5,7 +5,7 @@ import {
   PopoverPanel,
 } from "@headlessui/react";
 import { forwardRef } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import RenderPopoverCode from "./Code/RenderPopoverCode";
 
 let MyCustomButton = forwardRef(function (props: any, ref: any) {

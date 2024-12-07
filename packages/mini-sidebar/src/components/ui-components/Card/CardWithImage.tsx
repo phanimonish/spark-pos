@@ -1,6 +1,6 @@
 import { Card } from "flowbite-react";
  
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import CodeModal from "../CodeModal";
 import s2 from '/src/assets/images/blog/blog-img2.jpg';
 

@@ -1,7 +1,7 @@
 
 import { ListGroup } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import DefaultListcode from "./Code/DefaultListCode";
 
 const DefaultList = () => {

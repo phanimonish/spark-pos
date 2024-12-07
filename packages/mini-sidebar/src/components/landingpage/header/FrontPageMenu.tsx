@@ -2,7 +2,7 @@
 import { FrontMenu } from "../Data";
 import { IconChevronDown } from "@tabler/icons-react";
 import { Button, Dropdown } from "flowbite-react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 const FrontPageMenu = () => {
   return (

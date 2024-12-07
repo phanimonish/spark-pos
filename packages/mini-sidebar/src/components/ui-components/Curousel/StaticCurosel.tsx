@@ -1,6 +1,6 @@
 import { Carousel } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import StaticCuroselCode from "./Code/StaticCuroselCode";
 import blogImg1 from "/src/assets/images/blog/blog-img1.jpg"
 import blogImg2 from "/src/assets/images/blog/blog-img2.jpg"

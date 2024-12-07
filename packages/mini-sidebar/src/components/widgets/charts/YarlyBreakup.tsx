@@ -1,7 +1,7 @@
 
 import { IconArrowUpLeft } from "@tabler/icons-react";
 import Chart from 'react-apexcharts';
-import CardBox from '@src/components/shared/CardBox';
+import CardBox from 'src/components/shared/CardBox';
 
 const YarlyBreakup = () => {
   const ChartData: any = {

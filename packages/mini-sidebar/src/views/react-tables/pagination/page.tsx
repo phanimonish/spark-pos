@@ -1,5 +1,5 @@
-import PaginationTable from "@src/components/react-tables/pagination/page";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import PaginationTable from "src/components/react-tables/pagination/page";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
     {

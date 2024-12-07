@@ -1,9 +1,9 @@
-import DefaultProgress from "@src/components/ui-components/Progressbar/DefaultProgress";
-import LabelPostionProgress from "@src/components/ui-components/Progressbar/LabelPostionProgress";
-import LabelProgress from "@src/components/ui-components/Progressbar/LabelProgress";
-import ProgressColor from "@src/components/ui-components/Progressbar/ProgressColor";
-import ProgressSize from "@src/components/ui-components/Progressbar/ProgressSize";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import DefaultProgress from "src/components/ui-components/Progressbar/DefaultProgress";
+import LabelPostionProgress from "src/components/ui-components/Progressbar/LabelPostionProgress";
+import LabelProgress from "src/components/ui-components/Progressbar/LabelProgress";
+import ProgressColor from "src/components/ui-components/Progressbar/ProgressColor";
+import ProgressSize from "src/components/ui-components/Progressbar/ProgressSize";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

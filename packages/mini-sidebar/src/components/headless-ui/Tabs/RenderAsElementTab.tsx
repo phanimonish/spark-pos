@@ -1,6 +1,6 @@
 
 import { Tab, TabGroup, TabList, TabPanel, TabPanels } from "@headlessui/react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 
 // let MyCustomButton = forwardRef(function (props, ref: any) {
 //   return <button className="..." ref={ref} {...props} />;

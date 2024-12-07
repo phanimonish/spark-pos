@@ -2,7 +2,7 @@
 import { Button, Toast } from "flowbite-react";
 import  { useState } from "react";
 import { HiFire } from "react-icons/hi";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 
 const DismissalToast = () => {
     const [showToast, setShowToast] = useState(false);

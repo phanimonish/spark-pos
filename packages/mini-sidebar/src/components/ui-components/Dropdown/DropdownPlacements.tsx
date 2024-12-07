@@ -1,6 +1,6 @@
 
 
-import CardBox from '@src/components/shared/CardBox'
+import CardBox from 'src/components/shared/CardBox'
 import { Dropdown } from 'flowbite-react'
 import DropdownPlacementCode from './Code/DropdownPlacementCode';
 

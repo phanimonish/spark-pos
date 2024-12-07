@@ -1,12 +1,12 @@
-import ButtonLoading from "@src/components/ui-components/Button/ButtonLoading";
-import ButtonSizesPill from "@src/components/ui-components/Button/ButtonSizesPill";
-import ButtonSizesSquare from "@src/components/ui-components/Button/ButtonSizeSquare";
-import ButtonWithIcon from "@src/components/ui-components/Button/ButtonWithIcon";
-import DefaultButtons from "@src/components/ui-components/Button/DefaultButtons";
-import LightButtons from "@src/components/ui-components/Button/LightButtons";
-import RoundedOutline from "@src/components/ui-components/Button/RoundedOutline";
-import SquareButton from "@src/components/ui-components/Button/SquareButton";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import ButtonLoading from "src/components/ui-components/Button/ButtonLoading";
+import ButtonSizesPill from "src/components/ui-components/Button/ButtonSizesPill";
+import ButtonSizesSquare from "src/components/ui-components/Button/ButtonSizeSquare";
+import ButtonWithIcon from "src/components/ui-components/Button/ButtonWithIcon";
+import DefaultButtons from "src/components/ui-components/Button/DefaultButtons";
+import LightButtons from "src/components/ui-components/Button/LightButtons";
+import RoundedOutline from "src/components/ui-components/Button/RoundedOutline";
+import SquareButton from "src/components/ui-components/Button/SquareButton";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
   {

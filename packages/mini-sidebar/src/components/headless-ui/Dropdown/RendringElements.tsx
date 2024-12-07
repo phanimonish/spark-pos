@@ -1,7 +1,7 @@
 
 import  { forwardRef } from "react";
 import { Menu, MenuButton, MenuItem, MenuItems } from "@headlessui/react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Icon } from "@iconify/react";
 let MyCustomButton = forwardRef(function (props: any, ref: any) {
   return <button className="..." ref={ref} {...props} />;

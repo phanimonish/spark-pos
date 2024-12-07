@@ -1,5 +1,5 @@
 import { TabGroup, TabList, Tab, TabPanels, TabPanel } from "@headlessui/react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import SpecifiedDefaultCode from "./Code/SpecifiedDefaultCode";
 
 const SpecifiedTab = () => {

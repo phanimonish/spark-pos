@@ -6,7 +6,7 @@ import CardBox from "../../shared/CardBox";
 import NotesSidebar from "./NotesSidebar";
 import AddNotes from "./AddNotes";
 import NoteContent from "./NoteContent";
-import { NotesProvider } from "@src/context/NotesContext";
+import { NotesProvider } from "src/context/NotesContext";
 
 
 interface colorsType {

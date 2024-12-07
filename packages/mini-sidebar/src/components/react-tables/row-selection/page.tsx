@@ -7,7 +7,7 @@ import {
   flexRender,
 } from "@tanstack/react-table";
 import { Badge } from "flowbite-react";
-import TitleIconCard from "@src/components/shared/TitleIconCard";
+import TitleIconCard from "src/components/shared/TitleIconCard";
 import React from "react";
 
 export interface TableTypeRowSelection {

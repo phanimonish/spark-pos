@@ -10,7 +10,7 @@ import img2 from "/src/assets/images/blog/blog-img2.jpg";
 import img3 from "/src/assets/images/blog/blog-img3.jpg";
 import { Badge } from "flowbite-react";
 import { IconEye, IconMessage2, IconPoint } from "@tabler/icons-react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 
 const BlogCardsData = [

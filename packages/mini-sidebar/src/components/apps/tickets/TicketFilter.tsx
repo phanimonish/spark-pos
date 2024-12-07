@@ -1,4 +1,4 @@
-import { TicketContext } from "@src/context/TicketContext";
+import { TicketContext } from "src/context/TicketContext";
 import  { useContext } from "react";
 
 

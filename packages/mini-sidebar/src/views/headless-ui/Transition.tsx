@@ -1,9 +1,9 @@
-import BasicTransition from "@src/components/headless-ui/Transition/BasicTransition";
-import ClickTransition from "@src/components/headless-ui/Transition/ClickTransition";
-import CoordinationTransition from "@src/components/headless-ui/Transition/CoordinationTransition";
-import EnterLeaveTransition from "@src/components/headless-ui/Transition/EnterLeaveTransition";
-import OnIntialAmmount from "@src/components/headless-ui/Transition/OnIntialAmmount";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import BasicTransition from "src/components/headless-ui/Transition/BasicTransition";
+import ClickTransition from "src/components/headless-ui/Transition/ClickTransition";
+import CoordinationTransition from "src/components/headless-ui/Transition/CoordinationTransition";
+import EnterLeaveTransition from "src/components/headless-ui/Transition/EnterLeaveTransition";
+import OnIntialAmmount from "src/components/headless-ui/Transition/OnIntialAmmount";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
     {

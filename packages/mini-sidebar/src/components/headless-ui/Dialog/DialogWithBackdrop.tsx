@@ -9,7 +9,7 @@ import {
   DialogTitle,
 } from "@headlessui/react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import WithBackdropCode from "./Code/WithBackdropCode";
 const DialogWithBackdrop = () => {
   let [isOpen, setIsOpen] = useState(false);

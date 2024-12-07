@@ -4,9 +4,9 @@ import "flowbite";
 import { Badge, Button, HR, Rating } from "flowbite-react";
 
 import  { useContext, useState } from "react";
-import { Link, useParams } from "react-router-dom";
-import { ProductContext } from "@src/context/Ecommercecontext";
-import { ProductType } from "@src/types/apps/eCommerce";
+import { Link, useParams } from "react-router";
+import { ProductContext } from "src/context/Ecommercecontext";
+import { ProductType } from "src/types/apps/eCommerce";
 
 
 const ProductDetail = () => {

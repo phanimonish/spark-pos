@@ -5,7 +5,7 @@ import OrderSummary from "./OrderSummary";
 import { Button } from "flowbite-react";
 import DeliveryOption from "./DeliveryOption";
 import PaymentOption from "./PaymentOption";
-import OutlineCard from "@src/components/shared/OutlineCard";
+import OutlineCard from "src/components/shared/OutlineCard";
 
 
 const BillsAddress = ({ Discount, total }: any) => {

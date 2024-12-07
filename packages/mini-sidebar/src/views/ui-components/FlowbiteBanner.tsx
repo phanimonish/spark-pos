@@ -1,9 +1,9 @@
-import BottomBanner from "@src/components/ui-components/Banner/BottomBanner";
-import CTABanner from "@src/components/ui-components/Banner/CTABanner";
-import InformationalBanner from "@src/components/ui-components/Banner/InformationalBanner";
-import NewsletterBanner from "@src/components/ui-components/Banner/NewsletterBanner";
-import StickyBanner from "@src/components/ui-components/Banner/StickyBanner";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import BottomBanner from "src/components/ui-components/Banner/BottomBanner";
+import CTABanner from "src/components/ui-components/Banner/CTABanner";
+import InformationalBanner from "src/components/ui-components/Banner/InformationalBanner";
+import NewsletterBanner from "src/components/ui-components/Banner/NewsletterBanner";
+import StickyBanner from "src/components/ui-components/Banner/StickyBanner";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
   {

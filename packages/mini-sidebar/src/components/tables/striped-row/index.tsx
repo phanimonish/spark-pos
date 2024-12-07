@@ -4,7 +4,7 @@ import { Badge, Dropdown, Table } from "flowbite-react";
 import * as basicTable2 from "../../tables/tableData.ts";
 import { IconDotsVertical } from "@tabler/icons-react";
 import { Icon } from "@iconify/react";
-import TitleCard from "@src/components/shared/TitleBorderCard.tsx";
+import TitleCard from "src/components/shared/TitleBorderCard.tsx";
 
 
 const index = () => {

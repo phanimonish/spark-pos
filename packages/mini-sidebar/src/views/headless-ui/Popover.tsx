@@ -1,13 +1,13 @@
-import BasicPopover from "@src/components/headless-ui/Popover/BasicPopover";
-import ClosingPopoverManual from "@src/components/headless-ui/Popover/ClosingPopoverManual";
-import FramerMotionPopover from "@src/components/headless-ui/Popover/FramerMotionPopover";
-import GroupingPopover from "@src/components/headless-ui/Popover/GroupingPopover";
-import PopoverBackdrops from "@src/components/headless-ui/Popover/PopoverBackdrop";
-import PopoverPositioning from "@src/components/headless-ui/Popover/PopoverPositioning";
-import PopoverTransition from "@src/components/headless-ui/Popover/PopoverTransition";
-import PopoverWidth from "@src/components/headless-ui/Popover/PopoverWidth";
-import RenderAsElement from "@src/components/headless-ui/Popover/RenderAsElement";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import BasicPopover from "src/components/headless-ui/Popover/BasicPopover";
+import ClosingPopoverManual from "src/components/headless-ui/Popover/ClosingPopoverManual";
+import FramerMotionPopover from "src/components/headless-ui/Popover/FramerMotionPopover";
+import GroupingPopover from "src/components/headless-ui/Popover/GroupingPopover";
+import PopoverBackdrops from "src/components/headless-ui/Popover/PopoverBackdrop";
+import PopoverPositioning from "src/components/headless-ui/Popover/PopoverPositioning";
+import PopoverTransition from "src/components/headless-ui/Popover/PopoverTransition";
+import PopoverWidth from "src/components/headless-ui/Popover/PopoverWidth";
+import RenderAsElement from "src/components/headless-ui/Popover/RenderAsElement";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
     {

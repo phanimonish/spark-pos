@@ -1,6 +1,6 @@
 import { Button } from "@headlessui/react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import LightButtonsCode from "./Codes/LightButtonsCode";
 
 const LightButtons = () => {

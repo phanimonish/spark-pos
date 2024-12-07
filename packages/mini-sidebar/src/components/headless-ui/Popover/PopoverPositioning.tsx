@@ -1,6 +1,6 @@
 
 import { Popover, PopoverButton, PopoverPanel } from "@headlessui/react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import PopoverPositionCode from "./Code/PopoverPositionCode";
 const PopoverPositioning = () => {
   return (

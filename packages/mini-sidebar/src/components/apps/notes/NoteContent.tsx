@@ -2,7 +2,7 @@
 import  { useContext, useState, useEffect } from "react";
 import { TbCheck } from "react-icons/tb";
 import { Textarea } from "flowbite-react";
-import { NotesContext } from "@src/context/NotesContext";
+import { NotesContext } from "src/context/NotesContext";
 import React from 'react';
 
 

@@ -1,5 +1,5 @@
-import ApexRadialChart from "@src/components/charts/ApexRadialBarChart";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import ApexRadialChart from "src/components/charts/ApexRadialBarChart";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
   {

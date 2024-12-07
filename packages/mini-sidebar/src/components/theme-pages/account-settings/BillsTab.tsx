@@ -6,7 +6,7 @@ import {
   Tooltip,
 } from "flowbite-react";
 import { IconCirclePlus, IconPackage, IconPencilMinus } from "@tabler/icons-react";
-import OutlineCard from "@src/components/shared/OutlineCard";
+import OutlineCard from "src/components/shared/OutlineCard";
 const BillsTabs = () => {
   return (
     <>

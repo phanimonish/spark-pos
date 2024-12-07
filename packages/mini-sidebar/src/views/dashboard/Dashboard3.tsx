@@ -1,13 +1,13 @@
 
-import CalendarApp from "@src/components/apps/calendar";
-import CustomerChart from "@src/components/dashboards/Dashboard1/CustomerChart";
-import RevenueByProduct from "@src/components/dashboards/Dashboard1/RevenueByProduct";
-import SalesOverview from "@src/components/dashboards/Dashboard1/SalesOverview";
-import TotalSettelment from "@src/components/dashboards/Dashboard1/TotalSettelment";
-import YourPerformance from "@src/components/dashboards/Dashboard1/YourPerformance";
-import AnnualProfit from "@src/components/dashboards/Dashboard2/AnnualProfit";
-import RevenueForcastChart from "@src/components/dashboards/Dashboard2/RevenueForcastChart";
-import ColorBoxes from "@src/components/dashboards/dashboard3/ColorBoxes";
+import CalendarApp from "src/components/apps/calendar";
+import CustomerChart from "src/components/dashboards/Dashboard1/CustomerChart";
+import RevenueByProduct from "src/components/dashboards/Dashboard1/RevenueByProduct";
+import SalesOverview from "src/components/dashboards/Dashboard1/SalesOverview";
+import TotalSettelment from "src/components/dashboards/Dashboard1/TotalSettelment";
+import YourPerformance from "src/components/dashboards/Dashboard1/YourPerformance";
+import AnnualProfit from "src/components/dashboards/Dashboard2/AnnualProfit";
+import RevenueForcastChart from "src/components/dashboards/Dashboard2/RevenueForcastChart";
+import ColorBoxes from "src/components/dashboards/dashboard3/ColorBoxes";
 
 
 

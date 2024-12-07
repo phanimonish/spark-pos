@@ -1,9 +1,9 @@
-import BasicRadioGroup from "@src/components/headless-form/RadioGroup/BasicRadioGroup"
-import DisabledRadioGroup from "@src/components/headless-form/RadioGroup/DisabledRadioGroup"
-import MainRadioGroup from "@src/components/headless-form/RadioGroup/MainRadioGroup"
-import RadioGroupWithDesc from "@src/components/headless-form/RadioGroup/RadioGroupWithDesc"
-import WithHtmlForms from "@src/components/headless-form/RadioGroup/WithHtmlForms"
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp"
+import BasicRadioGroup from "src/components/headless-form/RadioGroup/BasicRadioGroup"
+import DisabledRadioGroup from "src/components/headless-form/RadioGroup/DisabledRadioGroup"
+import MainRadioGroup from "src/components/headless-form/RadioGroup/MainRadioGroup"
+import RadioGroupWithDesc from "src/components/headless-form/RadioGroup/RadioGroupWithDesc"
+import WithHtmlForms from "src/components/headless-form/RadioGroup/WithHtmlForms"
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp"
 
 const BCrumb = [
   {

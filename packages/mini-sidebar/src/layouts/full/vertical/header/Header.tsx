@@ -13,7 +13,7 @@ import MobileSidebar from "../sidebar/MobileSidebar";
 import HorizontalMenu from "../../horizontal/header/HorizontalMenu";
 import { CustomizerContext } from "../../../../context/CustomizerContext";
 import { Language } from "./Language";
-import { DashboardContext } from "@src/context/DashboardContext/DashboardContext";
+import { DashboardContext } from "src/context/DashboardContext/DashboardContext";
 
 interface HeaderPropsType {
   layoutType: string;

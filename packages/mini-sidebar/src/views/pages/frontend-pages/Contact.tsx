@@ -1,7 +1,7 @@
-import ContactForm from "@src/components/front-pages/contactus/ContactForm";
-import ContactMap from "@src/components/front-pages/contactus/ContactMap";
-import PurchaseTemp from "@src/components/front-pages/homepage/PurchaseTemp";
-import FrontEndBreadcrumb from "@src/layouts/full/shared/breadcrumb/FrontBreadcrumb";
+import ContactForm from "src/components/front-pages/contactus/ContactForm";
+import ContactMap from "src/components/front-pages/contactus/ContactMap";
+import PurchaseTemp from "src/components/front-pages/homepage/PurchaseTemp";
+import FrontEndBreadcrumb from "src/layouts/full/shared/breadcrumb/FrontBreadcrumb";
 
 
 const Contact = () => {

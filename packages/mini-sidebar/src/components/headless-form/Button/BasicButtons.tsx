@@ -2,7 +2,7 @@
 
 import { Button } from "@headlessui/react";
 import BasicButtonsCode from "./Codes/BasicButtonsCode";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 const BasicButtons = () => {
   return (
     <div>

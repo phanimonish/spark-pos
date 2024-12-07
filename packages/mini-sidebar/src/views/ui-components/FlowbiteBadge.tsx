@@ -1,10 +1,10 @@
-import BadgeSizes from "@src/components/ui-components/Badge/BadgeSizes";
-import BadgesWithIconText from "@src/components/ui-components/Badge/BadgesWithIconText";
-import Default from "@src/components/ui-components/Badge/Default";
-import IconBadge from "@src/components/ui-components/Badge/IconBadge";
-import LightBadges from "@src/components/ui-components/Badge/LightBadges";
-import LinkBadges from "@src/components/ui-components/Badge/LinkBadges";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import BadgeSizes from "src/components/ui-components/Badge/BadgeSizes";
+import BadgesWithIconText from "src/components/ui-components/Badge/BadgesWithIconText";
+import Default from "src/components/ui-components/Badge/Default";
+import IconBadge from "src/components/ui-components/Badge/IconBadge";
+import LightBadges from "src/components/ui-components/Badge/LightBadges";
+import LinkBadges from "src/components/ui-components/Badge/LinkBadges";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 

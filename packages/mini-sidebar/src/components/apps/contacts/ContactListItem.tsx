@@ -14,9 +14,9 @@ import {
 
 import { Icon } from "@iconify/react";
 import SimpleBar from "simplebar-react";
-import { ContactContext } from "@src/context/Conatactcontext";
-import { ContactType } from "@src/types/apps/contact";
-import { CustomizerContext } from "@src/context/CustomizerContext";
+import { ContactContext } from "src/context/Conatactcontext";
+import { ContactType } from "src/types/apps/contact";
+import { CustomizerContext } from "src/context/CustomizerContext";
 import React from 'react';
 import emailSv from "/src/assets/images/backgrounds/emailSv.png"
 

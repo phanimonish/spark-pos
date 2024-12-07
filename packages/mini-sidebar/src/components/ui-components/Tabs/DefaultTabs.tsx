@@ -1,6 +1,6 @@
 
 import DefaultTabsCode from './Code/DefaultTabsCode'
-import CardBox from '@src/components/shared/CardBox'
+import CardBox from 'src/components/shared/CardBox'
 import { Tabs } from 'flowbite-react'
 import { Icon } from "@iconify/react";
 const DefaultTabs = () => {

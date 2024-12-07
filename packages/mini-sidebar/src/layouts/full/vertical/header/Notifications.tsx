@@ -4,7 +4,7 @@ import { Badge, Button, Dropdown } from "flowbite-react";
 
 import * as Notification from "./Data";
 import SimpleBar from "simplebar-react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 
 const Notifications = () => {

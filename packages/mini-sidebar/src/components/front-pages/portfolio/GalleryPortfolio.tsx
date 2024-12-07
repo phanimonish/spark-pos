@@ -1,7 +1,7 @@
 
 
 import PortfolioCards from "./PortfolioCards";
-import { UserDataProvider } from "@src/context/UserDataContext";
+import { UserDataProvider } from "src/context/UserDataContext";
 
 const GalleryPortfolio = () => {
   return (

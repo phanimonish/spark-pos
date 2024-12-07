@@ -1,7 +1,7 @@
 import  { useContext } from "react";
 import { uniq, flatten } from 'lodash';
 import { Icon } from "@iconify/react";
-import { ChatContext } from "@src/context/ChatContext";
+import { ChatContext } from "src/context/ChatContext";
 import React from 'react';
 
 const ChatInsideSidebar = () => {

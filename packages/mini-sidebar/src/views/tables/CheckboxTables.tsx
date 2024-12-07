@@ -1,4 +1,4 @@
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 import CheckBoxTable from '../../components/tables/checkbox'
 
 const BCrumb = [

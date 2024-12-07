@@ -1,10 +1,10 @@
 
 import { Icon } from "@iconify/react";
 import { demosMegamenu, appsMegamenu, FrontMenu } from "../Data";
-import * as AppsData from "@src/layouts/full/vertical/header/Data";
+import * as AppsData from "src/layouts/full/vertical/header/Data";
 import { Button } from "flowbite-react";
 import { Accordion } from "flowbite-react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 const MobileDemosMenu = () => {
   return (
     <>

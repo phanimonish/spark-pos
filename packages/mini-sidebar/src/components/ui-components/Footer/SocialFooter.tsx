@@ -1,7 +1,7 @@
 
 import { Footer } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import {
   BsDribbble,
   BsFacebook,
@@ -9,7 +9,7 @@ import {
   BsInstagram,
   BsTwitter,
 } from "react-icons/bs";
-import FullLogo from "@src/layouts/full/shared/logo/FullLogo";
+import FullLogo from "src/layouts/full/shared/logo/FullLogo";
 const SocialFooter = () => {
   return (
     <div>

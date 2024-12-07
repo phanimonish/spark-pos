@@ -1,5 +1,5 @@
 
-import { UserDataProvider } from "@src/context/UserDataContext";
+import { UserDataProvider } from "src/context/UserDataContext";
 import Introduction from "./Introduction";
 import Photos from "./Photos";
 import Post from "./Post";
