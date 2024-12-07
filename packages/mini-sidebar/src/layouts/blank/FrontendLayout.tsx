@@ -4,6 +4,7 @@ import FrontHeader from "src/components/front-pages/layout/Header";
 import customTheme from "src/utils/theme/custom-theme";
 import { Flowbite } from "flowbite-react";
 import { Outlet } from "react-router";
+import ScrollToTop from "src/components/shared/ScrollToTop";
 
 const FrontendLayout = () => (
     <>
@@ -11,7 +12,9 @@ const FrontendLayout = () => (
     <Flowbite theme={{ theme: customTheme }}>
         <AnnouncementBar />
         <FrontHeader />
+        <ScrollToTop>
         <Outlet />
+        </ScrollToTop>
         <Footer />
         </Flowbite>
         </div>
