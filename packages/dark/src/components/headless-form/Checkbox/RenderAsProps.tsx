@@ -2,7 +2,7 @@
 import { Checkbox, Field, Label } from "@headlessui/react";
 import clsx from "clsx";
 import { Fragment, useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 
 const RenderAsProps = () => {
   const [enabled, setEnabled] = useState(false);

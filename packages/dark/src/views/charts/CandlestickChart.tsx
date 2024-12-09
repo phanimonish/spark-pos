@@ -1,5 +1,5 @@
-import ApexCandleStick from "@src/components/charts/ApexCandleSticks";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import ApexCandleStick from "src/components/charts/ApexCandleSticks";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
   {

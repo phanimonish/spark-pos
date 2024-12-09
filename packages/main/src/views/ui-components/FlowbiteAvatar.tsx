@@ -1,14 +1,14 @@
-import AvatarWithText from "@src/components/ui-components/Avatar/AvatarWithText";
-import BorderAvatar from "@src/components/ui-components/Avatar/BorderAvatar";
-import ColorAvatar from "@src/components/ui-components/Avatar/ColorAvatar";
-import DefaultAvatar from "@src/components/ui-components/Avatar/DefaultAvatar";
-import DotIndicator from "@src/components/ui-components/Avatar/DotIndicator";
-import ImageOverride from "@src/components/ui-components/Avatar/ImageOverride";
-import IntitalAvatar from "@src/components/ui-components/Avatar/IntitalAvatar";
-import PlaceholderAvatar from "@src/components/ui-components/Avatar/PlaceholderAvatar";
-import SizeAvatar from "@src/components/ui-components/Avatar/SizeAvatar";
-import StackAvatar from "@src/components/ui-components/Avatar/StackAvatar";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import AvatarWithText from "src/components/ui-components/Avatar/AvatarWithText";
+import BorderAvatar from "src/components/ui-components/Avatar/BorderAvatar";
+import ColorAvatar from "src/components/ui-components/Avatar/ColorAvatar";
+import DefaultAvatar from "src/components/ui-components/Avatar/DefaultAvatar";
+import DotIndicator from "src/components/ui-components/Avatar/DotIndicator";
+import ImageOverride from "src/components/ui-components/Avatar/ImageOverride";
+import IntitalAvatar from "src/components/ui-components/Avatar/IntitalAvatar";
+import PlaceholderAvatar from "src/components/ui-components/Avatar/PlaceholderAvatar";
+import SizeAvatar from "src/components/ui-components/Avatar/SizeAvatar";
+import StackAvatar from "src/components/ui-components/Avatar/StackAvatar";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

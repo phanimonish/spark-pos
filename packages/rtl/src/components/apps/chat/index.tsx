@@ -4,8 +4,8 @@ import  { useState } from "react";
 import ChatListing from "./ChatListing";
 import ChatContent from "./ChatContent";
 import ChatMsgSent from "./ChatMsgSent";
-import { ChatProvider } from "@src/context/ChatContext";
-import CardBox from "@src/components/shared/CardBox";
+import { ChatProvider } from "src/context/ChatContext";
+import CardBox from "src/components/shared/CardBox";
 
 
 

@@ -1,6 +1,6 @@
 
 import { List } from 'flowbite-react'
-import CardBox from '@src/components/shared/CardBox'
+import CardBox from 'src/components/shared/CardBox'
 import { HiCheckCircle } from "react-icons/hi";
 const IconListTypo = () => {
   return (

@@ -1,6 +1,6 @@
 import { Avatar } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import CodeModal from "../CodeModal";
 import user2 from '/src/assets/images/profile/user-2.jpg';
 

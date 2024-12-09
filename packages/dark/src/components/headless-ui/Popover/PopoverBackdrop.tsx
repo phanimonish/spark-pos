@@ -5,7 +5,7 @@ import {
   PopoverPanel,
   PopoverBackdrop,
 } from "@headlessui/react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import PopoverBgDropcode from "./Code/PopoverBgDropcode";
 
 const PopoverBackdrops = () => {

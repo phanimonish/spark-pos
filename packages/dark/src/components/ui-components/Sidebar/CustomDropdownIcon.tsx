@@ -10,7 +10,7 @@ import {
 } from "@tabler/icons-react";
 import { Sidebar } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { HiOutlineMinusSm, HiOutlinePlusSm } from "react-icons/hi";
 import { twMerge } from "tailwind-merge";
 import CodeModal from "../CodeModal";

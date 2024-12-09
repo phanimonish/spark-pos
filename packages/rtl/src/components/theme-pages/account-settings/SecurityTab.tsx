@@ -2,7 +2,7 @@
 import { Button } from "flowbite-react";
 import CardBox from "../../shared/CardBox";
 import { IconDeviceDesktop, IconDeviceLaptop, IconDeviceMobile, IconDotsVertical } from "@tabler/icons-react";
-import OutlineCard from "@src/components/shared/OutlineCard";
+import OutlineCard from "src/components/shared/OutlineCard";
 
 const SecurityTab = () => {
   return (

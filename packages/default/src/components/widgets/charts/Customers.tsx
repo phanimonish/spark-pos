@@ -1,7 +1,7 @@
 
 import Chart from 'react-apexcharts';
 import { IconArrowDownRight } from "@tabler/icons-react";
-import CardBox from '@src/components/shared/CardBox';
+import CardBox from 'src/components/shared/CardBox';
 
 const Customers = () => {
   const ChartData: any = {

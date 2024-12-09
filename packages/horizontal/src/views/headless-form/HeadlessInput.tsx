@@ -1,8 +1,8 @@
-import DisabledInput from "@src/components/headless-form/Input/DisableInput";
-import InputWithDescription from "@src/components/headless-form/Input/InputWithDescription";
-import InputWithLabel from "@src/components/headless-form/Input/InputWithLabel";
-import SquareInputWithLabel from "@src/components/headless-form/Input/SquareInputWithLabel";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import DisabledInput from "src/components/headless-form/Input/DisableInput";
+import InputWithDescription from "src/components/headless-form/Input/InputWithDescription";
+import InputWithLabel from "src/components/headless-form/Input/InputWithLabel";
+import SquareInputWithLabel from "src/components/headless-form/Input/SquareInputWithLabel";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
     {

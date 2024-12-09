@@ -45,7 +45,7 @@ const ProductDemos = () => {
               </h5>
             </div>
             <h2 className="text-center sm:text-4xl text-2xl mt-8 font-bold sm:!leading-[45px]">
-              Production Ready & Developer Friendly Tailwind Reactjs Admin
+              Production Ready & Developer Friendly Tailwind ReactJs Admin
               Template
             </h2>
           </div>

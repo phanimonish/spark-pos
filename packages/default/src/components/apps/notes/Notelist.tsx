@@ -2,8 +2,8 @@
 import { Icon } from "@iconify/react";
 import  { useState, useContext, useEffect } from "react";
 import { Alert, Button, TextInput, Tooltip } from "flowbite-react";
-import { NotesContext } from "@src/context/NotesContext";
-import { NotesType } from "@src/types/apps/notes";
+import { NotesContext } from "src/context/NotesContext";
+import { NotesType } from "src/types/apps/notes";
 
 
 

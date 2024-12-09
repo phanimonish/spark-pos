@@ -1,5 +1,5 @@
-import ApexGradientChart from "@src/components/charts/ApexGradientChart";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import ApexGradientChart from "src/components/charts/ApexGradientChart";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
   {

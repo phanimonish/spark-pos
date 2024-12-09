@@ -2,7 +2,7 @@
 
 import { Checkbox, Description, Field, Label } from "@headlessui/react";
 import { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import WithDescriptionCode from "./Codes/WithDescriptionCode";
 
 const WithDescription = () => {

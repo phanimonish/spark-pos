@@ -1,6 +1,6 @@
 
 import  { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Button, Transition } from "@headlessui/react";
 import { Icon } from "@iconify/react";
 import clsx from "clsx";

@@ -9,7 +9,7 @@ import {
 import { Badge, Dropdown } from "flowbite-react";
 import { IconDots } from "@tabler/icons-react";
 import { Icon } from "@iconify/react";
-import TitleIconCard from "@src/components/shared/TitleIconCard";
+import TitleIconCard from "src/components/shared/TitleIconCard";
 import React from "react";
 
 import s1 from '/src/assets/images/blog/blog-img1.jpg';

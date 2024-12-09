@@ -7,7 +7,7 @@ import {
     flexRender,
 } from "@tanstack/react-table";
 import { Label } from "flowbite-react";
-import TitleIconCard from "@src/components/shared/TitleIconCard";
+import TitleIconCard from "src/components/shared/TitleIconCard";
 import React from "react";
 import noData from "/src/assets/images/svgs/no-data.webp"
 

@@ -8,7 +8,7 @@ import {
   Button,
 } from "flowbite-react";
 
-import TitleCard from "@src/components/shared/TitleBorderCard";
+import TitleCard from "src/components/shared/TitleBorderCard";
 
 const FormWithTabs = () => {
   return (

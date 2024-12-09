@@ -1,7 +1,7 @@
 
 import ListIconCode from "./Code/ListIconCode";
 import { ListGroup } from "flowbite-react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import {
   HiCloudDownload,
   HiInbox,

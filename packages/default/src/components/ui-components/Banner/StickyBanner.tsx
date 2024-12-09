@@ -1,6 +1,6 @@
 import { Banner } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import CodeModal from "../CodeModal";
 import { MdAnnouncement } from "react-icons/md";
 import { HiX } from "react-icons/hi";

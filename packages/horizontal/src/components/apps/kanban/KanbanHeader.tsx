@@ -1,8 +1,8 @@
 
 import { useState, useContext } from 'react'
 import { Button, TextInput, Modal } from 'flowbite-react';
-import axios from '@src/utils/axios';
-import { KanbanDataContext } from '@src/context/kanbancontext';
+import axios from 'src/utils/axios';
+import { KanbanDataContext } from 'src/context/kanbancontext';
 
 
 function KanbanHeader() {

@@ -3,9 +3,9 @@ import { format } from "date-fns";
 import { GoDot } from "react-icons/go";
 import { Icon } from "@iconify/react";
 import { Avatar, Badge, Tooltip } from "flowbite-react";
-import { BlogPostType } from "@src/types/apps/blog";
-import CardBox from "@src/components/shared/CardBox";
-import { Link } from "react-router-dom";
+import { BlogPostType } from "src/types/apps/blog";
+import CardBox from "src/components/shared/CardBox";
+import { Link } from "react-router";
 
 interface Btype {
   post: BlogPostType;

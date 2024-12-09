@@ -7,9 +7,9 @@ import uniqueId from "lodash/uniqueId";
 import PostComments from "./PostComments";
 
 import { Avatar, Button, HR, TextInput, Tooltip } from "flowbite-react";
-import { Comment as CommentType, PostType  } from "@src/types/apps/userProfile";
-import { UserDataContext } from "@src/context/UserDataContext";
-import CardBox from "@src/components/shared/CardBox";
+import { Comment as CommentType, PostType  } from "src/types/apps/userProfile";
+import { UserDataContext } from "src/context/UserDataContext";
+import CardBox from "src/components/shared/CardBox";
 
 
 

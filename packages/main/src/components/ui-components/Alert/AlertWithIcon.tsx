@@ -1,6 +1,6 @@
 import { Alert } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { HiInformationCircle } from "react-icons/hi";
 import AlertWithIconCode from "./Code/AlertWithIconCode";
 const AlertWithIcon = () => {

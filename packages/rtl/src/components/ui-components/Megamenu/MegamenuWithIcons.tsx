@@ -2,9 +2,9 @@
 
 import { MegaMenu, Button, Navbar } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import MegamenuIconCode from "./Code/MegamenuIconCode";
-import FullLogo from "@src/layouts/full/shared/logo/FullLogo";
+import FullLogo from "src/layouts/full/shared/logo/FullLogo";
 import { Icon } from "@iconify/react/dist/iconify.js";
 
 const MegamenuWithIcons = () => {

@@ -3,8 +3,8 @@ import  { Dispatch, SetStateAction, useContext } from "react";
 import { Icon } from "@iconify/react";
 import { Alert, Button, Modal } from "flowbite-react";
 import SimpleBar from "simplebar-react";
-import { ContactContext } from "@src/context/Conatactcontext";
-import { ContactType } from "@src/types/apps/contact";
+import { ContactContext } from "src/context/Conatactcontext";
+import { ContactType } from "src/types/apps/contact";
 
 type ContactListProps = {
   openContact: Dispatch<SetStateAction<boolean>>;

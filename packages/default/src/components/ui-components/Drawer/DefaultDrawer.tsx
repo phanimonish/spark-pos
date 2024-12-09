@@ -1,6 +1,6 @@
 
 import  { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Button, Drawer } from "flowbite-react";
 import DefaultDrawerCode from "./Code/DefaultDrawerCode";
 

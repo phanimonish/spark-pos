@@ -4,8 +4,8 @@ import { ChildItem } from "../Sidebaritems";
 import { Sidebar } from "flowbite-react";
 import { Icon } from "@iconify/react";
 import { useTranslation } from "react-i18next";
-import { CustomizerContext } from "@src/context/CustomizerContext";
-import { Link, useLocation } from "react-router-dom";
+import { CustomizerContext } from "src/context/CustomizerContext";
+import { Link, useLocation } from "react-router";
 
 interface NavItemsProps {
   item: ChildItem;

@@ -1,5 +1,5 @@
-import ApexColumnChart from "@src/components/charts/ApexColumnChart";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import ApexColumnChart from "src/components/charts/ApexColumnChart";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
   {

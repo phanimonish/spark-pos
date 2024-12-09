@@ -3,7 +3,7 @@
 import "react-datepicker/dist/react-datepicker.css";
 import { useEffect, useState } from "react";
 import { TextInput, Modal, Label, Button, Select } from "flowbite-react";
-import { TaskProperties } from "@src/api/kanban/KanbanData";
+import { TaskProperties } from "src/api/kanban/KanbanData";
 import React from 'react';
 
 function EditTaskModal({ show, onHide, editedTask, onSave }: any) {

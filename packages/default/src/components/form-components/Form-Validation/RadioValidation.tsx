@@ -1,7 +1,7 @@
 
 import { Radio, Label, Button } from "flowbite-react";
 import  { useState } from "react";
-import TitleCard from "@src/components/shared/TitleBorderCard";
+import TitleCard from "src/components/shared/TitleBorderCard";
 import React from "react";
 const RadioValidation = () => {
   // Radio Button

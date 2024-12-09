@@ -1,7 +1,7 @@
 
 import { TabGroup, TabList, Tab, TabPanels, TabPanel } from "@headlessui/react";
 import  { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 
 const ControllTabSelect = () => {
   const [selectedIndex, setSelectedIndex] = useState(0);

@@ -3,7 +3,7 @@ import * as React from "react";
 import { Button, Modal, Textarea } from "flowbite-react";
 import { TbCheck } from "react-icons/tb";
 import { useContext, useState } from "react";
-import { NotesContext } from "@src/context/NotesContext";
+import { NotesContext } from "src/context/NotesContext";
 
 
 

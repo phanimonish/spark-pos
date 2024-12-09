@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Transition } from '@headlessui/react'
 import BasicTransactionCode from "./Codes/BasicTransactionCode";
 

@@ -1,6 +1,6 @@
 
 import { Icon } from "@iconify/react";
-import OutlineCard from "@src/components/shared/OutlineCard";
+import OutlineCard from "src/components/shared/OutlineCard";
 import { Button, Progress, Rating, Tabs } from "flowbite-react";
 
 

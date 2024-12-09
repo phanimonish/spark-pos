@@ -1,8 +1,8 @@
 
 import { useState } from "react";
 import { Drawer } from "flowbite-react";
-import CardBox from "@src/components/shared/CardBox";
-import { EmailContextProvider } from "@src/context/EmailContext";
+import CardBox from "src/components/shared/CardBox";
+import { EmailContextProvider } from "src/context/EmailContext";
 import EmailContent from "./EmailContent";
 import EmailFilter from "./EmailFilter";
 import EmailList from "./EmailList";

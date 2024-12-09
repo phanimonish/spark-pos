@@ -3,9 +3,9 @@ import { useContext } from 'react';
 import { Avatar, Badge, Button, Table, TextInput, Tooltip } from 'flowbite-react';
 import { format } from 'date-fns';
 import { Icon } from '@iconify/react/dist/iconify.js';
-import { useNavigate } from 'react-router-dom';
-import { TicketType } from '@src/types/apps/ticket';
-import { TicketContext } from '@src/context/TicketContext';
+import { useNavigate } from "react-router";
+import { TicketType } from 'src/types/apps/ticket';
+import { TicketContext } from 'src/context/TicketContext';
 
 
 

@@ -1,7 +1,7 @@
 
 import { Toast } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import CodeModal from "../CodeModal";
 import { HiFire } from "react-icons/hi";
 const DefaultToast = () => {

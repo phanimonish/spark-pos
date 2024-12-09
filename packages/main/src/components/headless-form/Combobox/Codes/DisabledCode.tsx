@@ -1,4 +1,4 @@
-import CodeModal from '@src/components/ui-components/CodeModal'
+import CodeModal from 'src/components/ui-components/CodeModal'
 
 
 const DisabledCode = () => {
@@ -8,7 +8,7 @@ const DisabledCode = () => {
     {`
     
     import  { useState } from "react";
-    import CardBox from "@src/components/shared/CardBox";
+    import CardBox from "src/components/shared/CardBox";
     import {
     Field,
     Combobox,

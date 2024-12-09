@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Dropdown } from "flowbite-react";
 import DropdownSizesCode from "./Code/DropdownSizesCode";
 

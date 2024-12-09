@@ -5,7 +5,7 @@
 import { useContext } from "react";
 import KanbanHeader from "./KanbanHeader";
 import CategoryTaskList from "./CategoryTaskList";
-import { DragDropContext, Droppable } from "react-beautiful-dnd";
+import { DragDropContext, Droppable } from '@hello-pangea/dnd';
 import SimpleBar from "simplebar-react";
 import { KanbanDataContext } from "../../../context/kanbancontext";
 

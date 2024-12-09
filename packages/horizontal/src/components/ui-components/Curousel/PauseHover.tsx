@@ -1,7 +1,7 @@
 
 import PauseHoverCode from "./Code/PauseHoverCode";
 import { Carousel } from "flowbite-react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import blogImg1 from "/src/assets/images/blog/blog-img1.jpg"
 import blogImg2 from "/src/assets/images/blog/blog-img2.jpg"
 import blogImg3 from "/src/assets/images/blog/blog-img3.jpg"

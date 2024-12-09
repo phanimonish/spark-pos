@@ -5,7 +5,7 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 import Development from "./animation/Development";
 import LoginReg from "./login/LoginReg";
-import customTheme from "@src/utils/theme/custom-theme";
+import customTheme from "src/utils/theme/custom-theme";
 import Footer from "./footer/Footer";
 import Ticket from "./ticket/Ticket";
 import AllFeatures from "./features/AllFeatures";

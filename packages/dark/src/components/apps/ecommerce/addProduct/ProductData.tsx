@@ -2,7 +2,7 @@
 import  { useState } from "react";
 import { Button, Label, TextInput } from "flowbite-react";
 import { HiOutlinePlusSm, HiOutlineX } from "react-icons/hi";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import React from 'react';
 
 const ProductData = () => {

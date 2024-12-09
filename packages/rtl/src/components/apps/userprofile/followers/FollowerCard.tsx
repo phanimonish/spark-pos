@@ -1,8 +1,8 @@
 import  { useContext } from "react";
 import { Icon } from "@iconify/react";
 import { Avatar, AvatarImageProps, Badge, Button, TextInput } from "flowbite-react";
-import { UserDataContext } from "@src/context/UserDataContext";
-import CardBox from "@src/components/shared/CardBox";
+import { UserDataContext } from "src/context/UserDataContext";
+import CardBox from "src/components/shared/CardBox";
 import React from "react";
 
 

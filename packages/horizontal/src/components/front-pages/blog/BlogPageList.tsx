@@ -2,7 +2,7 @@
 import { useContext } from "react";
 import { orderBy } from "lodash";
 import BlogPageCard from "./BlogPageCard";
-import { BlogContext } from "@src/context/BlogContext";
+import { BlogContext } from "src/context/BlogContext";
 
 
 const BlogPageList = () => {

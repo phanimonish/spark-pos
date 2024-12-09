@@ -3,7 +3,7 @@
 import { defineAbility } from "@casl/ability";
 import { Can } from "@casl/react";
 import { Button, ListGroup, ListItem } from "flowbite-react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import React from "react";
 
 interface actionType {

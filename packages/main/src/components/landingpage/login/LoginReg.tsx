@@ -1,5 +1,5 @@
 
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import Banner from "/src/assets/images/landingpage/background/c2a.png";
 import { Button } from "flowbite-react";
 const LoginReg = () => {

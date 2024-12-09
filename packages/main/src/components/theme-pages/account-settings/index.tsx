@@ -6,7 +6,7 @@ import {
   IconLock,
   IconUserCircle,
 } from "@tabler/icons-react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import AccountTab from "./AccountTab";
 import BillsTabs from "./BillsTab";
 import NotificationTab from "./NotificationTab";

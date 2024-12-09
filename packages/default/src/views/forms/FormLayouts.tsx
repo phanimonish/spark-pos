@@ -1,13 +1,13 @@
 
-import BasicHeaderForm from "@src/components/form-components/Form-Layouts/BasicHeaderForm";
-import DefaultForm from "@src/components/form-components/Form-Layouts/DefaultForm";
-import DisableForm from "@src/components/form-components/Form-Layouts/DisableForm";
-import FormWithLeftIcon from "@src/components/form-components/Form-Layouts/FormWithLeftIcon";
-import FormWithRightIcon from "@src/components/form-components/Form-Layouts/FormWithRightIcon";
-import InputVariants from "@src/components/form-components/Form-Layouts/InputVariants";
-import OrdinaryForm from "@src/components/form-components/Form-Layouts/OrdinaryForm";
-import ReadOnlyForm from "@src/components/form-components/Form-Layouts/ReadOnlyForm";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import BasicHeaderForm from "src/components/form-components/Form-Layouts/BasicHeaderForm";
+import DefaultForm from "src/components/form-components/Form-Layouts/DefaultForm";
+import DisableForm from "src/components/form-components/Form-Layouts/DisableForm";
+import FormWithLeftIcon from "src/components/form-components/Form-Layouts/FormWithLeftIcon";
+import FormWithRightIcon from "src/components/form-components/Form-Layouts/FormWithRightIcon";
+import InputVariants from "src/components/form-components/Form-Layouts/InputVariants";
+import OrdinaryForm from "src/components/form-components/Form-Layouts/OrdinaryForm";
+import ReadOnlyForm from "src/components/form-components/Form-Layouts/ReadOnlyForm";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
   {

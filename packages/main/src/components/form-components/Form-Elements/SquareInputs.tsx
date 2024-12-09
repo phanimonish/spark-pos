@@ -1,7 +1,7 @@
 
 import SquareInputsCodes from "./Codes/SquareInputs";
 import { Label, TextInput, Checkbox, Button } from "flowbite-react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 
 const SquareInputs = () => {
   return (

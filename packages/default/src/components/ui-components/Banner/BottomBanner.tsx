@@ -1,6 +1,6 @@
 import { Banner } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { MdPercent } from "react-icons/md";
 import { HiX, HiArrowRight } from "react-icons/hi";
 import CodeModal from "../CodeModal";

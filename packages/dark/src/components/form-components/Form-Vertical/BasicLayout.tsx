@@ -1,4 +1,4 @@
-import TitleCard from '@src/components/shared/TitleBorderCard'
+import TitleCard from 'src/components/shared/TitleBorderCard'
 import { Label, TextInput, Textarea, Button } from 'flowbite-react'
 
 

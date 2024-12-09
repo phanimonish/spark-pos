@@ -1,5 +1,5 @@
 
-import { sign, verify } from '@src/guards/jwt/Jwt';
+import { sign, verify } from 'src/guards/jwt/Jwt';
 import mock from '../mock';
 
 const fakeRequest = (time: Date | any) => {

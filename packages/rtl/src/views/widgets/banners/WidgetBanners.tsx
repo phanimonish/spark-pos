@@ -1,10 +1,10 @@
-import DownloaadBanner from "@src/components/widgets/banners/DownloadBanner";
-import EmptyBanner from "@src/components/widgets/banners/EmptyBanner";
-import ErroreBanner from "@src/components/widgets/banners/ErroreBanner";
-import MutualBanner from "@src/components/widgets/banners/MutualFriendBanner";
-import NotificationBanner from "@src/components/widgets/banners/NotificationBanner";
-import WelcomeBanner from "@src/components/widgets/banners/WelcomeBanner";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import DownloaadBanner from "src/components/widgets/banners/DownloadBanner";
+import EmptyBanner from "src/components/widgets/banners/EmptyBanner";
+import ErroreBanner from "src/components/widgets/banners/ErroreBanner";
+import MutualBanner from "src/components/widgets/banners/MutualFriendBanner";
+import NotificationBanner from "src/components/widgets/banners/NotificationBanner";
+import WelcomeBanner from "src/components/widgets/banners/WelcomeBanner";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

@@ -12,8 +12,8 @@ import {
 
 import { Icon } from "@iconify/react";
 
-import { Link } from "react-router-dom";
-import { InvoiceContext } from "@src/context/InvoiceContext";
+import { Link } from "react-router";
+import { InvoiceContext } from "src/context/InvoiceContext";
 
 function InvoiceList() {
   const { invoices, deleteInvoice } = useContext(InvoiceContext);

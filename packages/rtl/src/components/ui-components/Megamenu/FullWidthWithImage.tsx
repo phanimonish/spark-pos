@@ -1,7 +1,7 @@
 
 
-import CardBox from "@src/components/shared/CardBox";
-import FullLogo from "@src/layouts/full/shared/logo/FullLogo";
+import CardBox from "src/components/shared/CardBox";
+import FullLogo from "src/layouts/full/shared/logo/FullLogo";
 import { MegaMenu, Navbar } from "flowbite-react";
 import { HiChevronDown, HiArrowRight } from "react-icons/hi";
 const FullWidthWithImage = () => {

@@ -1,12 +1,12 @@
-import CustomControl from "@src/components/ui-components/Curousel/CustomControl";
-import DefaultCusrosel from "@src/components/ui-components/Curousel/DefaultCusrosel";
-import Indicators from "@src/components/ui-components/Curousel/Indicators";
-import PauseHover from "@src/components/ui-components/Curousel/PauseHover";
-import SlideEventChange from "@src/components/ui-components/Curousel/SlideEventChange";
-import SliderContent from "@src/components/ui-components/Curousel/SliderContent";
-import SlidingInterval from "@src/components/ui-components/Curousel/SlidingInterval";
-import StaticCurosel from "@src/components/ui-components/Curousel/StaticCurosel";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import CustomControl from "src/components/ui-components/Curousel/CustomControl";
+import DefaultCusrosel from "src/components/ui-components/Curousel/DefaultCusrosel";
+import Indicators from "src/components/ui-components/Curousel/Indicators";
+import PauseHover from "src/components/ui-components/Curousel/PauseHover";
+import SlideEventChange from "src/components/ui-components/Curousel/SlideEventChange";
+import SliderContent from "src/components/ui-components/Curousel/SliderContent";
+import SlidingInterval from "src/components/ui-components/Curousel/SlidingInterval";
+import StaticCurosel from "src/components/ui-components/Curousel/StaticCurosel";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

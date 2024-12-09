@@ -1,5 +1,5 @@
 import { Progress } from 'flowbite-react'
-import CardBox from '@src/components/shared/CardBox'
+import CardBox from 'src/components/shared/CardBox'
 import ProgressSizeCode from './Code/ProgressSizeCode'
 
 const ProgressSize = () => {

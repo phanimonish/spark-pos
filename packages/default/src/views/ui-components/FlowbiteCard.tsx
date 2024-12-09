@@ -1,15 +1,15 @@
-import ActionCard from "@src/components/ui-components/Card/ActionCard";
-import CardWithImage from "@src/components/ui-components/Card/CardWithImage";
-import CardWithList from "@src/components/ui-components/Card/CardWithList";
-import CTACardButton from "@src/components/ui-components/Card/CTACardButton";
-import CustomImageREnder from "@src/components/ui-components/Card/CustomImageREnder";
-import DefaultCard from "@src/components/ui-components/Card/DefaultCard";
-import EcommerceCard from "@src/components/ui-components/Card/EcommerceCard";
-import FormCard from "@src/components/ui-components/Card/FormCard";
-import HorizontalCard from "@src/components/ui-components/Card/HorizontalCard";
-import PricingCard from "@src/components/ui-components/Card/PricingCard";
-import UserProfileCard from "@src/components/ui-components/Card/UserProfileCard";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import ActionCard from "src/components/ui-components/Card/ActionCard";
+import CardWithImage from "src/components/ui-components/Card/CardWithImage";
+import CardWithList from "src/components/ui-components/Card/CardWithList";
+import CTACardButton from "src/components/ui-components/Card/CTACardButton";
+import CustomImageREnder from "src/components/ui-components/Card/CustomImageREnder";
+import DefaultCard from "src/components/ui-components/Card/DefaultCard";
+import EcommerceCard from "src/components/ui-components/Card/EcommerceCard";
+import FormCard from "src/components/ui-components/Card/FormCard";
+import HorizontalCard from "src/components/ui-components/Card/HorizontalCard";
+import PricingCard from "src/components/ui-components/Card/PricingCard";
+import UserProfileCard from "src/components/ui-components/Card/UserProfileCard";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

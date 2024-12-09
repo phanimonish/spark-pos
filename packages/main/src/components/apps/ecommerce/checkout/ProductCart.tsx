@@ -2,8 +2,8 @@ import { Table } from "flowbite-react";
 import  { useContext } from "react";
 import { Icon } from "@iconify/react";
 import OrderSummary from "./OrderSummary";
-import { ProductContext } from "@src/context/Ecommercecontext";
-import { ProductType } from "@src/types/apps/eCommerce";
+import { ProductContext } from "src/context/Ecommercecontext";
+import { ProductType } from "src/types/apps/eCommerce";
 
 
 

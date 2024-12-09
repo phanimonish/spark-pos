@@ -1,10 +1,10 @@
-import DefaultPagination from "@src/components/ui-components/Pagination/DefaultPagination";
-import PaginationControl from "@src/components/ui-components/Pagination/PaginationControl";
-import PaginationWithIcon from "@src/components/ui-components/Pagination/PaginationWithIcon";
-import PrevNextPagiantion from "@src/components/ui-components/Pagination/PrevNextPagiantion";
-import PrevNextPagiantionIcon from "@src/components/ui-components/Pagination/PrevNextPagiantionIcon";
-import TableDataPaginationIcon from "@src/components/ui-components/Pagination/TableDataPaginationIcon";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import DefaultPagination from "src/components/ui-components/Pagination/DefaultPagination";
+import PaginationControl from "src/components/ui-components/Pagination/PaginationControl";
+import PaginationWithIcon from "src/components/ui-components/Pagination/PaginationWithIcon";
+import PrevNextPagiantion from "src/components/ui-components/Pagination/PrevNextPagiantion";
+import PrevNextPagiantionIcon from "src/components/ui-components/Pagination/PrevNextPagiantionIcon";
+import TableDataPaginationIcon from "src/components/ui-components/Pagination/TableDataPaginationIcon";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
   {

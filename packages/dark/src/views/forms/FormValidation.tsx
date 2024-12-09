@@ -1,10 +1,10 @@
-import CheckBoxValidation from "@src/components/form-components/Form-Validation/CheckBoxValidation";
-import InputValidationOne from "@src/components/form-components/Form-Validation/InputValidationOne";
-import InputValidationTwo from "@src/components/form-components/Form-Validation/InputValidationTwo";
-import OnLeaveValidation from "@src/components/form-components/Form-Validation/OnLeaveValidation";
-import RadioValidation from "@src/components/form-components/Form-Validation/RadioValidation";
-import SelectValidation from "@src/components/form-components/Form-Validation/SelectValidation";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import CheckBoxValidation from "src/components/form-components/Form-Validation/CheckBoxValidation";
+import InputValidationOne from "src/components/form-components/Form-Validation/InputValidationOne";
+import InputValidationTwo from "src/components/form-components/Form-Validation/InputValidationTwo";
+import OnLeaveValidation from "src/components/form-components/Form-Validation/OnLeaveValidation";
+import RadioValidation from "src/components/form-components/Form-Validation/RadioValidation";
+import SelectValidation from "src/components/form-components/Form-Validation/SelectValidation";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

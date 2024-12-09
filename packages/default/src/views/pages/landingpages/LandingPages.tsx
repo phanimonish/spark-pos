@@ -1,4 +1,4 @@
-import Landingpage from "@src/components/landingpage";
+import Landingpage from "src/components/landingpage";
 
 
 const Landingpages = () => {

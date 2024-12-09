@@ -1,8 +1,8 @@
-import DropDownHeader from "@src/components/ui-components/Dropdown/DropdownHeader";
-import DropdownPalcements from "@src/components/ui-components/Dropdown/DropdownPlacements";
-import DropDownSize from "@src/components/ui-components/Dropdown/DropDownSize";
-import DropdownWithIcon from "@src/components/ui-components/Dropdown/DropdownWithIcon";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import DropDownHeader from "src/components/ui-components/Dropdown/DropdownHeader";
+import DropdownPalcements from "src/components/ui-components/Dropdown/DropdownPlacements";
+import DropDownSize from "src/components/ui-components/Dropdown/DropDownSize";
+import DropdownWithIcon from "src/components/ui-components/Dropdown/DropdownWithIcon";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 

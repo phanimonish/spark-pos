@@ -1,4 +1,4 @@
-import CodeModal from "@src/components/ui-components/CodeModal";
+import CodeModal from "src/components/ui-components/CodeModal";
 
 
 const TransitionDialogCode = () => {
@@ -8,7 +8,7 @@ const TransitionDialogCode = () => {
     
     import { Dialog, DialogPanel, DialogTitle } from "@headlessui/react";
     import  { useState } from "react";
-    import CardBox from "@src/components/shared/CardBox";
+    import CardBox from "src/components/shared/CardBox";
     
     <div className="flex items-center justify-between mb-2">
         <h4 className="text-lg font-semibold">Transitions Dialog</h4>

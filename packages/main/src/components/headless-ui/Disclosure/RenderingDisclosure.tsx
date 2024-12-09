@@ -1,7 +1,7 @@
 
 
 import { forwardRef } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import {
   Disclosure,
   DisclosureButton,

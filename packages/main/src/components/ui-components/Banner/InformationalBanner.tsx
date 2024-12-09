@@ -1,6 +1,6 @@
 import { Banner } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { FaBookOpen } from "react-icons/fa";
 import { HiX, HiArrowRight } from "react-icons/hi";
 const InformationalBanner = () => {

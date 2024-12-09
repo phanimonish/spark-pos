@@ -2,9 +2,9 @@
 import { useState, useContext, useEffect } from 'react';
 import { Avatar, Button, Dropdown, Label, TextInput } from 'flowbite-react';
 import { isValid, format } from 'date-fns';
-import { useNavigate } from 'react-router-dom';
-import { TicketType } from '@src/types/apps/ticket';
-import { TicketContext } from '@src/context/TicketContext';
+import { useNavigate } from "react-router";
+import { TicketType } from 'src/types/apps/ticket';
+import { TicketContext } from 'src/context/TicketContext';
 import user10 from '/src/assets/images/profile/user-10.jpg';
 import user2 from '/src/assets/images/profile/user-2.jpg';
 import user3 from '/src/assets/images/profile/user-3.jpg';

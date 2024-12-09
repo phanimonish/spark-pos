@@ -2,7 +2,7 @@
 
 import { Toast } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 
 const TostWithButton = () => {
   return (

@@ -1,12 +1,12 @@
-import BasicTabs from "@src/components/headless-ui/Tabs/BasicTabs"
-import ControllTabSelect from "@src/components/headless-ui/Tabs/ControllTabSelect"
-import DisableTab from "@src/components/headless-ui/Tabs/DisableTab"
-import ListingForChangeTab from "@src/components/headless-ui/Tabs/ListingForChangeTab"
-import MannuallActiveTab from "@src/components/headless-ui/Tabs/MannuallActiveTab"
-import RenderAsElementTab from "@src/components/headless-ui/Tabs/RenderAsElementTab"
-import SpecifiedTab from "@src/components/headless-ui/Tabs/SpecifiedTab"
-import VerticalTabs from "@src/components/headless-ui/Tabs/VerticalTabs"
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp"
+import BasicTabs from "src/components/headless-ui/Tabs/BasicTabs"
+import ControllTabSelect from "src/components/headless-ui/Tabs/ControllTabSelect"
+import DisableTab from "src/components/headless-ui/Tabs/DisableTab"
+import ListingForChangeTab from "src/components/headless-ui/Tabs/ListingForChangeTab"
+import MannuallActiveTab from "src/components/headless-ui/Tabs/MannuallActiveTab"
+import RenderAsElementTab from "src/components/headless-ui/Tabs/RenderAsElementTab"
+import SpecifiedTab from "src/components/headless-ui/Tabs/SpecifiedTab"
+import VerticalTabs from "src/components/headless-ui/Tabs/VerticalTabs"
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp"
 
 const BCrumb = [
     {

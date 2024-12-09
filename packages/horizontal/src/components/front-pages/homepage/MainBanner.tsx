@@ -11,7 +11,7 @@ import tech5 from "/src/assets/images/front-pages/technology/tailwind.svg";
 import tech6 from "/src/assets/images/front-pages/technology/headless-ui.svg";
 import mainbanner from "/src/assets/images/front-pages/background/main-banner.png";
 import { Button, Tooltip } from "flowbite-react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 
 const MainBanner = () => {

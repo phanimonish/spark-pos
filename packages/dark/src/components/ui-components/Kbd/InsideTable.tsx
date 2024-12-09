@@ -1,7 +1,7 @@
 
 import { Table, Kbd } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import InsideTableCode from "./Code/InsideTableCode";
 import {
   MdKeyboardArrowDown,

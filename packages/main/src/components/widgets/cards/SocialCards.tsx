@@ -9,7 +9,7 @@ import {
   IconBrandTwitter,
 } from "@tabler/icons-react";
 import CardBox from "../../shared/CardBox";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 const profileCards = [
   {

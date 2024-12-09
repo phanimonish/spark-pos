@@ -1,5 +1,5 @@
 
-import CardBox from '@src/components/shared/CardBox';
+import CardBox from 'src/components/shared/CardBox';
 import Chart from 'react-apexcharts';
 import {  IconArrowUpLeft } from "@tabler/icons-react";
 

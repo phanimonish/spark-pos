@@ -3,8 +3,8 @@ import { TbArrowBackUp, TbThumbUp } from "react-icons/tb";
 import uniqueId from "lodash/uniqueId";
 
 import { Avatar, Button, TextInput, Tooltip } from "flowbite-react";
-import { CommentDataType, PostType, ProfileType, Reply } from "@src/types/apps/userProfile";
-import { UserDataContext } from "@src/context/UserDataContext";
+import { CommentDataType, PostType, ProfileType, Reply } from "src/types/apps/userProfile";
+import { UserDataContext } from "src/context/UserDataContext";
 
 
 

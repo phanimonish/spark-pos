@@ -1,14 +1,14 @@
-import BottomDrawer from "@src/components/ui-components/Drawer/BottomDrawer";
-import ContactDrawer from "@src/components/ui-components/Drawer/ContactDrawer";
-import CustomBackDrop from "@src/components/ui-components/Drawer/CustomBackDrop";
-import DefaultDrawer from "@src/components/ui-components/Drawer/DefaultDrawer";
-import DrawerNavigation from "@src/components/ui-components/Drawer/DrawerNavigation";
-import FormDrawer from "@src/components/ui-components/Drawer/FormDrawer";
-import LeftDrawer from "@src/components/ui-components/Drawer/LeftDrawer";
-import RightDrawer from "@src/components/ui-components/Drawer/RightDrawer";
-import SwipableDrawer from "@src/components/ui-components/Drawer/SwipableDrawer";
-import TopDrawer from "@src/components/ui-components/Drawer/TopDrawer";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import BottomDrawer from "src/components/ui-components/Drawer/BottomDrawer";
+import ContactDrawer from "src/components/ui-components/Drawer/ContactDrawer";
+import CustomBackDrop from "src/components/ui-components/Drawer/CustomBackDrop";
+import DefaultDrawer from "src/components/ui-components/Drawer/DefaultDrawer";
+import DrawerNavigation from "src/components/ui-components/Drawer/DrawerNavigation";
+import FormDrawer from "src/components/ui-components/Drawer/FormDrawer";
+import LeftDrawer from "src/components/ui-components/Drawer/LeftDrawer";
+import RightDrawer from "src/components/ui-components/Drawer/RightDrawer";
+import SwipableDrawer from "src/components/ui-components/Drawer/SwipableDrawer";
+import TopDrawer from "src/components/ui-components/Drawer/TopDrawer";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

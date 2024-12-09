@@ -1,7 +1,7 @@
 import  { useContext } from "react";
 import PostBox from "./PostBox";
 import PostIem from "./PostItem";
-import { UserDataContext } from "@src/context/UserDataContext";
+import { UserDataContext } from "src/context/UserDataContext";
 
 
 const Post = () => {

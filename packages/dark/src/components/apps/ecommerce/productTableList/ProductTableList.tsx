@@ -19,9 +19,9 @@ import { format } from "date-fns";
 import DatePicker from "react-datepicker";
 import "react-datepicker/dist/react-datepicker.css";
 import SimpleBar from "simplebar-react";
-import { ProductContext } from "@src/context/Ecommercecontext";
-import { ProductType } from "@src/types/apps/eCommerce";
-import CardBox from "@src/components/shared/CardBox";
+import { ProductContext } from "src/context/Ecommercecontext";
+import { ProductType } from "src/types/apps/eCommerce";
+import CardBox from "src/components/shared/CardBox";
 import React from 'react';
 
 

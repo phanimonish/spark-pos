@@ -1,9 +1,9 @@
-import BasicDialog from "@src/components/headless-ui/Dialog/BasicDialog";
-import DialogWithBackdrop from "@src/components/headless-ui/Dialog/DialogWithBackdrop";
-import FramerAnimationDialog from "@src/components/headless-ui/Dialog/FramerAnimationDialog";
-import ScrollableDialog from "@src/components/headless-ui/Dialog/ScrollableDialog";
-import TranstionDialog from "@src/components/headless-ui/Dialog/TranstionDialog";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import BasicDialog from "src/components/headless-ui/Dialog/BasicDialog";
+import DialogWithBackdrop from "src/components/headless-ui/Dialog/DialogWithBackdrop";
+import FramerAnimationDialog from "src/components/headless-ui/Dialog/FramerAnimationDialog";
+import ScrollableDialog from "src/components/headless-ui/Dialog/ScrollableDialog";
+import TranstionDialog from "src/components/headless-ui/Dialog/TranstionDialog";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
     {

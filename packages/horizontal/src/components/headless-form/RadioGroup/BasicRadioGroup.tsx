@@ -2,7 +2,7 @@
 import { useState } from 'react'
 import { Icon } from "@iconify/react";
 import BasicRadioGroupCode from './Codes/BasicRadioGroupCode';
-import CardBox from '@src/components/shared/CardBox';
+import CardBox from 'src/components/shared/CardBox';
 import { Radio, RadioGroup } from '@headlessui/react';
 
 const plans = [

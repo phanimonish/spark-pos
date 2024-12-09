@@ -1,6 +1,6 @@
 
 
-import TitleCard from "@src/components/shared/TitleBorderCard";
+import TitleCard from "src/components/shared/TitleBorderCard";
 import { Accordion, Label, TextInput, Textarea, Radio, Button } from "flowbite-react";
 
 const CollapsibalForm = () => {

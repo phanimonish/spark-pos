@@ -1,9 +1,9 @@
 
 import FullWidthMegamenuCode from './Code/FullWidthMegamenuCode'
 import { MegaMenu, Navbar } from 'flowbite-react'
-import CardBox from '@src/components/shared/CardBox'
+import CardBox from 'src/components/shared/CardBox'
 import { HiChevronDown } from "react-icons/hi";
-import FullLogo from '@src/layouts/full/shared/logo/FullLogo';
+import FullLogo from 'src/layouts/full/shared/logo/FullLogo';
 const FullWidthMegamenu = () => {
   return (
     <div>

@@ -9,7 +9,7 @@ import user6 from "/src/assets/images/profile/user-7.jpg";
 import user7 from "/src/assets/images/profile/user-8.jpg";
 import user8 from "/src/assets/images/profile/user-9.jpg";
 import user9 from "/src/assets/images/profile/user-10.jpg";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 
 
 

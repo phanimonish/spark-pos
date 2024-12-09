@@ -1,7 +1,7 @@
-import CTANav from "@src/components/ui-components/Navbar/CTANav";
-import DefaultNav from "@src/components/ui-components/Navbar/DefaultNav";
-import NavWithDropdown from "@src/components/ui-components/Navbar/NavWithDropdown";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import CTANav from "src/components/ui-components/Navbar/CTANav";
+import DefaultNav from "src/components/ui-components/Navbar/DefaultNav";
+import NavWithDropdown from "src/components/ui-components/Navbar/NavWithDropdown";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

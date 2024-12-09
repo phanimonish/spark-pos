@@ -1,6 +1,6 @@
 
 import { Checkbox, Field, Label } from "@headlessui/react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { useState } from "react";
 
 

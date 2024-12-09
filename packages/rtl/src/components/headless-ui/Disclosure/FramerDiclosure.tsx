@@ -8,7 +8,7 @@ import {
 import { AnimatePresence, motion } from "framer-motion";
 import { Icon } from "@iconify/react";
 import FramerMotionCode from "./Code/FramerMotionCode";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 const FramerDiclosure = () => {
   return (
     <div>

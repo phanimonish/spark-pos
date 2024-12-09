@@ -16,7 +16,7 @@ import {
   IconPlayerPause,
   IconTruckDelivery,
 } from "@tabler/icons-react";
-import OutlineCard from "@src/components/shared/OutlineCard";
+import OutlineCard from "src/components/shared/OutlineCard";
 
 const NotificationTab = () => {
   const [switch1, setSwitch1] = useState(false);

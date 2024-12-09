@@ -2,7 +2,7 @@
 import "react-datepicker/dist/react-datepicker.css";
 
 import { Modal, Button, TextInput, Select } from "flowbite-react";
-import { TaskProperties } from "@src/api/kanban/KanbanData";
+import { TaskProperties } from "src/api/kanban/KanbanData";
 
 
 function AddNewList({

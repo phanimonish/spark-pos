@@ -1,7 +1,7 @@
 
 
-import FollowersApp from "@src/components/apps/userprofile/followers";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import FollowersApp from "src/components/apps/userprofile/followers";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

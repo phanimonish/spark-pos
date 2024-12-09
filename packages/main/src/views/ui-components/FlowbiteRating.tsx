@@ -1,9 +1,9 @@
-import AdvanceRatting from "@src/components/ui-components/Ratting/AdvanceRatting";
-import DefaultRatting from "@src/components/ui-components/Ratting/DefaultRatting";
-import RattingCount from "@src/components/ui-components/Ratting/RattingCount";
-import StarRatting from "@src/components/ui-components/Ratting/StarRatting";
-import WithTextRattings from "@src/components/ui-components/Ratting/WithTextRattings";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import AdvanceRatting from "src/components/ui-components/Ratting/AdvanceRatting";
+import DefaultRatting from "src/components/ui-components/Ratting/DefaultRatting";
+import RattingCount from "src/components/ui-components/Ratting/RattingCount";
+import StarRatting from "src/components/ui-components/Ratting/StarRatting";
+import WithTextRattings from "src/components/ui-components/Ratting/WithTextRattings";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

@@ -9,7 +9,7 @@ import {
 } from "flowbite-react";
 import { useState } from "react";
 import { IconCheck, IconX } from "@tabler/icons-react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import React from "react";
 
 import silver from "/src/assets/images/backgrounds/silver.png";

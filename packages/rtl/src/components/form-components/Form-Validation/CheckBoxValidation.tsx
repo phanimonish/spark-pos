@@ -1,5 +1,5 @@
 
-import TitleCard from "@src/components/shared/TitleBorderCard";
+import TitleCard from "src/components/shared/TitleBorderCard";
 import { Checkbox, Button } from "flowbite-react";
 import  { useState } from "react";
 

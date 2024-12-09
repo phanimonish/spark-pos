@@ -1,5 +1,5 @@
-import ApexDoughnutChart from "@src/components/charts/ApexDoughnutChart";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import ApexDoughnutChart from "src/components/charts/ApexDoughnutChart";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 

@@ -1,7 +1,7 @@
 
 import { Label, TextInput, Popover, Checkbox, Button } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 
 const PasswordPopover = () => {
   return (

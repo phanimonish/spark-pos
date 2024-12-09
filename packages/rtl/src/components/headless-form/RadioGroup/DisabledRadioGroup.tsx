@@ -3,7 +3,7 @@
 
 import { Field, Label, Radio, RadioGroup } from "@headlessui/react";
 import { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import MainRadioGroupCode from "./Codes/MainRadioGroupCode";
 
 const plans = [

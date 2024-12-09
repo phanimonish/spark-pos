@@ -1,9 +1,9 @@
 import { Alert, Button, Checkbox, Label, TextInput } from "flowbite-react";
-import { Link } from "react-router-dom";
-import { Form, useFormik, FormikProvider } from 'formik';
+import { Link } from "react-router";
+import {  useFormik, FormikProvider } from 'formik';
 import * as Yup from 'yup';
-import useMounted from "@src/guards/authGuard/UseMounted";
-import useAuth from "@src/guards/authGuard/UseAuth";
+import useMounted from "src/guards/authGuard/UseMounted";
+import useAuth from "src/guards/authGuard/UseAuth";
 import { Icon } from "@iconify/react/dist/iconify.js";
 
 
@@ -45,7 +45,7 @@ const AuthLogin = () => {
       }
     },
   });
-  const { errors, touched, handleSubmit, isSubmitting, getFieldProps } = formik;
+  const { errors, touched, handleSubmit, getFieldProps } = formik;
 
   return (
     <>
@@ -76,7 +76,7 @@ const AuthLogin = () => {
             id="password"
             type="password"
             sizing="md"
-            {...getFieldProps('email')}
+            {...getFieldProps('password')}
             className={`form-control ${touched.password && errors.password?'error-bordered':null}`}
           />
         </div>

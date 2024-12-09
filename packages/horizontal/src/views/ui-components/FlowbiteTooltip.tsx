@@ -1,9 +1,9 @@
-import AnimatioTooltip from "@src/components/ui-components/Tooltip/AnimatioTooltip";
-import DisableTooltip from "@src/components/ui-components/Tooltip/DisableTooltip";
-import TooltipPlacement from "@src/components/ui-components/Tooltip/TooltipPlacement";
-import TooltipStyle from "@src/components/ui-components/Tooltip/TooltipStyle";
-import TooltipTrigger from "@src/components/ui-components/Tooltip/TooltipTrigger";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import AnimatioTooltip from "src/components/ui-components/Tooltip/AnimatioTooltip";
+import DisableTooltip from "src/components/ui-components/Tooltip/DisableTooltip";
+import TooltipPlacement from "src/components/ui-components/Tooltip/TooltipPlacement";
+import TooltipStyle from "src/components/ui-components/Tooltip/TooltipStyle";
+import TooltipTrigger from "src/components/ui-components/Tooltip/TooltipTrigger";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

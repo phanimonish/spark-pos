@@ -1,9 +1,9 @@
-import DefaultTabs from "@src/components/ui-components/Tabs/DefaultTabs";
-import FullWidthTabs from "@src/components/ui-components/Tabs/FullWidthTabs";
-import StateTabs from "@src/components/ui-components/Tabs/StateTabs";
-import TabsWithPill from "@src/components/ui-components/Tabs/TabsWithPill";
-import UnderlineTabs from "@src/components/ui-components/Tabs/UnderlineTabs";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import DefaultTabs from "src/components/ui-components/Tabs/DefaultTabs";
+import FullWidthTabs from "src/components/ui-components/Tabs/FullWidthTabs";
+import StateTabs from "src/components/ui-components/Tabs/StateTabs";
+import TabsWithPill from "src/components/ui-components/Tabs/TabsWithPill";
+import UnderlineTabs from "src/components/ui-components/Tabs/UnderlineTabs";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
   {

@@ -5,9 +5,9 @@ import  { useState, useContext, SetStateAction, Dispatch } from "react";
 import { Icon } from "@iconify/react";
 import ProductSearch from "./ProductSearch";
 import NoProduct from "/src/assets/images/backgrounds/empty-shopping-cart.svg";
-import { Link } from "react-router-dom";
-import { ProductContext } from "@src/context/Ecommercecontext";
-import CardBox from "@src/components/shared/CardBox";
+import { Link } from "react-router";
+import { ProductContext } from "src/context/Ecommercecontext";
+import CardBox from "src/components/shared/CardBox";
 
 type ShopProps = {
   openShopFilter: Dispatch<SetStateAction<boolean>>;

@@ -2,7 +2,7 @@
 import { Tooltip } from "flowbite-react";
 import logo from "/src/assets/images/front-pages/background/white-icon-logo.svg";
 import FullLogo from "/src/assets/images/front-pages/background/white-logo.svg";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import facebook from "/src/assets/images/front-pages/background/facebook.svg"
 import twitter from "/src/assets/images/front-pages/background/twitter.svg"
 import instagram from "/src/assets/images/front-pages/background/instagram.svg"

@@ -1,6 +1,6 @@
 import { Card, Label, TextInput, Checkbox, Button } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import CardWithFormCode from "./Code/CardWithFormCode";
 
 const FormCard = () => {

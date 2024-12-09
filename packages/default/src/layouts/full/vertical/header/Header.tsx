@@ -12,7 +12,7 @@ import MobileHeaderItems from "./MobileHeaderItems";
 import { Drawer } from "flowbite-react";
 import MobileSidebar from "../sidebar/MobileSidebar";
 import HorizontalMenu from "../../horizontal/header/HorizontalMenu";
-import { CustomizerContext } from "@src/context/CustomizerContext";
+import { CustomizerContext } from "src/context/CustomizerContext";
 
 interface HeaderPropsType {
   layoutType: string;

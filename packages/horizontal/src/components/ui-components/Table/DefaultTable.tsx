@@ -1,7 +1,7 @@
 
 import { Table } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import DefaultTblCode from "./Code/DefaultTblCode";
 
 const DefaultTable = () => {

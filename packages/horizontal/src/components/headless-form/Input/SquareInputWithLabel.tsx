@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Field, Input, Label } from "@headlessui/react";
 import SquareInputsCodes from "../../form-components/Form-Elements/Codes/SquareInputs";
 const SquareInputWithLabel = () => {

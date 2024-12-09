@@ -1,6 +1,6 @@
 
 import  { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Button, Modal } from "flowbite-react";
 import PopupModalCode from "./Code/PopupModalCode";
 import { HiOutlineExclamationCircle } from "react-icons/hi";

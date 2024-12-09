@@ -1,5 +1,5 @@
 
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import payment from "/src/assets/images/backgrounds/payment.svg";
 import { Button } from "flowbite-react";
 const Thankyou = () => {

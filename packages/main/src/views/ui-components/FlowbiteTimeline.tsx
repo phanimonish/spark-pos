@@ -1,7 +1,7 @@
-import DefaultTimeline from "@src/components/ui-components/Timeline/DefaultTimeline";
-import HorizontalTimeline from "@src/components/ui-components/Timeline/HorizontalTimeline";
-import VerticalTimeline from "@src/components/ui-components/Timeline/VerticalTimeline";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import DefaultTimeline from "src/components/ui-components/Timeline/DefaultTimeline";
+import HorizontalTimeline from "src/components/ui-components/Timeline/HorizontalTimeline";
+import VerticalTimeline from "src/components/ui-components/Timeline/VerticalTimeline";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

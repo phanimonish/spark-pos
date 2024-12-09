@@ -1,5 +1,5 @@
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
-import DenseTable from "@src/components/react-tables/dense/page";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import DenseTable from "src/components/react-tables/dense/page";
 
 
 const BCrumb = [

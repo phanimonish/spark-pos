@@ -1,6 +1,6 @@
 
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Checkbox, Field, Label } from "@headlessui/react";
 import UsingUncontrolledCode from "./Codes/UsingUncontrolledCode";
 const UsingUncontrolled = () => {

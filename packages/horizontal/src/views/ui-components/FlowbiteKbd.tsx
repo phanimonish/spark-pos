@@ -1,11 +1,11 @@
-import ArrowKeys from "@src/components/ui-components/Kbd/ArrowKeys";
-import DefaultKbd from "@src/components/ui-components/Kbd/DefaultKbd";
-import FunctionKeys from "@src/components/ui-components/Kbd/FunctionKeys";
-import InsideTable from "@src/components/ui-components/Kbd/InsideTable";
-import InsideText from "@src/components/ui-components/Kbd/InsideText";
-import LetterKeys from "@src/components/ui-components/Kbd/LetterKeys";
-import NumbersKeys from "@src/components/ui-components/Kbd/NumbersKeys";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import ArrowKeys from "src/components/ui-components/Kbd/ArrowKeys";
+import DefaultKbd from "src/components/ui-components/Kbd/DefaultKbd";
+import FunctionKeys from "src/components/ui-components/Kbd/FunctionKeys";
+import InsideTable from "src/components/ui-components/Kbd/InsideTable";
+import InsideText from "src/components/ui-components/Kbd/InsideText";
+import LetterKeys from "src/components/ui-components/Kbd/LetterKeys";
+import NumbersKeys from "src/components/ui-components/Kbd/NumbersKeys";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

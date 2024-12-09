@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Accordion } from "flowbite-react";
 import FlushAccordiancode from "./Code/FlushAccordiancode";
 

@@ -1,7 +1,7 @@
 
 import { Pagination } from "flowbite-react";
 import  { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import PrevNextbuttonCode from "./Code/PrevNextbuttonCode";
 
 const PrevNextPagiantion = () => {

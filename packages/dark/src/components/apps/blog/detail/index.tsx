@@ -16,10 +16,10 @@ import {
   Tooltip,
 } from "flowbite-react";
 import BlogComment from "./BlogCommnets";
-import { useLocation } from "react-router-dom";
-import { BlogContext, BlogContextProps } from "@src/context/BlogContext";
-import CardBox from "@src/components/shared/CardBox";
-import { BlogType } from "@src/types/apps/blog";
+import { useLocation } from "react-router";
+import { BlogContext, BlogContextProps } from "src/context/BlogContext";
+import CardBox from "src/components/shared/CardBox";
+import { BlogType } from "src/types/apps/blog";
 import React from "react";
 
 const BlogDetailData = () => {

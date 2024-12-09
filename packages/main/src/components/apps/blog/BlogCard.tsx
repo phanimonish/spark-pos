@@ -4,8 +4,8 @@ import { GoDot } from "react-icons/go";
 import { Icon } from "@iconify/react";
 import CardBox from "../../shared/CardBox";
 import { Avatar, Badge, Tooltip } from "flowbite-react";
-import { Link } from "react-router-dom";
-import { BlogPostType } from "@src/types/apps/blog";
+import { Link } from "react-router";
+import { BlogPostType } from "src/types/apps/blog";
 
 
 interface Btype {

@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Breadcrumb } from "flowbite-react";
 import BDefaultCode from "./Code/BDefaultCode";
 import { HiHome } from "react-icons/hi";

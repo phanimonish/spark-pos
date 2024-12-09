@@ -5,8 +5,8 @@ import TaskData from "./TaskData";
 import EditCategoryModal from "./TaskModal/EditCategoryModal";
 import AddNewTaskModal from "./TaskModal/AddNewTaskModal";
 import { Dropdown, Tooltip } from "flowbite-react";
-import axios from "@src/utils/axios";
-import { KanbanDataContext } from "@src/context/kanbancontext";
+import axios from "src/utils/axios";
+import { KanbanDataContext } from "src/context/kanbancontext";
 
 
 function CategoryTaskList({ id }: { id: string }) {

@@ -1,7 +1,7 @@
 
 import { Alert, Button } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import AllOptionscode from "./Code/AllOptionscode";
 import { HiInformationCircle, HiEye } from "react-icons/hi";
 const AllOptions = () => {

@@ -1,8 +1,8 @@
-import DefaultFooter from "@src/components/ui-components/Footer/DefaultFooter";
-import FooterWithLogo from "@src/components/ui-components/Footer/FooterWithLogo";
-import SitemapLinkFooter from "@src/components/ui-components/Footer/SitemapLinkFooter";
-import SocialFooter from "@src/components/ui-components/Footer/SocialFooter";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import DefaultFooter from "src/components/ui-components/Footer/DefaultFooter";
+import FooterWithLogo from "src/components/ui-components/Footer/FooterWithLogo";
+import SitemapLinkFooter from "src/components/ui-components/Footer/SitemapLinkFooter";
+import SocialFooter from "src/components/ui-components/Footer/SocialFooter";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

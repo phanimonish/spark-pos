@@ -1,7 +1,7 @@
 
 import { ToggleSwitch } from "flowbite-react";
 import  { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 
 const ToggelSwitches = () => {
     const [switch1, setSwitch1] = useState(false);

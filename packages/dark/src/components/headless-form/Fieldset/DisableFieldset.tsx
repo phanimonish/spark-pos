@@ -9,7 +9,7 @@ import {
   Select,
   Textarea,
 } from "@headlessui/react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import DisabledFieldsetCode from "./Codes/DisableFieldsetCode";
 
 

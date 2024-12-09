@@ -1,7 +1,7 @@
 
 import { Dialog, DialogPanel, DialogTitle } from "@headlessui/react";
 import  { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import TransitionDialogCode from "./Code/TransitionDialogCode";
 
 const TranstionDialog = () => {

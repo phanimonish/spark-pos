@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import { Checkbox, Field, Label } from "@headlessui/react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import DisableCheckCode from "./Codes/DisableCheckCode";
 
 const DisableCheckBox = () => {

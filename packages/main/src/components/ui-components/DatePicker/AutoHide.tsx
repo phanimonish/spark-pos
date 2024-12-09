@@ -1,7 +1,7 @@
 
 import { IconCalendarMonth } from '@tabler/icons-react'
 import { Datepicker } from 'flowbite-react'
-import CardBox from '@src/components/shared/CardBox'
+import CardBox from 'src/components/shared/CardBox'
 import CodeModal from '../CodeModal'
 
 const AutoHide = () => {

@@ -2,7 +2,7 @@
 import { IconLayoutDashboard, IconBrandTrello, IconInbox, IconWorldUpload, IconFileText, IconInfoSquareRounded, IconUserPlus } from "@tabler/icons-react";
 import { Sidebar } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import CodeModal from "../CodeModal";
 
 const ContentSeparator = () => {

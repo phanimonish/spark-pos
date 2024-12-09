@@ -1,5 +1,5 @@
-import EmaiilApp from "@src/components/apps/email";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import EmaiilApp from "src/components/apps/email";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 

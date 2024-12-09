@@ -1,5 +1,5 @@
 import { Transition, TransitionChild } from '@headlessui/react'
-import { DashboardContext } from '@src/context/DashboardContext/DashboardContext'
+import { DashboardContext } from 'src/context/DashboardContext/DashboardContext'
 import { useContext } from 'react'
 
 

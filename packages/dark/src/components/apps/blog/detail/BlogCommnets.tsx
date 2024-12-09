@@ -2,7 +2,7 @@
 import  { useState } from "react";
 import { Icon } from "@iconify/react";
 import { Avatar, Button, TextInput, Tooltip } from "flowbite-react";
-import { BlogType } from "@src/types/apps/blog";
+import { BlogType } from "src/types/apps/blog";
 
 
 const BlogComment = ({ comment }: BlogType | any) => {

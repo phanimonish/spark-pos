@@ -1,4 +1,4 @@
-import CodeModal from '@src/components/ui-components/CodeModal'
+import CodeModal from 'src/components/ui-components/CodeModal'
 
 
 const ClosingDisclosureCode = () => {
@@ -14,7 +14,7 @@ const ClosingDisclosureCode = () => {
     CloseButton,
     } from "@headlessui/react";
     
-    import CardBox from "@src/components/shared/CardBox";
+    import CardBox from "src/components/shared/CardBox";
     import MyCustomLink from "./MyLink";
     import { Icon } from "@iconify/react";
 

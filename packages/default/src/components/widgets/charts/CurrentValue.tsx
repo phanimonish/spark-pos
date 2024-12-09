@@ -4,8 +4,8 @@ import { Button } from "flowbite-react";
 import IncomeChart from "./IncomeChart";
 import ExpnaceChart from "./ExpnaceChart";
 import CurrentYear from "./CurrentYear";
-import CardBox from "@src/components/shared/CardBox";
-import OutlineCard from "@src/components/shared/OutlineCard";
+import CardBox from "src/components/shared/CardBox";
+import OutlineCard from "src/components/shared/OutlineCard";
 
 const CurrentValue = () => {
   return (

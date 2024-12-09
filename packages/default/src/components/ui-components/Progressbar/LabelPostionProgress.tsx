@@ -1,6 +1,6 @@
 import { Progress } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import LabelPositionCode from "./Code/LabelPositionCode";
 
 const LabelPostionProgress = () => {

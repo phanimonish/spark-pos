@@ -1,6 +1,6 @@
 
-import CardBox from "@src/components/shared/CardBox";
-import CodeModal from "@src/components/ui-components/CodeModal";
+import CardBox from "src/components/shared/CardBox";
+import CodeModal from "src/components/ui-components/CodeModal";
 import { Field, Label, Select } from "@headlessui/react";
 
 const WithLabelSelect = () => {

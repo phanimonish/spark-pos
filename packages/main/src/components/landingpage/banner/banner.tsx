@@ -3,7 +3,7 @@ import Banner1 from "/src/assets/images/landingpage/background/bannerimg1.png";
 import Banner2 from "/src/assets/images/landingpage/background/bannerimg2.png";
 import { Button } from "flowbite-react";
 import { IconRocket } from "@tabler/icons-react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 const banner = () => {
   return (
     <>

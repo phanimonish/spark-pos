@@ -3,8 +3,8 @@ import { Drawer } from "flowbite-react";
 import { useState } from "react";
 import ProductFilter from "./ProductFilter";
 import ProductList from "./ProductList";
-import { ProductProvider } from "@src/context/Ecommercecontext";
-import CardBox from "@src/components/shared/CardBox";
+import { ProductProvider } from "src/context/Ecommercecontext";
+import CardBox from "src/components/shared/CardBox";
 
 const EcommerceShop = () => {
   const [isOpenShop, setIsOpenShop] = useState(false);

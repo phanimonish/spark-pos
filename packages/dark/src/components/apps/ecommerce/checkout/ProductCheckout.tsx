@@ -6,8 +6,8 @@ import ProductCart from "./ProductCart";
 import BillsAddress from "./BillsAddress";
 import Thankyou from "./Thankyou";
 import { sum } from 'lodash';
-import { ProductContext } from "@src/context/Ecommercecontext";
-import { ProductType } from "@src/types/apps/eCommerce";
+import { ProductContext } from "src/context/Ecommercecontext";
+import { ProductType } from "src/types/apps/eCommerce";
 import React from 'react';
 
 

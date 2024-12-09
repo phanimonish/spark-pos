@@ -1,6 +1,6 @@
 import { Label, TextInput, Checkbox, Button } from "flowbite-react";
 
-import TitleCard from "@src/components/shared/TitleBorderCard";
+import TitleCard from "src/components/shared/TitleBorderCard";
 
 const OrdinaryForm = () => {
   return (

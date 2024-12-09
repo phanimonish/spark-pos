@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Button } from "@headlessui/react";
 import RoundedOutlinedBtnCode from "./Codes/RoundedOutlinedBtnCode";
 

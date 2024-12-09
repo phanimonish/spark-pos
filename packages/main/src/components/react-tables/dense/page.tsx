@@ -8,7 +8,7 @@ import {
 } from "@tanstack/react-table";
 import React from "react";
 import { Badge, Button } from "flowbite-react";
-import TitleIconCard from "@src/components/shared/TitleIconCard";
+import TitleIconCard from "src/components/shared/TitleIconCard";
 export interface TableTypeDense {
   avatar?: any;
   name?: string;

@@ -1,8 +1,8 @@
-import DefaultTable from "@src/components/ui-components/Table/DefaultTable";
-import StrippedTable from "@src/components/ui-components/Table/StrippedTable";
-import TableHover from "@src/components/ui-components/Table/TableHover";
-import TableWithCheckbox from "@src/components/ui-components/Table/TableWithCheckbox";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import DefaultTable from "src/components/ui-components/Table/DefaultTable";
+import StrippedTable from "src/components/ui-components/Table/StrippedTable";
+import TableHover from "src/components/ui-components/Table/TableHover";
+import TableWithCheckbox from "src/components/ui-components/Table/TableWithCheckbox";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 ;
 

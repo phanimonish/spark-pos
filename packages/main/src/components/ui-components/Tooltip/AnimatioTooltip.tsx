@@ -1,6 +1,6 @@
 import { Tooltip, Button } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import AnimationTooltipCode from "./Code/AnimationTooltipCode";
 
 const AnimatioTooltip = () => {

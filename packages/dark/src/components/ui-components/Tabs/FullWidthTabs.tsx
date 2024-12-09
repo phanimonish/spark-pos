@@ -2,7 +2,7 @@
 import FullWidthTabsCode from "./Code/FullWidthTabsCode";
 import { Tabs } from "flowbite-react";
 import { Icon } from "@iconify/react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 const FullWidthTabs = () => {
   return (
     <div>

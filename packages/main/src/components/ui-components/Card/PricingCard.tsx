@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Card } from "flowbite-react";
 import PricingCardCode from "./Code/PricingCardCode";
 

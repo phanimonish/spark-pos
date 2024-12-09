@@ -1,6 +1,6 @@
 
 import  { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Button, Modal, Select } from "flowbite-react";
 
 const SizingModal = () => {

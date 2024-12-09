@@ -1,5 +1,5 @@
 import { Alert } from "flowbite-react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import LightDefaultAlertCode from "./Code/LightDefaultAlertCode";
 
 const LightAlert = () => {

@@ -1,10 +1,10 @@
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
 // @ts-ignore
 import  { lazy } from 'react';
-import { Navigate } from 'react-router-dom';
+import { Navigate, createBrowserRouter } from "react-router";
 import Loadable from '../layouts/full/shared/loadable/Loadable';
-import AuthGuard from '@src/guards/authGuard/AuthGuard';
-import GuestGuard from '@src/guards/authGuard/GuestGaurd';
+import AuthGuard from 'src/guards/authGuard/AuthGuard';
+import GuestGuard from 'src/guards/authGuard/GuestGaurd';
 
 
 /* ***Layouts**** */
@@ -71,4 +71,6 @@ const Router = [
   ,
 ];
 
-export default Router;
+const router = createBrowserRouter(Router)
+
+export default router;

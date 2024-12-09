@@ -1,8 +1,8 @@
 
-import { TicketProvider } from "@src/context/TicketContext";
+import { TicketProvider } from "src/context/TicketContext";
 import TicketFilter from "./TicketFilter";
 import TicketListing from "./TicketListing";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 
 
 

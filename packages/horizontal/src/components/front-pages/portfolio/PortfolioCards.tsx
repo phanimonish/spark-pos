@@ -3,8 +3,8 @@ import { TbDotsVertical } from "react-icons/tb";
 import { format } from "date-fns";
 import { Badge, Dropdown, TextInput } from "flowbite-react";
 import { Icon } from "@iconify/react";
-import { UserDataContext } from "@src/context/UserDataContext";
-import CardBox from "@src/components/shared/CardBox";
+import { UserDataContext } from "src/context/UserDataContext";
+import CardBox from "src/components/shared/CardBox";
 import React from "react";
 
 

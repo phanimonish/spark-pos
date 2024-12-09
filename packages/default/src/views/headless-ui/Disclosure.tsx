@@ -1,9 +1,9 @@
-import BasicDisclosure from "@src/components/headless-ui/Disclosure/BasicDisclosure";
-import DisclosureManually from "@src/components/headless-ui/Disclosure/DisclosureManually";
-import FramerDiclosure from "@src/components/headless-ui/Disclosure/FramerDiclosure";
-import RenderingDisclosure from "@src/components/headless-ui/Disclosure/RenderingDisclosure";
-import TransitionDisclosure from "@src/components/headless-ui/Disclosure/TransitionDisclosure";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import BasicDisclosure from "src/components/headless-ui/Disclosure/BasicDisclosure";
+import DisclosureManually from "src/components/headless-ui/Disclosure/DisclosureManually";
+import FramerDiclosure from "src/components/headless-ui/Disclosure/FramerDiclosure";
+import RenderingDisclosure from "src/components/headless-ui/Disclosure/RenderingDisclosure";
+import TransitionDisclosure from "src/components/headless-ui/Disclosure/TransitionDisclosure";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
     {

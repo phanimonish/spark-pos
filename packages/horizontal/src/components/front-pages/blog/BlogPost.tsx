@@ -1,5 +1,5 @@
 
-import { BlogProvider } from "@src/context/BlogContext";
+import { BlogProvider } from "src/context/BlogContext";
 import BlogPageList from "./BlogPageList";
 
 const BlogPost = () => {

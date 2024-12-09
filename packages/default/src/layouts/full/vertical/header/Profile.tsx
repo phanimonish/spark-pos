@@ -2,7 +2,7 @@ import { Icon } from "@iconify/react";
 import { Badge, Dropdown } from "flowbite-react";
 import * as profileData from "./Data";
 import SimpleBar from "simplebar-react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import user from "/src/assets/images/profile/user-1.jpg"
 const Profile = () => {
   return (

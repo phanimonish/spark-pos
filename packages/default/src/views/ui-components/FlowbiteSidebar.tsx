@@ -1,10 +1,10 @@
-import ContentSeparator from "@src/components/ui-components/Sidebar/ContentSeparator";
-import CustomDropdownIcon from "@src/components/ui-components/Sidebar/CustomDropdownIcon";
-import DefaultSidebar from "@src/components/ui-components/Sidebar/DefaultSidebar";
-import MultilevelDropdown from "@src/components/ui-components/Sidebar/MultilevelDropdown";
-import SidebarWithButton from "@src/components/ui-components/Sidebar/SidebarWithButton";
-import SidebarWithLogo from "@src/components/ui-components/Sidebar/SidebarWithLogo";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import ContentSeparator from "src/components/ui-components/Sidebar/ContentSeparator";
+import CustomDropdownIcon from "src/components/ui-components/Sidebar/CustomDropdownIcon";
+import DefaultSidebar from "src/components/ui-components/Sidebar/DefaultSidebar";
+import MultilevelDropdown from "src/components/ui-components/Sidebar/MultilevelDropdown";
+import SidebarWithButton from "src/components/ui-components/Sidebar/SidebarWithButton";
+import SidebarWithLogo from "src/components/ui-components/Sidebar/SidebarWithLogo";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

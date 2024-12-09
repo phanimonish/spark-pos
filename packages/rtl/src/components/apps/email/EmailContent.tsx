@@ -11,7 +11,7 @@ import {
 import  { useState, useContext } from "react";
 import SimpleBar from "simplebar-react";
 import { Icon } from "@iconify/react";
-import { EmailContext } from "@src/context/EmailContext";
+import { EmailContext } from "src/context/EmailContext";
 import React from 'react';
 import emailSv from "/src/assets/images/backgrounds/emailSv.png"
 

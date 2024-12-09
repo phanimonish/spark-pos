@@ -1,8 +1,8 @@
 
-import TaskManager from "@src/components/apps/kanban/TaskManager";
-import CardBox from "@src/components/shared/CardBox";
-import { KanbanDataContextProvider } from "@src/context/kanbancontext";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import TaskManager from "src/components/apps/kanban/TaskManager";
+import CardBox from "src/components/shared/CardBox";
+import { KanbanDataContextProvider } from "src/context/kanbancontext";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

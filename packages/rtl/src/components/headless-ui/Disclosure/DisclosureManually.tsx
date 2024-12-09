@@ -5,7 +5,7 @@ import {
   DisclosurePanel,
   CloseButton,
 } from "@headlessui/react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import MyCustomLink from "./MyLink";
 import { Icon } from "@iconify/react";
 import ClosingDisclosureCode from "./Code/ClosingDisclosureCode";

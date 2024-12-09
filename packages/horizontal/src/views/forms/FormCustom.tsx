@@ -1,5 +1,5 @@
-import FormsCustom from "@src/components/form-components/FormsCustom";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import FormsCustom from "src/components/form-components/FormsCustom";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

@@ -1,9 +1,9 @@
-import CardBox from "@src/components/shared/CardBox"
+import CardBox from "src/components/shared/CardBox"
 import AuthForgotPassword from "../authforms/AuthForgotPassword"
 import BoxedAuthSlider from "../authforms/BoxedAuthSlider"
-import { Link } from "react-router-dom"
+import { Link } from "react-router"
 import { Button } from "flowbite-react"
-import FullLogo from "@src/layouts/full/shared/logo/FullLogo"
+import FullLogo from "src/layouts/full/shared/logo/FullLogo"
 
 
 const ForgotPassword = () => {

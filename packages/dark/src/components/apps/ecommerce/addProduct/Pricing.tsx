@@ -2,7 +2,7 @@
 import  { useState } from "react";
 
 import { Label, Radio, RangeSlider, Select, TextInput } from "flowbite-react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import React from 'react';
 
 const Pricing = () => {

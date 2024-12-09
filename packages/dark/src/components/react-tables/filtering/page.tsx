@@ -4,7 +4,7 @@ import { useReactTable, createColumnHelper, flexRender, getCoreRowModel } from '
 import { Badge, Dropdown } from "flowbite-react";
 import { IconDots } from "@tabler/icons-react";
 import { Icon } from "@iconify/react";
-import TitleIconCard from '@src/components/shared/TitleIconCard';
+import TitleIconCard from 'src/components/shared/TitleIconCard';
 import s1 from '/src/assets/images/blog/blog-img1.jpg';
 import s2 from '/src/assets/images/blog/blog-img2.jpg';
 import s3 from '/src/assets/images/blog/blog-img3.jpg';

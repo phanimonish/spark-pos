@@ -1,7 +1,7 @@
 
 import { Switch } from "@headlessui/react";
 import { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import WithTransitionCode from "./Codes/WithTransitionCode";
 
 

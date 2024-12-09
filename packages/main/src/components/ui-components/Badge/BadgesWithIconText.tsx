@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import BadgeWithIconCode from "./Code/BadgeWithIconCode";
 import { Badge } from "flowbite-react";
 import { HiCheck, HiClock } from "react-icons/hi";

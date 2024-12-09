@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Blockquote } from "flowbite-react";
 
 const SolidBgTypo = () => {

@@ -1,6 +1,6 @@
-import BasicAccordion from "@src/components/ui-components/Accordian/BasicAccordion";
-import FlushAccordian from "@src/components/ui-components/Accordian/FlushAccordion";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import BasicAccordion from "src/components/ui-components/Accordian/BasicAccordion";
+import FlushAccordian from "src/components/ui-components/Accordian/FlushAccordion";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
   {

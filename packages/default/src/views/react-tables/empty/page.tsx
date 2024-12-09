@@ -1,5 +1,5 @@
-import EmptyTable from "@src/components/react-tables/empty/page";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import EmptyTable from "src/components/react-tables/empty/page";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
     {

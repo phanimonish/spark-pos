@@ -12,7 +12,7 @@ import {
 import { HiSearch } from "react-icons/hi";
 import { Button, Drawer, Sidebar, TextInput } from "flowbite-react";
 import  { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import DisableBackDropCode from "./Code/DisableBackDropCode";
 
 

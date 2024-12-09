@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Menu, MenuButton, MenuItems, MenuItem } from "@headlessui/react";
 import { Icon } from "@iconify/react";
 import DropdwonWidthCode from "./Codes/DropdwonWidthCode";

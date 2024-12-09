@@ -1,9 +1,9 @@
-import AlignSpinner from "@src/components/ui-components/Spinner/AlignSpinner";
-import ColorSpinner from "@src/components/ui-components/Spinner/ColorSpinner";
-import DefaultSpinner from "@src/components/ui-components/Spinner/DefaultSpinner";
-import LoadButton from "@src/components/ui-components/Spinner/LoadButton";
-import SizingSpinner from "@src/components/ui-components/Spinner/SizingSpinner";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import AlignSpinner from "src/components/ui-components/Spinner/AlignSpinner";
+import ColorSpinner from "src/components/ui-components/Spinner/ColorSpinner";
+import DefaultSpinner from "src/components/ui-components/Spinner/DefaultSpinner";
+import LoadButton from "src/components/ui-components/Spinner/LoadButton";
+import SizingSpinner from "src/components/ui-components/Spinner/SizingSpinner";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

@@ -6,7 +6,7 @@ import { Badge, Button, Drawer, HR } from "flowbite-react";
 import SimpleBar from "simplebar-react";
 import ChatInsideSidebar from "./ChatInsideSidebar";
 import { formatDistanceToNowStrict } from "date-fns";
-import { ChatContext } from "@src/context/ChatContext";
+import { ChatContext } from "src/context/ChatContext";
 import React from 'react';
 
 type Props = {

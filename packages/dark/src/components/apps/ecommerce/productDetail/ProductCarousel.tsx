@@ -10,9 +10,9 @@ import SliderData from "./SliderData";
 
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-import { useParams } from "react-router-dom";
+import { useParams } from "react-router";
 import Slider from "react-slick";
-import { ProductContext } from "@src/context/Ecommercecontext";
+import { ProductContext } from "src/context/Ecommercecontext";
 
 const ProductCarousel = () => {
   const [nav1, setNav1] = useState(null);

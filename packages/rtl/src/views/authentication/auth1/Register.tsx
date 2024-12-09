@@ -1,5 +1,5 @@
-import Logo from "@src/layouts/full/shared/logo/Logo"
-import { Link } from "react-router-dom"
+import Logo from "src/layouts/full/shared/logo/Logo"
+import { Link } from "react-router"
 import AuthRegister from "../authforms/AuthRegister"
 import SocialButtons from "../authforms/SocialButtons"
 import LeftSidebarPart from "../LeftSidebarPart"

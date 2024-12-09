@@ -1,13 +1,13 @@
-import  { useState } from "react";
-import ReactQuill from "react-quill";
+
 import "react-quill/dist/quill.snow.css";
 import { Label, TextInput } from "flowbite-react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
+import TiptapEdit from "src/views/forms/from-tiptap/TiptapEdit";
 
 
 
 const GeneralDetail = () => {
-  const [text, setText] = useState("");
+
 
   return (
     <>
@@ -34,10 +34,7 @@ const GeneralDetail = () => {
           <div className="mb-2 block">
             <Label htmlFor="desc" value="Description" />
           </div>
-          <ReactQuill
-            value={text}
-            onChange={(value) => setText(value)}
-          />
+          <TiptapEdit/>
           <small className="text-xs text-darklink dark:text-bodytext">
             Set a description to the product for better visibility.
           </small>

@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import * as listFeatureData from "../Data";
 import { Icon } from "@iconify/react";
 

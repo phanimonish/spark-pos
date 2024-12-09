@@ -1,6 +1,6 @@
-import Columndragdrop from "@src/components/react-tables/drag-drop/Columndragdrop";
-import Rowdragdrop from "@src/components/react-tables/drag-drop/Rowdragdrop";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import Columndragdrop from "src/components/react-tables/drag-drop/Columndragdrop";
+import Rowdragdrop from "src/components/react-tables/drag-drop/Rowdragdrop";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
     {

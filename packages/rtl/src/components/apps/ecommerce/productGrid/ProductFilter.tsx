@@ -1,7 +1,7 @@
 
 import { Icon } from "@iconify/react";
-import { ProductContext } from "@src/context/Ecommercecontext";
-import { ProductFiterType } from "@src/types/apps/eCommerce";
+import { ProductContext } from "src/context/Ecommercecontext";
+import { ProductFiterType } from "src/types/apps/eCommerce";
 import { Button, HR, Label, Radio } from "flowbite-react";
 import { useContext } from "react";
 import { MdCheck } from "react-icons/md";

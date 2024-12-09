@@ -1,6 +1,6 @@
 
 import  { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Button, Checkbox, Label, Modal, TextInput } from "flowbite-react";
 import FormModalCode from "./Code/FormModalCode";
 

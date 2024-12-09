@@ -5,7 +5,7 @@ import icon2 from "/src/assets/images/svgs/icon-database.svg";
 import icon3 from "/src/assets/images/svgs/icon-phone.svg";
 import icon4 from "/src/assets/images/svgs/icon-screen-share.svg";
 import icon5 from "/src/assets/images/svgs/icon-mail.svg";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 
 
 const UpcommingActCard = () => {

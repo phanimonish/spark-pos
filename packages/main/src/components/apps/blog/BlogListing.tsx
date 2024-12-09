@@ -3,7 +3,7 @@ import  { useContext } from "react";
 import { orderBy } from "lodash";
 import BlogCard from "./BlogCard";
 import BlogFeaturedCard from "./BlogFeaturedCard";
-import { BlogContext } from "@src/context/BlogContext";
+import { BlogContext } from "src/context/BlogContext";
 
 const BlogListing = () => {
   const { posts, sortBy } = useContext(BlogContext);

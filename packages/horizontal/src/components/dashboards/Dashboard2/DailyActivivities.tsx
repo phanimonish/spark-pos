@@ -1,5 +1,5 @@
 
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import CardBox from "../../shared/CardBox";
 
 const RecentTransactionData = [

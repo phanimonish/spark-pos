@@ -1,8 +1,8 @@
 
 import  { useContext,  } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import CoordinationCode from "./Codes/CoordinationCode";
-import { DashboardContext } from "@src/context/DashboardContext/DashboardContext";
+import { DashboardContext } from "src/context/DashboardContext/DashboardContext";
 
 const CoordinationTransition = () => {
   const {setIsSidebarOpen} = useContext(DashboardContext);

@@ -3,7 +3,7 @@ import  { useState } from 'react';
 import { useReactTable, createColumnHelper, flexRender, getCoreRowModel, getSortedRowModel, SortingState } from '@tanstack/react-table';
 import { Badge, Progress } from 'flowbite-react';
 import { IconArrowBackUp, IconCheck, IconX } from '@tabler/icons-react';
-import TitleIconCard from '@src/components/shared/TitleIconCard';
+import TitleIconCard from 'src/components/shared/TitleIconCard';
 
 
 import user3 from '/src/assets/images/profile/user-3.jpg'

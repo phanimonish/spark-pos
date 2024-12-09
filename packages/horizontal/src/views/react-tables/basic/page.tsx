@@ -1,7 +1,7 @@
-import FooterTable from "@src/components/react-tables/react-basics/FooterTable";
-import StripedTable from "@src/components/react-tables/react-basics/StripedTable";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
-import ReactBasicTables from '@src/components/react-tables/react-basics/BasicTables';
+import FooterTable from "src/components/react-tables/react-basics/FooterTable";
+import StripedTable from "src/components/react-tables/react-basics/StripedTable";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import ReactBasicTables from 'src/components/react-tables/react-basics/BasicTables';
 
 const BCrumb = [
     {

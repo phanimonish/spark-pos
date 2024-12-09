@@ -2,7 +2,7 @@
 
 import { Accordion } from "flowbite-react";
 import BasicAccordiancode from "./Code/BasicAccordiancode";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 
 
 const basicAccordion = () => {

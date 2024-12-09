@@ -2,7 +2,7 @@
 import { Carousel } from "flowbite-react";
 import AuthSlide from "/src/assets/images/backgrounds/login-side.png";
 import { Button } from "flowbite-react";
-import { useLocation } from "react-router-dom";
+import { useLocation } from "react-router";
 
 
 const SliderData = [

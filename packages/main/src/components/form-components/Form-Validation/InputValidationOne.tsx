@@ -1,9 +1,9 @@
 
 import { Label, TextInput, Checkbox, Button } from "flowbite-react";
 import  { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
-import FullLogo from "@src/layouts/full/shared/logo/FullLogo";
-import { Link } from "react-router-dom";
+import CardBox from "src/components/shared/CardBox";
+import FullLogo from "src/layouts/full/shared/logo/FullLogo";
+import { Link } from "react-router";
 import React from "react";
 // First Form
 const initialFormData = {

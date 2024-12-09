@@ -4,9 +4,9 @@ import { GoDot } from "react-icons/go";
 import { format } from "date-fns";
 import { Avatar, Badge, Card } from "flowbite-react";
 import  { useEffect, useContext } from "react";
-import { Link } from "react-router-dom";
-import { BlogPostType } from "@src/types/apps/blog";
-import { BlogContext, BlogContextProps } from "@src/context/BlogContext";
+import { Link } from "react-router";
+import { BlogPostType } from "src/types/apps/blog";
+import { BlogContext, BlogContextProps } from "src/context/BlogContext";
 
 interface Btype {
   post: BlogPostType;

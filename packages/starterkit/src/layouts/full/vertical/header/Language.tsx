@@ -2,7 +2,7 @@
 import { useContext, useEffect } from "react";
 import { useTranslation } from 'react-i18next'
 import { Dropdown } from "flowbite-react";
-import { CustomizerContext } from "@src/context/CustomizerContext";
+import { CustomizerContext } from "src/context/CustomizerContext";
 import engFlag from "/src/assets/images/flag/icon-flag-en.svg"
 import cnFlag from "/src/assets/images/flag/icon-flag-cn.svg"
 import frFlag from "/src/assets/images/flag/icon-flag-fr.svg"

@@ -1,10 +1,10 @@
-import BasicLayout from "@src/components/form-components/Form-Horizontal/BasicLayout";
-import BasicWithIcon from "@src/components/form-components/Form-Horizontal/BasicWithIcon";
-import CollapsibalForm from "@src/components/form-components/Form-Horizontal/CollapsibalForm";
-import FormLableAlignment from "@src/components/form-components/Form-Horizontal/FormLableAlignment";
-import FormSeprator from "@src/components/form-components/Form-Horizontal/FormSeprator";
-import FormWithTabs from "@src/components/form-components/Form-Horizontal/FormWithTabs";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import BasicLayout from "src/components/form-components/Form-Horizontal/BasicLayout";
+import BasicWithIcon from "src/components/form-components/Form-Horizontal/BasicWithIcon";
+import CollapsibalForm from "src/components/form-components/Form-Horizontal/CollapsibalForm";
+import FormLableAlignment from "src/components/form-components/Form-Horizontal/FormLableAlignment";
+import FormSeprator from "src/components/form-components/Form-Horizontal/FormSeprator";
+import FormWithTabs from "src/components/form-components/Form-Horizontal/FormWithTabs";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
   {

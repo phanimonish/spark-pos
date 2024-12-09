@@ -1,5 +1,5 @@
-import ApexAreaChart from "@src/components/charts/ApexAreaChart";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import ApexAreaChart from "src/components/charts/ApexAreaChart";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

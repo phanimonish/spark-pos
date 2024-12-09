@@ -1,6 +1,6 @@
 
 import  { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Button, Drawer } from "flowbite-react";
 import { HiBars2, HiSquaresPlus } from "react-icons/hi2";
 import SwipeableCode from "./Code/SwipeableCode";

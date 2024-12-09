@@ -8,7 +8,7 @@ import {
 } from "@tanstack/react-table";
 import { Badge, } from "flowbite-react";
 import { Icon } from "@iconify/react";
-import TitleIconCard from "@src/components/shared/TitleIconCard";
+import TitleIconCard from "src/components/shared/TitleIconCard";
 import React from "react";
 
 import s1 from '/src/assets/images/blog/blog-img1.jpg';

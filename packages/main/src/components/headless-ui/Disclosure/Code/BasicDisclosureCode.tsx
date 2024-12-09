@@ -1,4 +1,4 @@
-import CodeModal from '@src/components/ui-components/CodeModal'
+import CodeModal from 'src/components/ui-components/CodeModal'
 
 
 const BasicDisclosureCode = () => {
@@ -8,7 +8,7 @@ const BasicDisclosureCode = () => {
         {`
     
     
-    import CardBox from "@src/components/shared/CardBox";
+    import CardBox from "src/components/shared/CardBox";
     import {
     Disclosure,
     DisclosureButton,

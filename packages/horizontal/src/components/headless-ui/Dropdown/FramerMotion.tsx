@@ -2,7 +2,7 @@
 import { Menu, MenuButton, MenuItems, MenuItem } from '@headlessui/react'
 import { Icon } from '@iconify/react/dist/iconify.js'
 import { AnimatePresence, motion } from 'framer-motion'
-import CardBox from '@src/components/shared/CardBox'
+import CardBox from 'src/components/shared/CardBox'
 const FramerMotion = () => {
   return (
     <div>

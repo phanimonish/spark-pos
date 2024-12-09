@@ -1,9 +1,9 @@
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
 // @ts-ignore
 import  { lazy } from 'react';
-import { Navigate } from 'react-router-dom';
+import { createBrowserRouter, Navigate } from 'react-router';
 import Loadable from '../layouts/full/shared/loadable/Loadable';
-import FrontendLayout from '@src/layouts/blank/FrontendLayout';
+import FrontendLayout from 'src/layouts/blank/FrontendLayout';
 
 /* ***Layouts**** */
 const FullLayout = Loadable(lazy(() => import('../layouts/full/FullLayout')));
@@ -353,4 +353,6 @@ const Router = [
   ,
 ];
 
-export default Router;
+const router = createBrowserRouter(Router);
+
+export default router;

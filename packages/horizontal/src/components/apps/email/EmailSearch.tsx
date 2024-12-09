@@ -2,7 +2,7 @@
 import { Button, TextInput } from "flowbite-react";
 import  { useContext } from "react";
 import { Icon } from "@iconify/react";
-import { EmailContext } from "@src/context/EmailContext";
+import { EmailContext } from "src/context/EmailContext";
 import React from 'react';
 
 

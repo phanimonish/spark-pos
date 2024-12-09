@@ -1,7 +1,7 @@
 
 import { Toast, Button } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { MdLoop } from "react-icons/md";
 const InteractiveToast = () => {
   return (

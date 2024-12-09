@@ -1,10 +1,10 @@
 
 
 import { Navbar } from "flowbite-react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import CodeModal from "../CodeModal";
-import FullLogo from "@src/layouts/full/shared/logo/FullLogo";
-import { Link } from "react-router-dom";
+import FullLogo from "src/layouts/full/shared/logo/FullLogo";
+import { Link } from "react-router";
 
 const DefaultNav = () => {
   return (

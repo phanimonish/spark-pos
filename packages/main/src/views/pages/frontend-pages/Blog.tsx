@@ -1,7 +1,7 @@
 
-import BlogPost from "@src/components/front-pages/blog/BlogPost";
-import PurchaseTemp from "@src/components/front-pages/homepage/PurchaseTemp";
-import FrontEndBreadcrumb from "@src/layouts/full/shared/breadcrumb/FrontBreadcrumb";
+import BlogPost from "src/components/front-pages/blog/BlogPost";
+import PurchaseTemp from "src/components/front-pages/homepage/PurchaseTemp";
+import FrontEndBreadcrumb from "src/layouts/full/shared/breadcrumb/FrontBreadcrumb";
 
 
 

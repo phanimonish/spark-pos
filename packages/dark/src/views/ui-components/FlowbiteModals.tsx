@@ -1,9 +1,9 @@
-import DefaultModal from "@src/components/ui-components/Modals/DefaultModal";
-import FormModal from "@src/components/ui-components/Modals/FormModal";
-import PlacementModal from "@src/components/ui-components/Modals/PlacementModal";
-import PopupModal from "@src/components/ui-components/Modals/PopupModal";
-import SizingModal from "@src/components/ui-components/Modals/SizingModal";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import DefaultModal from "src/components/ui-components/Modals/DefaultModal";
+import FormModal from "src/components/ui-components/Modals/FormModal";
+import PlacementModal from "src/components/ui-components/Modals/PlacementModal";
+import PopupModal from "src/components/ui-components/Modals/PopupModal";
+import SizingModal from "src/components/ui-components/Modals/SizingModal";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
   {

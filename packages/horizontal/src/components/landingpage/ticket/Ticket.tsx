@@ -1,7 +1,7 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Button } from "flowbite-react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 
 const Ticket = () => {

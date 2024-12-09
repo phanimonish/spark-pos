@@ -1,9 +1,9 @@
-import DefaultMegamenu from "@src/components/ui-components/Megamenu/DefaultMegamenu";
-import FullWidthCTA from "@src/components/ui-components/Megamenu/FullWidthCTA";
-import FullWidthMegamenu from "@src/components/ui-components/Megamenu/FullWidthMegamenu";
-import FullWidthWithImage from "@src/components/ui-components/Megamenu/FullWidthWithImage";
-import MegamenuWithIcons from "@src/components/ui-components/Megamenu/MegamenuWithIcons";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import DefaultMegamenu from "src/components/ui-components/Megamenu/DefaultMegamenu";
+import FullWidthCTA from "src/components/ui-components/Megamenu/FullWidthCTA";
+import FullWidthMegamenu from "src/components/ui-components/Megamenu/FullWidthMegamenu";
+import FullWidthWithImage from "src/components/ui-components/Megamenu/FullWidthWithImage";
+import MegamenuWithIcons from "src/components/ui-components/Megamenu/MegamenuWithIcons";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
   {

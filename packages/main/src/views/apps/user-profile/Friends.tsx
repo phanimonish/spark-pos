@@ -1,7 +1,7 @@
 
 
-import FriendsApp from "@src/components/apps/userprofile/friends";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import FriendsApp from "src/components/apps/userprofile/friends";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

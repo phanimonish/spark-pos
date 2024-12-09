@@ -6,8 +6,8 @@ import proimg3 from "/src/assets/images/products/s8.jpg";
 import proimg4 from "/src/assets/images/products/s11.jpg";
 import { Button, Rating } from "flowbite-react";
 import { IconBasket } from "@tabler/icons-react";
-import { Link } from "react-router-dom";
-import CardBox from "@src/components/shared/CardBox";
+import { Link } from "react-router";
+import CardBox from "src/components/shared/CardBox";
 /*--Products Cards--*/
 const productsCardData = [
   {

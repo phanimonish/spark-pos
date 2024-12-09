@@ -1,5 +1,5 @@
 /* eslint-disable react-hooks/rules-of-hooks */
-import axios from '@src/utils/axios';
+import axios from 'src/utils/axios';
 import { decodeToken } from 'react-jwt';
 
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment

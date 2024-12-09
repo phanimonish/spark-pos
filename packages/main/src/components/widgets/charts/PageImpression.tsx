@@ -1,5 +1,5 @@
 
-import CardBox from '@src/components/shared/CardBox';
+import CardBox from 'src/components/shared/CardBox';
 import { IconArrowDownRight } from "@tabler/icons-react";
 import Chart from 'react-apexcharts';
 const PageImpression = () => {

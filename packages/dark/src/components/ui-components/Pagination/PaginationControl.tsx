@@ -1,6 +1,6 @@
 
 import  { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import ControlTextCode from "./Code/ControlTextCode";
 import { Pagination } from "flowbite-react";
 

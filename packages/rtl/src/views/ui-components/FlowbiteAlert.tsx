@@ -1,15 +1,15 @@
-import Additional from "@src/components/ui-components/Alert/Additional";
-import AlertWithIcon from "@src/components/ui-components/Alert/AlertWithIcon";
-import AllOptions from "@src/components/ui-components/Alert/AllOptions";
-import DefaultAlert from "@src/components/ui-components/Alert/DefaultAlert";
-import DismissibleAlert from "@src/components/ui-components/Alert/DismissibleAlert";
-import LightAlert from "@src/components/ui-components/Alert/LightAlert";
-import LightAlertWithIcon from "@src/components/ui-components/Alert/LightAlertWithIcon";
-import LightBorderAccent from "@src/components/ui-components/Alert/LightBorderAccent";
-import LightDismissibleAlert from "@src/components/ui-components/Alert/LightDismissibleAlert";
-import LightRoundeAlert from "@src/components/ui-components/Alert/LightRoundeAlert";
-import RoundedAlert from "@src/components/ui-components/Alert/RoundedAlert";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import Additional from "src/components/ui-components/Alert/Additional";
+import AlertWithIcon from "src/components/ui-components/Alert/AlertWithIcon";
+import AllOptions from "src/components/ui-components/Alert/AllOptions";
+import DefaultAlert from "src/components/ui-components/Alert/DefaultAlert";
+import DismissibleAlert from "src/components/ui-components/Alert/DismissibleAlert";
+import LightAlert from "src/components/ui-components/Alert/LightAlert";
+import LightAlertWithIcon from "src/components/ui-components/Alert/LightAlertWithIcon";
+import LightBorderAccent from "src/components/ui-components/Alert/LightBorderAccent";
+import LightDismissibleAlert from "src/components/ui-components/Alert/LightDismissibleAlert";
+import LightRoundeAlert from "src/components/ui-components/Alert/LightRoundeAlert";
+import RoundedAlert from "src/components/ui-components/Alert/RoundedAlert";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
   {

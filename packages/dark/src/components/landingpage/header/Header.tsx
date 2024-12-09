@@ -6,8 +6,8 @@ import PagesMenu from "./Pagesmenu";
 import DemosMenu from "./DemosMenu";
 import MobileDrawer from "./MobileDrawer";
 import FrontPageMenu from "./FrontPageMenu";
-import FullLogo from "@src/layouts/full/shared/logo/FullLogo";
-import { Link } from "react-router-dom";
+import FullLogo from "src/layouts/full/shared/logo/FullLogo";
+import { Link } from "react-router";
 
 const Header = () => {
   const [isSticky, setIsSticky] = useState(false);

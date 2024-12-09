@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Avatar } from "flowbite-react";
 import SizeAvatarCode from "./Code/SizeAvatarCode";
 import user5 from '/src/assets/images/profile/user-5.jpg';

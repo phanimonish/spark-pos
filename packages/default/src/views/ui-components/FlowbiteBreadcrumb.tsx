@@ -1,7 +1,7 @@
 
-import BackgroundBread from "@src/components/ui-components/Breadcrumb/BackgroundBread";
-import Default from "@src/components/ui-components/Breadcrumb/Default";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import BackgroundBread from "src/components/ui-components/Breadcrumb/BackgroundBread";
+import Default from "src/components/ui-components/Breadcrumb/Default";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
   {

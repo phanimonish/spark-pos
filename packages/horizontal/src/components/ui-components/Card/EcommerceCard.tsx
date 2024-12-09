@@ -1,6 +1,6 @@
 import { Card } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import ecomCard from "/src/assets/images/products/s1.jpg";
 
 const EcommerceCard = () => {

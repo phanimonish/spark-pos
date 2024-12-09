@@ -9,7 +9,7 @@ import {
 import { Badge } from "flowbite-react";
 import { IconCheck,  IconSquareX } from "@tabler/icons-react";
 import { Icon } from "@iconify/react";
-import TitleIconCard from "@src/components/shared/TitleIconCard";
+import TitleIconCard from "src/components/shared/TitleIconCard";
 import React from "react";
 
 export interface EditableTableType {

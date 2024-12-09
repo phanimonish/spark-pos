@@ -2,7 +2,7 @@
 import { FileInput, Label } from "flowbite-react";
 
 import { Icon } from "@iconify/react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 
 const Thumbnail = () => {
   return (

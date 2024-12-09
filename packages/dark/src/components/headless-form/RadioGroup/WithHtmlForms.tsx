@@ -6,7 +6,7 @@ import {
   RadioGroup,
 } from "@headlessui/react";
 import { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import WithHtmlRadioFormCode from "./Codes/WithHtmlRadioFormCode";
 const plans = [
   "Developing",

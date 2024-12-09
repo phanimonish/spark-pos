@@ -1,7 +1,7 @@
 
 import { Toast } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { FaTelegramPlane } from "react-icons/fa";
 
 const FeedbackToast = () => {

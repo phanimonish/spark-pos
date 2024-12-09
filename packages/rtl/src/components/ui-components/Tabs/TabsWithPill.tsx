@@ -1,6 +1,6 @@
 
 
-import CardBox from '@src/components/shared/CardBox'
+import CardBox from 'src/components/shared/CardBox'
 import { Tabs } from 'flowbite-react'
 import TabsPillcode from './Code/TabsPillcode';
 

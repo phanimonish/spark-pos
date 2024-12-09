@@ -1,7 +1,7 @@
-import { Packages } from "@src/components/front-pages/homepage/Packages";
-import { PaymentOptions } from "@src/components/front-pages/homepage/Payments";
-import PurchaseTemp from "@src/components/front-pages/homepage/PurchaseTemp";
-import FrontEndBreadcrumb from "@src/layouts/full/shared/breadcrumb/FrontBreadcrumb";
+import { Packages } from "src/components/front-pages/homepage/Packages";
+import { PaymentOptions } from "src/components/front-pages/homepage/Payments";
+import PurchaseTemp from "src/components/front-pages/homepage/PurchaseTemp";
+import FrontEndBreadcrumb from "src/layouts/full/shared/breadcrumb/FrontBreadcrumb";
 
 
 const PricingPage = () => {

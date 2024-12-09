@@ -1,9 +1,9 @@
 
 import  { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Label, TextInput, Checkbox, Button } from "flowbite-react";
-import { Link } from "react-router-dom";
-import FullLogo from "@src/layouts/full/shared/logo/FullLogo";
+import { Link } from "react-router";
+import FullLogo from "src/layouts/full/shared/logo/FullLogo";
 import React from "react";
 // Second Form
 const modernizFormData = {

@@ -1,6 +1,6 @@
 
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import user1 from "/src/assets/images/profile/user-2.jpg";
 import user2 from "/src/assets/images/profile/user-3.jpg";
 import user3 from "/src/assets/images/profile/user-4.jpg";

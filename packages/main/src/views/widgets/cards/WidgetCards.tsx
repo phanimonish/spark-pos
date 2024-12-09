@@ -1,15 +1,15 @@
-import BlogCards from "@src/components/widgets/cards/BlogCards";
-import GiftCards from "@src/components/widgets/cards/GiftCards";
-import MusicCards from "@src/components/widgets/cards/MusicCards";
-import PaymentGateway from "@src/components/widgets/cards/PaymentGatways";
-import ProductsCards from "@src/components/widgets/cards/ProductsCards";
-import ProfileCards from "@src/components/widgets/cards/ProfileCards";
-import RecentTransactionCard from "@src/components/widgets/cards/RecentTransactionCard";
-import SettingsCard from "@src/components/widgets/cards/SettingsCard";
-import SocialCards from "@src/components/widgets/cards/SocialCards";
-import UpcommingActCard from "@src/components/widgets/cards/UpcommingActivitiesCard";
-import UserCards from "@src/components/widgets/cards/UserCards";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import BlogCards from "src/components/widgets/cards/BlogCards";
+import GiftCards from "src/components/widgets/cards/GiftCards";
+import MusicCards from "src/components/widgets/cards/MusicCards";
+import PaymentGateway from "src/components/widgets/cards/PaymentGatways";
+import ProductsCards from "src/components/widgets/cards/ProductsCards";
+import ProfileCards from "src/components/widgets/cards/ProfileCards";
+import RecentTransactionCard from "src/components/widgets/cards/RecentTransactionCard";
+import SettingsCard from "src/components/widgets/cards/SettingsCard";
+import SocialCards from "src/components/widgets/cards/SocialCards";
+import UpcommingActCard from "src/components/widgets/cards/UpcommingActivitiesCard";
+import UserCards from "src/components/widgets/cards/UserCards";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
   {

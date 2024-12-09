@@ -1,10 +1,10 @@
-import TitleCard from "@src/components/shared/TitleBorderCard";
-import BasicTable2 from "@src/components/tables/basic/Tabel2";
-import BasicTable1 from "@src/components/tables/basic/Table1";
-import BasicTable3 from "@src/components/tables/basic/Table3";
-import BasicTable4 from "@src/components/tables/basic/Table4";
-import BasicTable5 from "@src/components/tables/basic/Table5";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import TitleCard from "src/components/shared/TitleBorderCard";
+import BasicTable2 from "src/components/tables/basic/Tabel2";
+import BasicTable1 from "src/components/tables/basic/Table1";
+import BasicTable3 from "src/components/tables/basic/Table3";
+import BasicTable4 from "src/components/tables/basic/Table4";
+import BasicTable5 from "src/components/tables/basic/Table5";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

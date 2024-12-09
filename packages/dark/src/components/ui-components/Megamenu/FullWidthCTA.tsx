@@ -2,9 +2,9 @@
 
 import { MegaMenu, Navbar } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { HiChevronDown,HiArrowRight } from "react-icons/hi";
-import FullLogo from "@src/layouts/full/shared/logo/FullLogo";
+import FullLogo from "src/layouts/full/shared/logo/FullLogo";
 const FullWidthCTA = () => {
   return (
     <div>

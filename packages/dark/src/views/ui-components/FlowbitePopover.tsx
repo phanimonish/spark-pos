@@ -1,12 +1,12 @@
-import CompanyProfile from "@src/components/ui-components/Popover/CompanyProfile";
-import ControlledPopover from "@src/components/ui-components/Popover/ControlledPopover";
-import DefaultPopover from "@src/components/ui-components/Popover/DefaultPopover";
-import DisableArrow from "@src/components/ui-components/Popover/DisableArrow";
-import ImagePopover from "@src/components/ui-components/Popover/ImagePopover";
-import PasswordPopover from "@src/components/ui-components/Popover/PasswordPopover";
-import PlacementPopover from "@src/components/ui-components/Popover/PlacementPopover";
-import TriggerType from "@src/components/ui-components/Popover/TriggerType";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import CompanyProfile from "src/components/ui-components/Popover/CompanyProfile";
+import ControlledPopover from "src/components/ui-components/Popover/ControlledPopover";
+import DefaultPopover from "src/components/ui-components/Popover/DefaultPopover";
+import DisableArrow from "src/components/ui-components/Popover/DisableArrow";
+import ImagePopover from "src/components/ui-components/Popover/ImagePopover";
+import PasswordPopover from "src/components/ui-components/Popover/PasswordPopover";
+import PlacementPopover from "src/components/ui-components/Popover/PlacementPopover";
+import TriggerType from "src/components/ui-components/Popover/TriggerType";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
   {

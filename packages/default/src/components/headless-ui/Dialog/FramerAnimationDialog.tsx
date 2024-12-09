@@ -7,7 +7,7 @@ import {
 } from "@headlessui/react";
 import { AnimatePresence, motion } from "framer-motion";
 import { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import FramerMotionDialogCode from "./Code/FramerMotionDialogCode";
 
 const FramerAnimationDialog = () => {

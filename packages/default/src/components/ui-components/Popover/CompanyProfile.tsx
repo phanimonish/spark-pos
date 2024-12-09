@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Popover, Button } from "flowbite-react";
 import CodeModal from "../CodeModal";
 import user3 from "/src/assets/images/profile/user-3.jpg"

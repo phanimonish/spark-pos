@@ -5,7 +5,7 @@ import { Icon } from "@iconify/react";
 import * as SearchData from "./Data";
 import SimpleBar from "simplebar-react";
 import "simplebar-react/dist/simplebar.min.css";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 const Search = () => {
   const [openModal, setOpenModal] = useState(false);

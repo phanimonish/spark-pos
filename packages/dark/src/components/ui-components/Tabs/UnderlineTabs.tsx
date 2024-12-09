@@ -2,7 +2,7 @@
 import UnderlineTabsCode from "./Code/UnderlineTabsCode";
 import { Tabs } from "flowbite-react";
 import { Icon } from "@iconify/react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 const UnderlineTabs = () => {
   return (
     <div>

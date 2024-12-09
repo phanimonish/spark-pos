@@ -1,7 +1,7 @@
 
 import { Switch, Field } from "@headlessui/react";
 import { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import DisableSwitchesCode from "./Codes/DisableSwitchesCode";
 
 const DisabledSwitches = () => {

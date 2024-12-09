@@ -3,7 +3,7 @@ import SimpleBar from "simplebar-react";
 import { Badge, Checkbox } from "flowbite-react";
 import { Icon } from "@iconify/react";
 import { formatDistanceToNowStrict } from 'date-fns';
-import { EmailContext } from "@src/context/EmailContext";
+import { EmailContext } from "src/context/EmailContext";
 
 
 type MailListProps = {

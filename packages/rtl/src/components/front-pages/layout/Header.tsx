@@ -4,8 +4,8 @@ import "flowbite";
 import { Button } from "flowbite-react";
 import Navigation from "./Navigation";
 import MobileMenu from "./MobileMenu";
-import FullLogo from "@src/layouts/full/shared/logo/FullLogo";
-import { Link } from "react-router-dom";
+import FullLogo from "src/layouts/full/shared/logo/FullLogo";
+import { Link } from "react-router";
 
 const FrontHeader = () => {
   const [isSticky, setIsSticky] = useState(false);

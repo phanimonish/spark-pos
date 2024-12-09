@@ -1,4 +1,4 @@
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Label, TextInput, Checkbox, Button } from "flowbite-react";
 
 

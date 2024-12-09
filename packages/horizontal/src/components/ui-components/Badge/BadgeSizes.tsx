@@ -1,7 +1,7 @@
 
 import SizesCode from "./Code/SizesCode";
 import { Badge } from "flowbite-react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 
 const BadgeSizes = () => {
   return (

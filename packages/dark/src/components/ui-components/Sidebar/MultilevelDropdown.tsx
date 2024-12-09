@@ -10,7 +10,7 @@ import {
 } from "@tabler/icons-react";
 import { Sidebar } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import CodeModal from "../CodeModal";
 
 const MultilevelDropdown = () => {

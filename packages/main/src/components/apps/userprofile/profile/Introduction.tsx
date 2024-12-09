@@ -1,6 +1,6 @@
 
 import { Icon } from "@iconify/react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 
 
 

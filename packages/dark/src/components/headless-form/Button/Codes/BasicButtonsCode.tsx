@@ -1,5 +1,5 @@
 
-import CodeModal from '@src/components/ui-components/CodeModal'
+import CodeModal from 'src/components/ui-components/CodeModal'
 
 
 const BasicButtonsCode = () => {

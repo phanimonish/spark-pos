@@ -1,10 +1,10 @@
-import DefaultToast from "@src/components/ui-components/Toast/DefaultToast";
-import DismissalToast from "@src/components/ui-components/Toast/DismissalToast";
-import FeedbackToast from "@src/components/ui-components/Toast/FeedbackToast";
-import InteractiveToast from "@src/components/ui-components/Toast/InteractiveToast";
-import ToastColors from "@src/components/ui-components/Toast/ToastColors";
-import TostWithButton from "@src/components/ui-components/Toast/TostWithIButton";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import DefaultToast from "src/components/ui-components/Toast/DefaultToast";
+import DismissalToast from "src/components/ui-components/Toast/DismissalToast";
+import FeedbackToast from "src/components/ui-components/Toast/FeedbackToast";
+import InteractiveToast from "src/components/ui-components/Toast/InteractiveToast";
+import ToastColors from "src/components/ui-components/Toast/ToastColors";
+import TostWithButton from "src/components/ui-components/Toast/TostWithIButton";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

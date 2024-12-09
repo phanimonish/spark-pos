@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Button, Tooltip } from "flowbite-react";
 import DisableTooltipCode from "./Code/DisableTooltipCode";
 

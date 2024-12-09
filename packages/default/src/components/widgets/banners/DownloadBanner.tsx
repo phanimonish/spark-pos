@@ -1,7 +1,7 @@
 
 import { Button } from "flowbite-react";
 import Banner from "/src/assets/images/backgrounds/track-bg.png";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 
 const DownloaadBanner = () => {
   return (

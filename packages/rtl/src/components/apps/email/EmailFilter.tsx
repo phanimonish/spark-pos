@@ -2,7 +2,7 @@ import  { useContext } from "react";
 import { Icon } from "@iconify/react";
 import { HR,} from "flowbite-react";
 import EmailCompose from "./EmailCompose";
-import { EmailContext } from "@src/context/EmailContext";
+import { EmailContext } from "src/context/EmailContext";
 
 
 

@@ -2,12 +2,10 @@ import { Icon } from "@iconify/react";
 import { Badge, Dropdown } from "flowbite-react";
 import * as profileData from "./Data";
 import SimpleBar from "simplebar-react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router";
 import profileImg from "/src/assets/images/profile/user-1.jpg"
-import useMounted from "@src/guards/authGuard/UseMounted";
-import useAuth from "@src/guards/authGuard/UseAuth";
+import useAuth from "src/guards/authGuard/UseAuth";
 const Profile = () => {
-  const mounted = useMounted();
   const { logout } = useAuth();
   const navigate = useNavigate();
 

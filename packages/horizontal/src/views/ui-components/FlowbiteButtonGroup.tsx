@@ -1,8 +1,8 @@
-import ColorOptions from "@src/components/ui-components/ButtonGroup/ColorOptions";
-import DefaultGroup from "@src/components/ui-components/ButtonGroup/DefaultGroup";
-import GroupWithIcon from "@src/components/ui-components/ButtonGroup/GroupWithIcon";
-import OutlineButtonGroup from "@src/components/ui-components/ButtonGroup/OutlineButtonGroup";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import ColorOptions from "src/components/ui-components/ButtonGroup/ColorOptions";
+import DefaultGroup from "src/components/ui-components/ButtonGroup/DefaultGroup";
+import GroupWithIcon from "src/components/ui-components/ButtonGroup/GroupWithIcon";
+import OutlineButtonGroup from "src/components/ui-components/ButtonGroup/OutlineButtonGroup";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

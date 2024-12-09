@@ -1,5 +1,5 @@
-import CreateInvoiceApp from "@src/components/apps/invoice/Add-invoice";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import CreateInvoiceApp from "src/components/apps/invoice/Add-invoice";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 

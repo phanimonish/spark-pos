@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { PopoverButton, PopoverPanel, Popover } from "@headlessui/react";
 import BasicPopoverCode from "./Code/BasicPopoverCode";
 

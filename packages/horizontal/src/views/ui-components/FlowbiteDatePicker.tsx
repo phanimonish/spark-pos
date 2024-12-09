@@ -1,10 +1,10 @@
-import AutoHide from "@src/components/ui-components/DatePicker/AutoHide";
-import DefaultDatep from "@src/components/ui-components/DatePicker/DefaultDatep";
-import LimitDatep from "@src/components/ui-components/DatePicker/LimitDatep";
-import LocalizationDatep from "@src/components/ui-components/DatePicker/LocalizationDatep";
-import TitleDatePicker from "@src/components/ui-components/DatePicker/TitleDatePicker";
-import WeekStart from "@src/components/ui-components/DatePicker/WeekStart";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import AutoHide from "src/components/ui-components/DatePicker/AutoHide";
+import DefaultDatep from "src/components/ui-components/DatePicker/DefaultDatep";
+import LimitDatep from "src/components/ui-components/DatePicker/LimitDatep";
+import LocalizationDatep from "src/components/ui-components/DatePicker/LocalizationDatep";
+import TitleDatePicker from "src/components/ui-components/DatePicker/TitleDatePicker";
+import WeekStart from "src/components/ui-components/DatePicker/WeekStart";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 

@@ -6,8 +6,8 @@ import ContactFilter from "./ContactFilter";
 import ContactSearch from "./ContactSearch";
 import ContactList from "./ContactList";
 import ContactListItem from "./ContactListItem";
-import { ContactContextProvider } from "@src/context/Conatactcontext";
-import CardBox from "@src/components/shared/CardBox";
+import { ContactContextProvider } from "src/context/Conatactcontext";
+import CardBox from "src/components/shared/CardBox";
 
 const ContactApp = () => {
   const [isOpen, setIsOpen] = useState(false);

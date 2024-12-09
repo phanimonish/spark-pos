@@ -6,9 +6,9 @@ import EditTaskModal from "./TaskModal/EditTaskModal";
 import React from 'react';
 import { Badge, Dropdown } from "flowbite-react";
 
-import { Draggable } from "react-beautiful-dnd";
-import { KanbanDataContext } from "@src/context/kanbancontext";
-import axios from "@src/utils/axios";
+import { Draggable } from "@hello-pangea/dnd";
+import { KanbanDataContext } from "src/context/kanbancontext";
+import axios from "src/utils/axios";
 interface TaskDataProps {
   task: { id: any };
   onDeleteTask: () => void;

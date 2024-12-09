@@ -1,19 +1,19 @@
 
-import CurrentValue from "@src/components/widgets/charts/CurrentValue";
-import Customers from "@src/components/widgets/charts/Customers";
-import EarnedChart from "@src/components/widgets/charts/EarnedChart";
-import FollowersChart from "@src/components/widgets/charts/FollowersChart";
-import MonthlyEarning from "@src/components/widgets/charts/MonthlyEarcning";
-import MostVisited from "@src/components/widgets/charts/MostVisited";
-import PageImpression from "@src/components/widgets/charts/PageImpression";
-import Projects from "@src/components/widgets/charts/Projects";
-import RevenueUpdates from "@src/components/widgets/charts/RevenueUpdates";
-import SalesOverview from "@src/components/widgets/charts/SalesOverview";
-import TotalEarningChart from "@src/components/widgets/charts/TotalEarnigs";
-import ViewsChart from "@src/components/widgets/charts/ViewsChart";
-import YarlyBreakup from "@src/components/widgets/charts/YarlyBreakup";
-import YearlySales from "@src/components/widgets/charts/YearlySales";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import CurrentValue from "src/components/widgets/charts/CurrentValue";
+import Customers from "src/components/widgets/charts/Customers";
+import EarnedChart from "src/components/widgets/charts/EarnedChart";
+import FollowersChart from "src/components/widgets/charts/FollowersChart";
+import MonthlyEarning from "src/components/widgets/charts/MonthlyEarcning";
+import MostVisited from "src/components/widgets/charts/MostVisited";
+import PageImpression from "src/components/widgets/charts/PageImpression";
+import Projects from "src/components/widgets/charts/Projects";
+import RevenueUpdates from "src/components/widgets/charts/RevenueUpdates";
+import SalesOverview from "src/components/widgets/charts/SalesOverview";
+import TotalEarningChart from "src/components/widgets/charts/TotalEarnigs";
+import ViewsChart from "src/components/widgets/charts/ViewsChart";
+import YarlyBreakup from "src/components/widgets/charts/YarlyBreakup";
+import YearlySales from "src/components/widgets/charts/YearlySales";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

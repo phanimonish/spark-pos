@@ -1,6 +1,6 @@
 
 import  { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Popover, Label, TextInput, Button } from "flowbite-react";
 import CodeModal from "../CodeModal";
 import { BiCaretDown } from "react-icons/bi";

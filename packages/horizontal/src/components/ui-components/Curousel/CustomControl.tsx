@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Carousel } from "flowbite-react";
 import CustomControlCode from "./Code/CustomControlCode";
 import blogImg1 from "/src/assets/images/blog/blog-img1.jpg"

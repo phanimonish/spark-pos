@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { IconMessage, IconVolume } from "@tabler/icons-react";
 import { Button, Progress } from "flowbite-react";
 import { ToggleSwitch } from "flowbite-react";

@@ -1,5 +1,5 @@
-import ExpandingTable from "@src/components/react-tables/expanding/page";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import ExpandingTable from "src/components/react-tables/expanding/page";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

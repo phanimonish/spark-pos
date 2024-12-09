@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Badge, Label, Select } from "flowbite-react";
 import  { useState } from "react";
 

@@ -1,5 +1,5 @@
 
-import { BlogProvider } from "@src/context/BlogContext"
+import { BlogProvider } from "src/context/BlogContext"
 import BlogListing from "./BlogListing"
 
 

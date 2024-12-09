@@ -1,6 +1,6 @@
-import DisableFieldset from "@src/components/headless-form/Fieldset/DisableFieldset";
-import MainFieldset from "@src/components/headless-form/Fieldset/MainFieldset";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import DisableFieldset from "src/components/headless-form/Fieldset/DisableFieldset";
+import MainFieldset from "src/components/headless-form/Fieldset/MainFieldset";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 const BCrumb = [
     {

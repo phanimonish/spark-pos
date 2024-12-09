@@ -1,7 +1,7 @@
 
 import { Field, Label, Textarea } from "@headlessui/react";
-import CardBox from "@src/components/shared/CardBox";
-import CodeModal from "@src/components/ui-components/CodeModal";
+import CardBox from "src/components/shared/CardBox";
+import CodeModal from "src/components/ui-components/CodeModal";
 const WithLabelTextarea = () => {
   return (
     <div>

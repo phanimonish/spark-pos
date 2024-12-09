@@ -1,5 +1,5 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Badge } from "flowbite-react";
 import DefautBadgeCode from "./Code/DefautBadgeCode";
 

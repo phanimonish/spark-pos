@@ -1,7 +1,7 @@
 
 import * as DemosName from "../Data";
 import { Button } from "flowbite-react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import React from "react";
 
 const AllApps = () => {

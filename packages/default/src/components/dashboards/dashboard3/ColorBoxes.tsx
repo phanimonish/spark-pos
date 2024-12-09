@@ -2,8 +2,8 @@
 import { Icon } from "@iconify/react";
 import { Button } from "flowbite-react";
 import SimpleBar from "simplebar-react";
-import { Link } from "react-router-dom";
-import CardBox from "@src/components/shared/CardBox";
+import { Link } from "react-router";
+import CardBox from "src/components/shared/CardBox";
 const ColorboxData = [
   {
     bg: "primary-gradient",

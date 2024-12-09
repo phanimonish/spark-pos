@@ -1,7 +1,7 @@
 
 import { Label, Select, Button } from "flowbite-react";
 import  { useState } from "react";
-import TitleCard from "@src/components/shared/TitleBorderCard";
+import TitleCard from "src/components/shared/TitleBorderCard";
 import React from "react";
 const SelectValidation = () => {
     // Select Button

@@ -2,7 +2,7 @@
 import { Dialog, DialogPanel, DialogTitle } from "@headlessui/react";
 import { useState } from "react";
 import BasicDialodCode from "./Code/BasicDialodCode";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 
 const BasicDialog = () => {
   let [isOpen, setIsOpen] = useState(false);

@@ -1,6 +1,6 @@
 
 import { Accordion } from "flowbite-react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 
 export const FAQ = () => {

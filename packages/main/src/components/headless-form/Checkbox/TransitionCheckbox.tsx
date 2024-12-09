@@ -1,7 +1,7 @@
 
 import { Checkbox, Field, Label } from "@headlessui/react";
 import { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import TransitionCheckCode from "./Codes/TransitionCheckCode";
 
 const TransitionCheckbox = () => {

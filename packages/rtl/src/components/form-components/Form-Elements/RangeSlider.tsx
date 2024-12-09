@@ -1,6 +1,6 @@
 import { Label } from "flowbite-react";
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { RangeSlider } from "flowbite-react";
 const RangeSliders = () => {
   return (

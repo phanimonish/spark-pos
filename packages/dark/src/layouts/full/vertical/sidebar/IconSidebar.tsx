@@ -4,8 +4,8 @@ import { Icon } from "@iconify/react";
 import Miniicons from "./MiniSidebar";
 import SimpleBar from "simplebar-react";
 import { Button, HR, Tooltip } from "flowbite-react";
-import { Link } from "react-router-dom";
-import { CustomizerContext } from "@src/context/CustomizerContext";
+import { Link } from "react-router";
+import { CustomizerContext } from "src/context/CustomizerContext";
 
 export const IconSidebar = () => {
   const { selectedIconId, setSelectedIconId, setIsCollapse, isCollapse } =

@@ -1,5 +1,5 @@
-import ReactColumnVisibilityTable from "@src/components/react-tables/column-visiblity/page";
-import BreadcrumbComp from "@src/layouts/full/shared/breadcrumb/BreadcrumbComp";
+import ReactColumnVisibilityTable from "src/components/react-tables/column-visiblity/page";
+import BreadcrumbComp from "src/layouts/full/shared/breadcrumb/BreadcrumbComp";
 
 
 const BCrumb = [

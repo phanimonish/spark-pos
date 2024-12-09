@@ -7,7 +7,7 @@ import NavItems from "./NavItems";
 import NavCollapse from "./NavCollapse";
 import SimpleBar from "simplebar-react";
 import { CustomizerContext } from "../../../../context/CustomizerContext";
-import { useLocation } from "react-router-dom";
+import { useLocation } from "react-router";
 import FullLogo from "../../shared/logo/FullLogo";
 import React from "react";
 

@@ -10,7 +10,7 @@ import {
   Avatar,
 } from "flowbite-react";
 import  { useState } from "react";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { HiCalendar, HiUserAdd } from "react-icons/hi";
 import { twMerge } from "tailwind-merge";
 import FormDrawerCode from "./Code/FormDrawerCode";

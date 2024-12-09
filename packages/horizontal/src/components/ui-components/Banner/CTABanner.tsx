@@ -1,8 +1,8 @@
 
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import { Banner, Button } from "flowbite-react";
 import { HiX } from "react-icons/hi";
-import FullLogo from "@src/layouts/full/shared/logo/FullLogo";
+import FullLogo from "src/layouts/full/shared/logo/FullLogo";
 const CTABanner = () => {
   return (
     <div>

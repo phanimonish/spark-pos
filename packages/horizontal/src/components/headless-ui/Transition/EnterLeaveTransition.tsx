@@ -2,7 +2,7 @@
 import  { useState } from "react";
 import { Transition } from "@headlessui/react";
 import clsx from "clsx";
-import CardBox from "@src/components/shared/CardBox";
+import CardBox from "src/components/shared/CardBox";
 import EnterLeaveTransitionCode from "./Codes/EnterLeaveTransitionCode";
 
 const EnterLeaveTransition = () => {
