@@ -1,5 +1,4 @@
 import { FC, useContext } from 'react';
-import { Outlet } from 'react-router';
 import { Customizer } from './shared/customizer/Customizer';
 import { CustomizerContext } from '../../context/CustomizerContext';
 import Sidebar from './vertical/sidebar/Sidebar';
@@ -42,7 +41,7 @@ const FullLayout: FC = () => {
               `}
             >
               <ScrollToTop>
-              <Outlet/>
+                {/* Add your content here */}
               </ScrollToTop>
             </div>
             <Customizer />

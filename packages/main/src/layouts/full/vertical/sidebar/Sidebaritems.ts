@@ -30,7 +30,7 @@ const SidebarContent: MenuItem[] = [
     name: "Dashboard",
     items: [
       {
-        heading: "Dashboards",
+        heading: "Actions",
         children: [
           {
             name: "Dashboard1",

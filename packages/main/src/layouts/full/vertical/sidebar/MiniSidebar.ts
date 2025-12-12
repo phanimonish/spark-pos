@@ -9,7 +9,7 @@ const Miniicons: MiniiconsType[] = [
   {
     id: 1,
     icon: "solar:layers-line-duotone",
-    tooltip: "Dashboards",
+    tooltip: "Actions",
   },
   {
     id: 2,
